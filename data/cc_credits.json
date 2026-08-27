@@ -1,0 +1,11 @@
+{
+  "initial": 100.0,
+  "spent": 90.0,
+  "history": [
+    {
+      "label": "frame capture, 900 channels at 0.1",
+      "cost": 90.0,
+      "remaining_after": 10.0
+    }
+  ]
+}

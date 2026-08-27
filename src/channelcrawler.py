@@ -51,6 +51,64 @@ class PreviewRequired(ChannelCrawlerError):
     pass
 
 
+class InsufficientCredits(ChannelCrawlerError):
+    pass
+
+
+class CreditLedger:
+    """Locally tracked balance. The API exposes no balance endpoint.
+
+    Every documented account route returns 404, so remaining credit cannot be
+    queried and must be carried. Seeded once with the purchased balance and
+    decremented by `page.cost`, the figure the API itself reports for each
+    page, rather than by an estimate.
+
+    This exists because `search:preview` quotes cost for the whole MATCHING
+    set: a bare category filter quoted 2,546.5 credits against an account
+    holding 100. Nothing structural stopped that from being issued. Reading
+    the quote carefully is what stopped it, and reading carefully is not a
+    control.
+    """
+
+    def __init__(self, path: Path | None = None, initial: float = 100.0):
+        self.path = path or (config.REPO_ROOT / "data" / "cc_credits.json")
+        if self.path.exists():
+            d = json.loads(self.path.read_text())
+        else:
+            d = {"initial": initial, "spent": 0.0, "history": []}
+        self.initial = d["initial"]
+        self.spent = d["spent"]
+        self.history = d["history"]
+
+    @property
+    def remaining(self) -> float:
+        return self.initial - self.spent
+
+    def _save(self) -> None:
+        self.path.parent.mkdir(parents=True, exist_ok=True)
+        self.path.write_text(json.dumps(
+            {"initial": self.initial, "spent": self.spent,
+             "remaining": self.remaining, "history": self.history},
+            indent=2, sort_keys=True))
+
+    def check(self, quoted: float, label: str) -> None:
+        if quoted > self.remaining:
+            raise InsufficientCredits(
+                f"{label}: quoted {quoted:.1f} credits against "
+                f"{self.remaining:.1f} remaining. Refusing. Note that "
+                "search:preview quotes the cost of the whole matching set, so a "
+                "quote far above the balance usually means the filter is too "
+                "broad rather than that more credits are needed: narrow it with "
+                "total_subscribers_min and preview again, which is free."
+            )
+
+    def charge(self, amount: float, label: str) -> None:
+        self.spent += amount
+        self.history.append({"label": label, "cost": amount,
+                             "remaining_after": self.remaining})
+        self._save()
+
+
 @dataclass(frozen=True)
 class CategoryQuery:
     """One category's filter. Published verbatim with the snapshot."""
@@ -117,6 +175,7 @@ class ChannelCrawlerClient:
         self.budget = budget
         self.spent = 0.0
         self.spent_pages = 0.0   # actual billed cost, summed from page.cost
+        self.ledger = CreditLedger()
         self.previews: dict[str, PreviewResult] = {}
 
     # ---------- plumbing ----------
@@ -186,6 +245,9 @@ class ChannelCrawlerClient:
                 f"fewer than the {REQUIRED_PER_CATEGORY} plan 3.1 requires. The "
                 "shortfall rule decides what happens, not a paid search."
             )
+        # Structural guard: never issue a paid search quoting more than the
+        # balance can cover.
+        self.ledger.check(pv.credit_cost, q.study_category)
         if self.spent + pv.credit_cost > self.budget:
             raise BudgetExceeded(
                 f"{q.study_category}: would spend {pv.credit_cost} on top of "
@@ -211,7 +273,9 @@ class ChannelCrawlerClient:
             # Billing follows channels RETURNED, not channels matched: a
             # 100-channel page bills 10 credits, so 150 per category over six
             # categories is exactly 90.
-            self.spent_pages += float(page.get("cost", 0))
+            page_cost = float(page.get("cost", 0))
+            self.spent_pages += page_cost
+            self.ledger.charge(page_cost, f"{q.study_category} page")
             cursor = page.get("next_cursor")
             if not cursor:
                 break
