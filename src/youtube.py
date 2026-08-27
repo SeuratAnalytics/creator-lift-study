@@ -25,6 +25,7 @@ Every response is persisted before parsing, same rule as the Trends client.
 from __future__ import annotations
 
 import json
+import threading
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any, Iterator
@@ -62,6 +63,7 @@ class QuotaLedger:
     """
 
     def __init__(self, path: Path):
+        self._lock = threading.Lock()
         self.path = path
         if path.exists():
             d = json.loads(path.read_text())
@@ -82,6 +84,10 @@ class QuotaLedger:
         ))
 
     def charge(self, endpoint: str) -> None:
+        with self._lock:
+            self._charge_locked(endpoint)
+
+    def _charge_locked(self, endpoint: str) -> None:
         cost = COST[endpoint]
         if self.units + cost > DAILY_UNITS:
             raise QuotaExceeded(

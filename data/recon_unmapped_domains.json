@@ -1,0 +1,9697 @@
+[
+  {
+    "domain": "bloomberg.com",
+    "videos": 3175,
+    "channels": 3
+  },
+  {
+    "domain": "snapchat.com",
+    "videos": 1722,
+    "channels": 23
+  },
+  {
+    "domain": "epidemicsound.com",
+    "videos": 906,
+    "channels": 21
+  },
+  {
+    "domain": "t.me",
+    "videos": 880,
+    "channels": 32
+  },
+  {
+    "domain": "cnbc.com",
+    "videos": 793,
+    "channels": 5
+  },
+  {
+    "domain": "cnb.cx",
+    "videos": 783,
+    "channels": 1
+  },
+  {
+    "domain": "roblox.com",
+    "videos": 747,
+    "channels": 19
+  },
+  {
+    "domain": "goo.gl",
+    "videos": 709,
+    "channels": 19
+  },
+  {
+    "domain": "pinterest.com",
+    "videos": 593,
+    "channels": 12
+  },
+  {
+    "domain": "chministries.org",
+    "videos": 528,
+    "channels": 2
+  },
+  {
+    "domain": "ramsey.solutions",
+    "videos": 528,
+    "channels": 2
+  },
+  {
+    "domain": "ramseysolutions.com",
+    "videos": 528,
+    "channels": 2
+  },
+  {
+    "domain": "ter.li",
+    "videos": 528,
+    "channels": 2
+  },
+  {
+    "domain": "zander.com",
+    "videos": 528,
+    "channels": 2
+  },
+  {
+    "domain": "bet.com",
+    "videos": 526,
+    "channels": 1
+  },
+  {
+    "domain": "bet.plus",
+    "videos": 526,
+    "channels": 1
+  },
+  {
+    "domain": "bet.us",
+    "videos": 526,
+    "channels": 1
+  },
+  {
+    "domain": "skool.com",
+    "videos": 520,
+    "channels": 9
+  },
+  {
+    "domain": "apple.co",
+    "videos": 503,
+    "channels": 6
+  },
+  {
+    "domain": "playstation.com",
+    "videos": 503,
+    "channels": 5
+  },
+  {
+    "domain": "churchillmortgage.com",
+    "videos": 499,
+    "channels": 2
+  },
+  {
+    "domain": "yrefy.com",
+    "videos": 457,
+    "channels": 2
+  },
+  {
+    "domain": "fortnite.com",
+    "videos": 412,
+    "channels": 2
+  },
+  {
+    "domain": "typical.store",
+    "videos": 411,
+    "channels": 1
+  },
+  {
+    "domain": "steampowered.com",
+    "videos": 379,
+    "channels": 18
+  },
+  {
+    "domain": "freesound.org",
+    "videos": 363,
+    "channels": 1
+  },
+  {
+    "domain": "cbac.com",
+    "videos": 359,
+    "channels": 2
+  },
+  {
+    "domain": "google.com",
+    "videos": 341,
+    "channels": 25
+  },
+  {
+    "domain": "1percentclub.co",
+    "videos": 312,
+    "channels": 1
+  },
+  {
+    "domain": "edgeflo.com",
+    "videos": 312,
+    "channels": 1
+  },
+  {
+    "domain": "eightcap.com",
+    "videos": 312,
+    "channels": 1
+  },
+  {
+    "domain": "forms.gle",
+    "videos": 311,
+    "channels": 5
+  },
+  {
+    "domain": "yahoo.com",
+    "videos": 309,
+    "channels": 3
+  },
+  {
+    "domain": "thetradingblueprint.com",
+    "videos": 288,
+    "channels": 1
+  },
+  {
+    "domain": "theverge.com",
+    "videos": 275,
+    "channels": 2
+  },
+  {
+    "domain": "cuarentonasyfelices.com",
+    "videos": 262,
+    "channels": 1
+  },
+  {
+    "domain": "neessentials.com",
+    "videos": 262,
+    "channels": 1
+  },
+  {
+    "domain": "locals.com",
+    "videos": 258,
+    "channels": 1
+  },
+  {
+    "domain": "freshandfitstore.com",
+    "videos": 251,
+    "channels": 1
+  },
+  {
+    "domain": "meetkevin.com",
+    "videos": 246,
+    "channels": 1
+  },
+  {
+    "domain": "metkevin.com",
+    "videos": 246,
+    "channels": 1
+  },
+  {
+    "domain": "reinvest.co",
+    "videos": 246,
+    "channels": 1
+  },
+  {
+    "domain": "sptfy.com",
+    "videos": 235,
+    "channels": 2
+  },
+  {
+    "domain": "thesoul-publishing.com",
+    "videos": 235,
+    "channels": 2
+  },
+  {
+    "domain": "betterhelp.com",
+    "videos": 225,
+    "channels": 9
+  },
+  {
+    "domain": "blofin.com",
+    "videos": 218,
+    "channels": 3
+  },
+  {
+    "domain": "cryptobanter.com",
+    "videos": 216,
+    "channels": 1
+  },
+  {
+    "domain": "netsuite.com",
+    "videos": 209,
+    "channels": 3
+  },
+  {
+    "domain": "myshopify.com",
+    "videos": 208,
+    "channels": 5
+  },
+  {
+    "domain": "boostmobile.com",
+    "videos": 207,
+    "channels": 1
+  },
+  {
+    "domain": "fairwinds.org",
+    "videos": 207,
+    "channels": 1
+  },
+  {
+    "domain": "guardianlit.com",
+    "videos": 207,
+    "channels": 1
+  },
+  {
+    "domain": "healthtrustfinancial.com",
+    "videos": 207,
+    "channels": 1
+  },
+  {
+    "domain": "mamabearlegalforms.com",
+    "videos": 207,
+    "channels": 1
+  },
+  {
+    "domain": "shopcaylus.com",
+    "videos": 196,
+    "channels": 2
+  },
+  {
+    "domain": "onlypropfirms.com",
+    "videos": 190,
+    "channels": 1
+  },
+  {
+    "domain": "cameo.com",
+    "videos": 178,
+    "channels": 5
+  },
+  {
+    "domain": "hoyo.link",
+    "videos": 178,
+    "channels": 5
+  },
+  {
+    "domain": "quo.com",
+    "videos": 173,
+    "channels": 1
+  },
+  {
+    "domain": "rpstrength.com",
+    "videos": 169,
+    "channels": 1
+  },
+  {
+    "domain": "entertheindex.com",
+    "videos": 167,
+    "channels": 1
+  },
+  {
+    "domain": "investing-referral.com",
+    "videos": 161,
+    "channels": 3
+  },
+  {
+    "domain": "shoptechbuds.com",
+    "videos": 160,
+    "channels": 1
+  },
+  {
+    "domain": "decrypted.tax",
+    "videos": 158,
+    "channels": 1
+  },
+  {
+    "domain": "getarculus.com",
+    "videos": 158,
+    "channels": 1
+  },
+  {
+    "domain": "ninten.do",
+    "videos": 158,
+    "channels": 1
+  },
+  {
+    "domain": "tickerbox.eu",
+    "videos": 158,
+    "channels": 1
+  },
+  {
+    "domain": "toobit.com",
+    "videos": 158,
+    "channels": 1
+  },
+  {
+    "domain": "zoomex.com",
+    "videos": 158,
+    "channels": 1
+  },
+  {
+    "domain": "moomoo.com",
+    "videos": 157,
+    "channels": 3
+  },
+  {
+    "domain": "webull.com",
+    "videos": 151,
+    "channels": 7
+  },
+  {
+    "domain": "pkmn.news",
+    "videos": 149,
+    "channels": 1
+  },
+  {
+    "domain": "learnplanprofit.org",
+    "videos": 148,
+    "channels": 1
+  },
+  {
+    "domain": "creativecommons.org",
+    "videos": 145,
+    "channels": 8
+  },
+  {
+    "domain": "tasty.co",
+    "videos": 142,
+    "channels": 1
+  },
+  {
+    "domain": "bloom.bg",
+    "videos": 140,
+    "channels": 1
+  },
+  {
+    "domain": "kreekcraft.store",
+    "videos": 140,
+    "channels": 1
+  },
+  {
+    "domain": "angel.com",
+    "videos": 134,
+    "channels": 1
+  },
+  {
+    "domain": "gymshark.com",
+    "videos": 131,
+    "channels": 5
+  },
+  {
+    "domain": "cnet.com",
+    "videos": 130,
+    "channels": 3
+  },
+  {
+    "domain": "weex.com",
+    "videos": 127,
+    "channels": 3
+  },
+  {
+    "domain": "cashandnico.com",
+    "videos": 125,
+    "channels": 1
+  },
+  {
+    "domain": "urlgeni.us",
+    "videos": 122,
+    "channels": 4
+  },
+  {
+    "domain": "taxalchemy.com",
+    "videos": 121,
+    "channels": 1
+  },
+  {
+    "domain": "whatsapp.com",
+    "videos": 121,
+    "channels": 6
+  },
+  {
+    "domain": "yt.link",
+    "videos": 121,
+    "channels": 40
+  },
+  {
+    "domain": "rebrand.ly",
+    "videos": 120,
+    "channels": 3
+  },
+  {
+    "domain": "variational.io",
+    "videos": 120,
+    "channels": 1
+  },
+  {
+    "domain": "vercel.app",
+    "videos": 119,
+    "channels": 1
+  },
+  {
+    "domain": "bitunix.com",
+    "videos": 115,
+    "channels": 1
+  },
+  {
+    "domain": "iamsannashop.com",
+    "videos": 115,
+    "channels": 1
+  },
+  {
+    "domain": "aphmeow.com",
+    "videos": 113,
+    "channels": 1
+  },
+  {
+    "domain": "pokemon.com",
+    "videos": 113,
+    "channels": 2
+  },
+  {
+    "domain": "bcslots.com",
+    "videos": 111,
+    "channels": 1
+  },
+  {
+    "domain": "casinoswag.com",
+    "videos": 111,
+    "channels": 1
+  },
+  {
+    "domain": "rudies4life.com",
+    "videos": 111,
+    "channels": 1
+  },
+  {
+    "domain": "pokemoncenter.com",
+    "videos": 110,
+    "channels": 1
+  },
+  {
+    "domain": "warriortrading.com",
+    "videos": 109,
+    "channels": 1
+  },
+  {
+    "domain": "bnf.yoga",
+    "videos": 108,
+    "channels": 1
+  },
+  {
+    "domain": "bnfyoga.link",
+    "videos": 108,
+    "channels": 1
+  },
+  {
+    "domain": "familyoffices.com",
+    "videos": 107,
+    "channels": 1
+  },
+  {
+    "domain": "paulbarronnetwork.com",
+    "videos": 107,
+    "channels": 1
+  },
+  {
+    "domain": "tangem.com",
+    "videos": 107,
+    "channels": 1
+  },
+  {
+    "domain": "intothecryptoverse.com",
+    "videos": 105,
+    "channels": 2
+  },
+  {
+    "domain": "threads.com",
+    "videos": 104,
+    "channels": 4
+  },
+  {
+    "domain": "benjamincowen.com",
+    "videos": 103,
+    "channels": 2
+  },
+  {
+    "domain": "consumerrights.wiki",
+    "videos": 97,
+    "channels": 1
+  },
+  {
+    "domain": "ledger.com",
+    "videos": 96,
+    "channels": 2
+  },
+  {
+    "domain": "menshealth.com",
+    "videos": 96,
+    "channels": 1
+  },
+  {
+    "domain": "spinnyhat.store",
+    "videos": 94,
+    "channels": 1
+  },
+  {
+    "domain": "adamsavage.com",
+    "videos": 93,
+    "channels": 1
+  },
+  {
+    "domain": "tested.com",
+    "videos": 93,
+    "channels": 1
+  },
+  {
+    "domain": "getrawnutrition.com",
+    "videos": 91,
+    "channels": 1
+  },
+  {
+    "domain": "samsulek.com",
+    "videos": 91,
+    "channels": 1
+  },
+  {
+    "domain": "minecraft.net",
+    "videos": 90,
+    "channels": 4
+  },
+  {
+    "domain": "weshape.com",
+    "videos": 90,
+    "channels": 1
+  },
+  {
+    "domain": "bjjfanatics.com",
+    "videos": 89,
+    "channels": 1
+  },
+  {
+    "domain": "bybit.com",
+    "videos": 89,
+    "channels": 4
+  },
+  {
+    "domain": "theproactivethinker.com",
+    "videos": 87,
+    "channels": 1
+  },
+  {
+    "domain": "thinkific.com",
+    "videos": 87,
+    "channels": 2
+  },
+  {
+    "domain": "househack.com",
+    "videos": 85,
+    "channels": 1
+  },
+  {
+    "domain": "capitalraising.com",
+    "videos": 83,
+    "channels": 1
+  },
+  {
+    "domain": "goo.gle",
+    "videos": 83,
+    "channels": 1
+  },
+  {
+    "domain": "investorclub.com",
+    "videos": 83,
+    "channels": 1
+  },
+  {
+    "domain": "brianna.gg",
+    "videos": 81,
+    "channels": 2
+  },
+  {
+    "domain": "ibm.biz",
+    "videos": 80,
+    "channels": 1
+  },
+  {
+    "domain": "iwt.com",
+    "videos": 76,
+    "channels": 1
+  },
+  {
+    "domain": "nintendo.com",
+    "videos": 76,
+    "channels": 2
+  },
+  {
+    "domain": "hanagianganh.life",
+    "videos": 75,
+    "channels": 1
+  },
+  {
+    "domain": "hanalabel.com",
+    "videos": 75,
+    "channels": 1
+  },
+  {
+    "domain": "notalonepod.com",
+    "videos": 74,
+    "channels": 1
+  },
+  {
+    "domain": "okx.com",
+    "videos": 74,
+    "channels": 2
+  },
+  {
+    "domain": "walmart.com",
+    "videos": 73,
+    "channels": 4
+  },
+  {
+    "domain": "openai.com",
+    "videos": 72,
+    "channels": 4
+  },
+  {
+    "domain": "vk.com",
+    "videos": 72,
+    "channels": 3
+  },
+  {
+    "domain": "bitget.com",
+    "videos": 70,
+    "channels": 1
+  },
+  {
+    "domain": "cheappickle.com",
+    "videos": 69,
+    "channels": 1
+  },
+  {
+    "domain": "coinbase.com",
+    "videos": 68,
+    "channels": 2
+  },
+  {
+    "domain": "99l.tv",
+    "videos": 67,
+    "channels": 1
+  },
+  {
+    "domain": "bitcoinira.com",
+    "videos": 67,
+    "channels": 2
+  },
+  {
+    "domain": "jayztwocents.com",
+    "videos": 65,
+    "channels": 1
+  },
+  {
+    "domain": "whaletrades.io",
+    "videos": 65,
+    "channels": 1
+  },
+  {
+    "domain": "wired.com",
+    "videos": 65,
+    "channels": 5
+  },
+  {
+    "domain": "chefclub.tv",
+    "videos": 64,
+    "channels": 1
+  },
+  {
+    "domain": "theartoflegaltaxavoidance.com",
+    "videos": 63,
+    "channels": 1
+  },
+  {
+    "domain": "incompetech.com",
+    "videos": 62,
+    "channels": 5
+  },
+  {
+    "domain": "creator-spring.com",
+    "videos": 60,
+    "channels": 2
+  },
+  {
+    "domain": "paypal.me",
+    "videos": 60,
+    "channels": 3
+  },
+  {
+    "domain": "teachable.com",
+    "videos": 60,
+    "channels": 1
+  },
+  {
+    "domain": "briefs.co",
+    "videos": 59,
+    "channels": 1
+  },
+  {
+    "domain": "preston.gg",
+    "videos": 59,
+    "channels": 2
+  },
+  {
+    "domain": "sniperclub.net",
+    "videos": 59,
+    "channels": 1
+  },
+  {
+    "domain": "soundcloud.com",
+    "videos": 59,
+    "channels": 3
+  },
+  {
+    "domain": "theminoritymindset.com",
+    "videos": 59,
+    "channels": 1
+  },
+  {
+    "domain": "wrd.cm",
+    "videos": 59,
+    "channels": 1
+  },
+  {
+    "domain": "zdcs.link",
+    "videos": 59,
+    "channels": 1
+  },
+  {
+    "domain": "a.co",
+    "videos": 58,
+    "channels": 15
+  },
+  {
+    "domain": "blockchainworld.ai",
+    "videos": 58,
+    "channels": 3
+  },
+  {
+    "domain": "sculptbyscience.com",
+    "videos": 57,
+    "channels": 1
+  },
+  {
+    "domain": "audionautix.com",
+    "videos": 56,
+    "channels": 1
+  },
+  {
+    "domain": "bldblz.com",
+    "videos": 56,
+    "channels": 1
+  },
+  {
+    "domain": "fullscreen.net",
+    "videos": 56,
+    "channels": 1
+  },
+  {
+    "domain": "premiumbeat.com",
+    "videos": 56,
+    "channels": 1
+  },
+  {
+    "domain": "curseforge.com",
+    "videos": 55,
+    "channels": 9
+  },
+  {
+    "domain": "algoboxpro.com",
+    "videos": 54,
+    "channels": 1
+  },
+  {
+    "domain": "bonappetit.com",
+    "videos": 54,
+    "channels": 1
+  },
+  {
+    "domain": "smsng.us",
+    "videos": 54,
+    "channels": 1
+  },
+  {
+    "domain": "vinnyemini.com",
+    "videos": 54,
+    "channels": 1
+  },
+  {
+    "domain": "ghostlifestyle.com",
+    "videos": 53,
+    "channels": 1
+  },
+  {
+    "domain": "harvard.edu",
+    "videos": 53,
+    "channels": 4
+  },
+  {
+    "domain": "latinowallst.tv",
+    "videos": 53,
+    "channels": 1
+  },
+  {
+    "domain": "medium.com",
+    "videos": 53,
+    "channels": 3
+  },
+  {
+    "domain": "cmegroup.com",
+    "videos": 52,
+    "channels": 1
+  },
+  {
+    "domain": "royalchange.fit",
+    "videos": 52,
+    "channels": 1
+  },
+  {
+    "domain": "andauth.co",
+    "videos": 51,
+    "channels": 1
+  },
+  {
+    "domain": "lololoshkashop.net",
+    "videos": 51,
+    "channels": 1
+  },
+  {
+    "domain": "metamask.io",
+    "videos": 51,
+    "channels": 1
+  },
+  {
+    "domain": "mirohodec.ru",
+    "videos": 51,
+    "channels": 1
+  },
+  {
+    "domain": "edx.org",
+    "videos": 50,
+    "channels": 1
+  },
+  {
+    "domain": "gitter.im",
+    "videos": 50,
+    "channels": 1
+  },
+  {
+    "domain": "harvardshop.com",
+    "videos": 50,
+    "channels": 1
+  },
+  {
+    "domain": "quora.com",
+    "videos": 50,
+    "channels": 1
+  },
+  {
+    "domain": "stackexchange.com",
+    "videos": 50,
+    "channels": 1
+  },
+  {
+    "domain": "vanosslimited.com",
+    "videos": 50,
+    "channels": 1
+  },
+  {
+    "domain": "ycombinator.com",
+    "videos": 50,
+    "channels": 2
+  },
+  {
+    "domain": "callnoelle.com",
+    "videos": 49,
+    "channels": 1
+  },
+  {
+    "domain": "makingitbook.com",
+    "videos": 49,
+    "channels": 1
+  },
+  {
+    "domain": "noellerandall.com",
+    "videos": 49,
+    "channels": 1
+  },
+  {
+    "domain": "noellesbookoffer.com",
+    "videos": 49,
+    "channels": 1
+  },
+  {
+    "domain": "teespring.com",
+    "videos": 49,
+    "channels": 4
+  },
+  {
+    "domain": "elle.com",
+    "videos": 48,
+    "channels": 1
+  },
+  {
+    "domain": "gofb.info",
+    "videos": 48,
+    "channels": 1
+  },
+  {
+    "domain": "androidauthority.com",
+    "videos": 47,
+    "channels": 1
+  },
+  {
+    "domain": "kevinstratvert.com",
+    "videos": 47,
+    "channels": 1
+  },
+  {
+    "domain": "shopee.vn",
+    "videos": 47,
+    "channels": 1
+  },
+  {
+    "domain": "anthonyoneal.com",
+    "videos": 45,
+    "channels": 1
+  },
+  {
+    "domain": "calmdownmixtape.com",
+    "videos": 45,
+    "channels": 1
+  },
+  {
+    "domain": "carlosdevis.info",
+    "videos": 45,
+    "channels": 1
+  },
+  {
+    "domain": "gamers.nexus",
+    "videos": 45,
+    "channels": 1
+  },
+  {
+    "domain": "gamersnexus.net",
+    "videos": 45,
+    "channels": 1
+  },
+  {
+    "domain": "fb.com",
+    "videos": 44,
+    "channels": 2
+  },
+  {
+    "domain": "unspeakable.com",
+    "videos": 44,
+    "channels": 2
+  },
+  {
+    "domain": "wixsite.com",
+    "videos": 44,
+    "channels": 1
+  },
+  {
+    "domain": "ziprecruiter.com",
+    "videos": 44,
+    "channels": 3
+  },
+  {
+    "domain": "bybit.eu",
+    "videos": 43,
+    "channels": 1
+  },
+  {
+    "domain": "depositphotos.com",
+    "videos": 43,
+    "channels": 1
+  },
+  {
+    "domain": "krewdistrict.com",
+    "videos": 43,
+    "channels": 1
+  },
+  {
+    "domain": "krewintotheuniverse.com",
+    "videos": 43,
+    "channels": 1
+  },
+  {
+    "domain": "shutterstock.com",
+    "videos": 43,
+    "channels": 1
+  },
+  {
+    "domain": "tested-store.com",
+    "videos": 43,
+    "channels": 1
+  },
+  {
+    "domain": "tiege.com",
+    "videos": 43,
+    "channels": 2
+  },
+  {
+    "domain": "armagazine.com",
+    "videos": 42,
+    "channels": 1
+  },
+  {
+    "domain": "customketoplan.com",
+    "videos": 42,
+    "channels": 1
+  },
+  {
+    "domain": "themeredithstore.ca",
+    "videos": 42,
+    "channels": 1
+  },
+  {
+    "domain": "alphamapp.com",
+    "videos": 41,
+    "channels": 1
+  },
+  {
+    "domain": "alux.com",
+    "videos": 41,
+    "channels": 1
+  },
+  {
+    "domain": "flipboard.com",
+    "videos": 41,
+    "channels": 1
+  },
+  {
+    "domain": "peteandpedro.com",
+    "videos": 41,
+    "channels": 1
+  },
+  {
+    "domain": "realmenrealstyle.com",
+    "videos": 41,
+    "channels": 1
+  },
+  {
+    "domain": "soyummy.com",
+    "videos": 41,
+    "channels": 1
+  },
+  {
+    "domain": "stylescorequiz.com",
+    "videos": 41,
+    "channels": 1
+  },
+  {
+    "domain": "thestylesystem.com",
+    "videos": 41,
+    "channels": 1
+  },
+  {
+    "domain": "airtable.com",
+    "videos": 40,
+    "channels": 1
+  },
+  {
+    "domain": "alpham.com",
+    "videos": 40,
+    "channels": 1
+  },
+  {
+    "domain": "menfluential.com",
+    "videos": 40,
+    "channels": 1
+  },
+  {
+    "domain": "salonposta.com",
+    "videos": 40,
+    "channels": 1
+  },
+  {
+    "domain": "alux.app",
+    "videos": 39,
+    "channels": 1
+  },
+  {
+    "domain": "athleanx.com",
+    "videos": 39,
+    "channels": 2
+  },
+  {
+    "domain": "boosty.to",
+    "videos": 39,
+    "channels": 2
+  },
+  {
+    "domain": "smokinandgrillinwitab.com",
+    "videos": 39,
+    "channels": 1
+  },
+  {
+    "domain": "atmeta.com",
+    "videos": 38,
+    "channels": 2
+  },
+  {
+    "domain": "go.aws",
+    "videos": 38,
+    "channels": 1
+  },
+  {
+    "domain": "hightickettrainer.com",
+    "videos": 38,
+    "channels": 1
+  },
+  {
+    "domain": "worldwatch.news",
+    "videos": 38,
+    "channels": 1
+  },
+  {
+    "domain": "whatnot.com",
+    "videos": 37,
+    "channels": 15
+  },
+  {
+    "domain": "crowdmade.com",
+    "videos": 36,
+    "channels": 1
+  },
+  {
+    "domain": "natashaskitchen.com",
+    "videos": 36,
+    "channels": 1
+  },
+  {
+    "domain": "bookshop.org",
+    "videos": 35,
+    "channels": 2
+  },
+  {
+    "domain": "sheldonxbitfunded.com",
+    "videos": 34,
+    "channels": 1
+  },
+  {
+    "domain": "tastinghistory.com",
+    "videos": 34,
+    "channels": 1
+  },
+  {
+    "domain": "the90dc.com",
+    "videos": 34,
+    "channels": 2
+  },
+  {
+    "domain": "nvidia.com",
+    "videos": 33,
+    "channels": 2
+  },
+  {
+    "domain": "onegengym.com",
+    "videos": 33,
+    "channels": 1
+  },
+  {
+    "domain": "pokemon.co.uk",
+    "videos": 33,
+    "channels": 1
+  },
+  {
+    "domain": "prlifestyle.com",
+    "videos": 33,
+    "channels": 1
+  },
+  {
+    "domain": "beehiiv.com",
+    "videos": 32,
+    "channels": 5
+  },
+  {
+    "domain": "king-keto.com",
+    "videos": 32,
+    "channels": 1
+  },
+  {
+    "domain": "overcast.fm",
+    "videos": 32,
+    "channels": 1
+  },
+  {
+    "domain": "todoenfinanzas.us",
+    "videos": 32,
+    "channels": 1
+  },
+  {
+    "domain": "weatherguardwind.com",
+    "videos": 32,
+    "channels": 1
+  },
+  {
+    "domain": "gentl.mn",
+    "videos": 31,
+    "channels": 1
+  },
+  {
+    "domain": "inspireacademyvietnam.com",
+    "videos": 31,
+    "channels": 1
+  },
+  {
+    "domain": "kriskrohn.com",
+    "videos": 31,
+    "channels": 1
+  },
+  {
+    "domain": "kriskrohn.pro",
+    "videos": 31,
+    "channels": 1
+  },
+  {
+    "domain": "myprotein.com",
+    "videos": 31,
+    "channels": 2
+  },
+  {
+    "domain": "xeetechcare.com",
+    "videos": 31,
+    "channels": 1
+  },
+  {
+    "domain": "eater.com",
+    "videos": 30,
+    "channels": 1
+  },
+  {
+    "domain": "ebay.us",
+    "videos": 30,
+    "channels": 1
+  },
+  {
+    "domain": "firemerch.com",
+    "videos": 30,
+    "channels": 2
+  },
+  {
+    "domain": "goodreads.com",
+    "videos": 30,
+    "channels": 2
+  },
+  {
+    "domain": "nvda.ws",
+    "videos": 30,
+    "channels": 1
+  },
+  {
+    "domain": "phlearn.com",
+    "videos": 30,
+    "channels": 1
+  },
+  {
+    "domain": "amazon.ca",
+    "videos": 29,
+    "channels": 3
+  },
+  {
+    "domain": "dalstrong.com",
+    "videos": 29,
+    "channels": 2
+  },
+  {
+    "domain": "grillblazer.com",
+    "videos": 29,
+    "channels": 2
+  },
+  {
+    "domain": "gugamerch.com",
+    "videos": 29,
+    "channels": 2
+  },
+  {
+    "domain": "latinowallstreet.com",
+    "videos": 29,
+    "channels": 1
+  },
+  {
+    "domain": "leagueoflegends.com",
+    "videos": 29,
+    "channels": 1
+  },
+  {
+    "domain": "maingear.com",
+    "videos": 29,
+    "channels": 1
+  },
+  {
+    "domain": "ply.by",
+    "videos": 29,
+    "channels": 1
+  },
+  {
+    "domain": "riverbendranch.com",
+    "videos": 29,
+    "channels": 2
+  },
+  {
+    "domain": "rumble.com",
+    "videos": 29,
+    "channels": 2
+  },
+  {
+    "domain": "tyearcade.shop",
+    "videos": 29,
+    "channels": 1
+  },
+  {
+    "domain": "crossfit.com",
+    "videos": 28,
+    "channels": 1
+  },
+  {
+    "domain": "epicgames.com",
+    "videos": 28,
+    "channels": 1
+  },
+  {
+    "domain": "kylexbitfunded.com",
+    "videos": 28,
+    "channels": 1
+  },
+  {
+    "domain": "onelink.me",
+    "videos": 28,
+    "channels": 11
+  },
+  {
+    "domain": "solo.to",
+    "videos": 28,
+    "channels": 1
+  },
+  {
+    "domain": "target.com",
+    "videos": 28,
+    "channels": 2
+  },
+  {
+    "domain": "trefa.vn",
+    "videos": 28,
+    "channels": 1
+  },
+  {
+    "domain": "uscreen.io",
+    "videos": 28,
+    "channels": 1
+  },
+  {
+    "domain": "uspoloassn.com",
+    "videos": 28,
+    "channels": 1
+  },
+  {
+    "domain": "barnesandnoble.com",
+    "videos": 27,
+    "channels": 1
+  },
+  {
+    "domain": "bionic.shop",
+    "videos": 27,
+    "channels": 1
+  },
+  {
+    "domain": "booksamillion.com",
+    "videos": 27,
+    "channels": 1
+  },
+  {
+    "domain": "buymeacoffee.com",
+    "videos": 27,
+    "channels": 2
+  },
+  {
+    "domain": "discordapp.com",
+    "videos": 27,
+    "channels": 1
+  },
+  {
+    "domain": "glitchplays.com",
+    "videos": 27,
+    "channels": 1
+  },
+  {
+    "domain": "hudsonbooksellers.com",
+    "videos": 27,
+    "channels": 1
+  },
+  {
+    "domain": "korcrew.com",
+    "videos": 27,
+    "channels": 1
+  },
+  {
+    "domain": "mythic.al",
+    "videos": 27,
+    "channels": 1
+  },
+  {
+    "domain": "preppykitchen.com",
+    "videos": 27,
+    "channels": 1
+  },
+  {
+    "domain": "stan.store",
+    "videos": 27,
+    "channels": 3
+  },
+  {
+    "domain": "blogspot.com",
+    "videos": 26,
+    "channels": 2
+  },
+  {
+    "domain": "chtbl.com",
+    "videos": 26,
+    "channels": 1
+  },
+  {
+    "domain": "crossrope.com",
+    "videos": 26,
+    "channels": 3
+  },
+  {
+    "domain": "inst.cr",
+    "videos": 26,
+    "channels": 1
+  },
+  {
+    "domain": "kentrollins.com",
+    "videos": 26,
+    "channels": 1
+  },
+  {
+    "domain": "link.me",
+    "videos": 26,
+    "channels": 3
+  },
+  {
+    "domain": "linksynergy.com",
+    "videos": 26,
+    "channels": 1
+  },
+  {
+    "domain": "lyft.com",
+    "videos": 26,
+    "channels": 1
+  },
+  {
+    "domain": "rabahm.com",
+    "videos": 26,
+    "channels": 1
+  },
+  {
+    "domain": "rvlv.me",
+    "videos": 26,
+    "channels": 1
+  },
+  {
+    "domain": "wealthclub.id",
+    "videos": 26,
+    "channels": 1
+  },
+  {
+    "domain": "cf.games",
+    "videos": 25,
+    "channels": 1
+  },
+  {
+    "domain": "fb.me",
+    "videos": 25,
+    "channels": 1
+  },
+  {
+    "domain": "financialeducationjeremy.com",
+    "videos": 25,
+    "channels": 1
+  },
+  {
+    "domain": "jeremylefebvre.co",
+    "videos": 25,
+    "channels": 1
+  },
+  {
+    "domain": "shopstcg.com",
+    "videos": 25,
+    "channels": 1
+  },
+  {
+    "domain": "thecookingguy.com",
+    "videos": 25,
+    "channels": 1
+  },
+  {
+    "domain": "thmatc.co",
+    "videos": 25,
+    "channels": 3
+  },
+  {
+    "domain": "usehelm.com",
+    "videos": 25,
+    "channels": 1
+  },
+  {
+    "domain": "whatthechic.com",
+    "videos": 25,
+    "channels": 1
+  },
+  {
+    "domain": "artlist.io",
+    "videos": 24,
+    "channels": 1
+  },
+  {
+    "domain": "beatstars.com",
+    "videos": 24,
+    "channels": 1
+  },
+  {
+    "domain": "dardenmedia.com",
+    "videos": 24,
+    "channels": 1
+  },
+  {
+    "domain": "itemorder.com",
+    "videos": 24,
+    "channels": 1
+  },
+  {
+    "domain": "majorleagueeating.com",
+    "videos": 24,
+    "channels": 1
+  },
+  {
+    "domain": "mconradmedia.com",
+    "videos": 24,
+    "channels": 1
+  },
+  {
+    "domain": "vidiq.com",
+    "videos": 24,
+    "channels": 1
+  },
+  {
+    "domain": "wa.me",
+    "videos": 24,
+    "channels": 2
+  },
+  {
+    "domain": "bbcom.me",
+    "videos": 23,
+    "channels": 1
+  },
+  {
+    "domain": "bytes.dev",
+    "videos": 23,
+    "channels": 1
+  },
+  {
+    "domain": "chatgpt.com",
+    "videos": 23,
+    "channels": 5
+  },
+  {
+    "domain": "exitlag.com",
+    "videos": 23,
+    "channels": 1
+  },
+  {
+    "domain": "fireship.dev",
+    "videos": 23,
+    "channels": 1
+  },
+  {
+    "domain": "rippedroadmap.com",
+    "videos": 23,
+    "channels": 1
+  },
+  {
+    "domain": "scuf.co",
+    "videos": 23,
+    "channels": 1
+  },
+  {
+    "domain": "spoti.fi",
+    "videos": 23,
+    "channels": 2
+  },
+  {
+    "domain": "tradingview.com",
+    "videos": 23,
+    "channels": 4
+  },
+  {
+    "domain": "businessinsider.com",
+    "videos": 22,
+    "channels": 3
+  },
+  {
+    "domain": "drinknutcase.com",
+    "videos": 22,
+    "channels": 1
+  },
+  {
+    "domain": "fire.vip",
+    "videos": 22,
+    "channels": 1
+  },
+  {
+    "domain": "firemerch.app",
+    "videos": 22,
+    "channels": 1
+  },
+  {
+    "domain": "kleinfunding.com",
+    "videos": 22,
+    "channels": 1
+  },
+  {
+    "domain": "kobokofitness.com",
+    "videos": 22,
+    "channels": 1
+  },
+  {
+    "domain": "lunarclient.com",
+    "videos": 22,
+    "channels": 1
+  },
+  {
+    "domain": "teamninja.com",
+    "videos": 22,
+    "channels": 1
+  },
+  {
+    "domain": "xnestorio.store",
+    "videos": 22,
+    "channels": 1
+  },
+  {
+    "domain": "zocdoc.com",
+    "videos": 22,
+    "channels": 10
+  },
+  {
+    "domain": "challengeu2.com",
+    "videos": 21,
+    "channels": 1
+  },
+  {
+    "domain": "gsmarena.com",
+    "videos": 21,
+    "channels": 1
+  },
+  {
+    "domain": "itch.io",
+    "videos": 21,
+    "channels": 5
+  },
+  {
+    "domain": "kartra.com",
+    "videos": 21,
+    "channels": 1
+  },
+  {
+    "domain": "magik.ly",
+    "videos": 21,
+    "channels": 6
+  },
+  {
+    "domain": "alexcostamedia.com",
+    "videos": 20,
+    "channels": 1
+  },
+  {
+    "domain": "allrecipes.com",
+    "videos": 20,
+    "channels": 1
+  },
+  {
+    "domain": "cloakbrand.com",
+    "videos": 20,
+    "channels": 1
+  },
+  {
+    "domain": "jh.live",
+    "videos": 20,
+    "channels": 1
+  },
+  {
+    "domain": "logi.gg",
+    "videos": 20,
+    "channels": 2
+  },
+  {
+    "domain": "samsung.com",
+    "videos": 20,
+    "channels": 2
+  },
+  {
+    "domain": "shopltk.com",
+    "videos": 20,
+    "channels": 3
+  },
+  {
+    "domain": "thiojoe.art",
+    "videos": 20,
+    "channels": 1
+  },
+  {
+    "domain": "thirdlayerofficial.com",
+    "videos": 20,
+    "channels": 1
+  },
+  {
+    "domain": "growyourwealthbootcamp.com",
+    "videos": 19,
+    "channels": 1
+  },
+  {
+    "domain": "igoshevbook.ru",
+    "videos": 19,
+    "channels": 1
+  },
+  {
+    "domain": "loopycases.com",
+    "videos": 19,
+    "channels": 1
+  },
+  {
+    "domain": "nasa.gov",
+    "videos": 19,
+    "channels": 2
+  },
+  {
+    "domain": "zhzhgis.ru",
+    "videos": 19,
+    "channels": 1
+  },
+  {
+    "domain": "blender.org",
+    "videos": 18,
+    "channels": 1
+  },
+  {
+    "domain": "capcut.com",
+    "videos": 18,
+    "channels": 8
+  },
+  {
+    "domain": "fabulous50sapp.com",
+    "videos": 18,
+    "channels": 1
+  },
+  {
+    "domain": "fave.co",
+    "videos": 18,
+    "channels": 2
+  },
+  {
+    "domain": "maxthemeatguy.com",
+    "videos": 18,
+    "channels": 1
+  },
+  {
+    "domain": "akademicrypto.com",
+    "videos": 17,
+    "channels": 1
+  },
+  {
+    "domain": "benmallah.com",
+    "videos": 17,
+    "channels": 2
+  },
+  {
+    "domain": "bpnsupps.com",
+    "videos": 17,
+    "channels": 1
+  },
+  {
+    "domain": "flexlinkspro.com",
+    "videos": 17,
+    "channels": 1
+  },
+  {
+    "domain": "gohighlevel.com",
+    "videos": 17,
+    "channels": 1
+  },
+  {
+    "domain": "jessakae.com",
+    "videos": 17,
+    "channels": 1
+  },
+  {
+    "domain": "jumpropedudes.tv",
+    "videos": 17,
+    "channels": 1
+  },
+  {
+    "domain": "laurenzside.com",
+    "videos": 17,
+    "channels": 1
+  },
+  {
+    "domain": "lstoast.store",
+    "videos": 17,
+    "channels": 1
+  },
+  {
+    "domain": "mscbd.fm",
+    "videos": 17,
+    "channels": 1
+  },
+  {
+    "domain": "nickbare.com",
+    "videos": 17,
+    "channels": 1
+  },
+  {
+    "domain": "nickbarefitness.app",
+    "videos": 17,
+    "channels": 1
+  },
+  {
+    "domain": "rmrs1.com",
+    "videos": 17,
+    "channels": 1
+  },
+  {
+    "domain": "saily.com",
+    "videos": 17,
+    "channels": 10
+  },
+  {
+    "domain": "ternakuang.id",
+    "videos": 17,
+    "channels": 1
+  },
+  {
+    "domain": "zerotoamillion.com",
+    "videos": 17,
+    "channels": 1
+  },
+  {
+    "domain": "1shotenergy.com",
+    "videos": 16,
+    "channels": 1
+  },
+  {
+    "domain": "compoundeddaily.com",
+    "videos": 16,
+    "channels": 1
+  },
+  {
+    "domain": "flickr.com",
+    "videos": 16,
+    "channels": 1
+  },
+  {
+    "domain": "funvest.com",
+    "videos": 16,
+    "channels": 1
+  },
+  {
+    "domain": "homewild.shop",
+    "videos": 16,
+    "channels": 1
+  },
+  {
+    "domain": "lickd.co",
+    "videos": 16,
+    "channels": 2
+  },
+  {
+    "domain": "modrinth.com",
+    "videos": 16,
+    "channels": 4
+  },
+  {
+    "domain": "sharknumbers.com",
+    "videos": 16,
+    "channels": 1
+  },
+  {
+    "domain": "ycrootaccess.com",
+    "videos": 16,
+    "channels": 1
+  },
+  {
+    "domain": "zachstechturf.com",
+    "videos": 16,
+    "channels": 1
+  },
+  {
+    "domain": "zttbuildhelp.com",
+    "videos": 16,
+    "channels": 1
+  },
+  {
+    "domain": "zttbuilds.com",
+    "videos": 16,
+    "channels": 1
+  },
+  {
+    "domain": "benshotels.com",
+    "videos": 15,
+    "channels": 1
+  },
+  {
+    "domain": "creatorlink.shop",
+    "videos": 15,
+    "channels": 2
+  },
+  {
+    "domain": "gravitywrite.com",
+    "videos": 15,
+    "channels": 1
+  },
+  {
+    "domain": "growwithjo.com",
+    "videos": 15,
+    "channels": 1
+  },
+  {
+    "domain": "harpersbazaar.com",
+    "videos": 15,
+    "channels": 1
+  },
+  {
+    "domain": "howmoneyworkslibrary.com",
+    "videos": 15,
+    "channels": 1
+  },
+  {
+    "domain": "kickstarter.com",
+    "videos": 15,
+    "channels": 7
+  },
+  {
+    "domain": "mkbhd.com",
+    "videos": 15,
+    "channels": 1
+  },
+  {
+    "domain": "muscularstrength.com",
+    "videos": 15,
+    "channels": 1
+  },
+  {
+    "domain": "strengthside.com",
+    "videos": 15,
+    "channels": 1
+  },
+  {
+    "domain": "atvi.com",
+    "videos": 14,
+    "channels": 1
+  },
+  {
+    "domain": "cleananddelicious.com",
+    "videos": 14,
+    "channels": 1
+  },
+  {
+    "domain": "coinw.com",
+    "videos": 14,
+    "channels": 1
+  },
+  {
+    "domain": "dashery.com",
+    "videos": 14,
+    "channels": 1
+  },
+  {
+    "domain": "denymontana.com",
+    "videos": 14,
+    "channels": 1
+  },
+  {
+    "domain": "ethobot.net",
+    "videos": 14,
+    "channels": 1
+  },
+  {
+    "domain": "fabulous50s.com",
+    "videos": 14,
+    "channels": 1
+  },
+  {
+    "domain": "finstream.tv",
+    "videos": 14,
+    "channels": 1
+  },
+  {
+    "domain": "funfitt.com",
+    "videos": 14,
+    "channels": 1
+  },
+  {
+    "domain": "kalshi.com",
+    "videos": 14,
+    "channels": 1
+  },
+  {
+    "domain": "microsoft.com",
+    "videos": 14,
+    "channels": 5
+  },
+  {
+    "domain": "milamila.com",
+    "videos": 14,
+    "channels": 1
+  },
+  {
+    "domain": "mpbienestar.com",
+    "videos": 14,
+    "channels": 1
+  },
+  {
+    "domain": "pinterest.com.au",
+    "videos": 14,
+    "channels": 1
+  },
+  {
+    "domain": "tradestars.xyz",
+    "videos": 14,
+    "channels": 1
+  },
+  {
+    "domain": "tronicsfix.com",
+    "videos": 14,
+    "channels": 1
+  },
+  {
+    "domain": "tronicsfixforum.com",
+    "videos": 14,
+    "channels": 1
+  },
+  {
+    "domain": "warrior.app",
+    "videos": 14,
+    "channels": 1
+  },
+  {
+    "domain": "yellowdude.co",
+    "videos": 14,
+    "channels": 1
+  },
+  {
+    "domain": "aybl.com",
+    "videos": 13,
+    "channels": 1
+  },
+  {
+    "domain": "bigmode.com",
+    "videos": 13,
+    "channels": 1
+  },
+  {
+    "domain": "cash.me",
+    "videos": 13,
+    "channels": 1
+  },
+  {
+    "domain": "hasfit.com",
+    "videos": 13,
+    "channels": 1
+  },
+  {
+    "domain": "hasfitpersonaltrainer.com",
+    "videos": 13,
+    "channels": 1
+  },
+  {
+    "domain": "ign.com",
+    "videos": 13,
+    "channels": 4
+  },
+  {
+    "domain": "kit.com",
+    "videos": 13,
+    "channels": 1
+  },
+  {
+    "domain": "lava.top",
+    "videos": 13,
+    "channels": 1
+  },
+  {
+    "domain": "mrandmrsmuscle.com",
+    "videos": 13,
+    "channels": 1
+  },
+  {
+    "domain": "nytimes.com",
+    "videos": 13,
+    "channels": 5
+  },
+  {
+    "domain": "onfinance.org",
+    "videos": 13,
+    "channels": 1
+  },
+  {
+    "domain": "salemtechsperts.com",
+    "videos": 13,
+    "channels": 1
+  },
+  {
+    "domain": "turkuazkitchen.com",
+    "videos": 13,
+    "channels": 1
+  },
+  {
+    "domain": "tylerpathfit.com",
+    "videos": 13,
+    "channels": 1
+  },
+  {
+    "domain": "viralcontentarchitect.com",
+    "videos": 13,
+    "channels": 1
+  },
+  {
+    "domain": "yeesterpaste.com",
+    "videos": 13,
+    "channels": 1
+  },
+  {
+    "domain": "zhzhgis-cook.ru",
+    "videos": 13,
+    "channels": 1
+  },
+  {
+    "domain": "betterleaf.cc",
+    "videos": 12,
+    "channels": 1
+  },
+  {
+    "domain": "betterleaf.co",
+    "videos": 12,
+    "channels": 1
+  },
+  {
+    "domain": "fulu.org",
+    "videos": 12,
+    "channels": 1
+  },
+  {
+    "domain": "futunn.com",
+    "videos": 12,
+    "channels": 1
+  },
+  {
+    "domain": "growingbar.co",
+    "videos": 12,
+    "channels": 1
+  },
+  {
+    "domain": "harrisonnevel.com",
+    "videos": 12,
+    "channels": 1
+  },
+  {
+    "domain": "leafolio.co",
+    "videos": 12,
+    "channels": 1
+  },
+  {
+    "domain": "lnkd.in",
+    "videos": 12,
+    "channels": 2
+  },
+  {
+    "domain": "magnvs.io",
+    "videos": 12,
+    "channels": 1
+  },
+  {
+    "domain": "nickskitchen.com",
+    "videos": 12,
+    "channels": 1
+  },
+  {
+    "domain": "osmokitchen.com",
+    "videos": 12,
+    "channels": 1
+  },
+  {
+    "domain": "propstoreauction.com",
+    "videos": 12,
+    "channels": 1
+  },
+  {
+    "domain": "stockanalysis.com",
+    "videos": 12,
+    "channels": 1
+  },
+  {
+    "domain": "sungrowpower.com",
+    "videos": 12,
+    "channels": 1
+  },
+  {
+    "domain": "theoryverse.tv",
+    "videos": 12,
+    "channels": 2
+  },
+  {
+    "domain": "tmafx.com",
+    "videos": 12,
+    "channels": 1
+  },
+  {
+    "domain": "tomsvoiceovers.co.uk",
+    "videos": 12,
+    "channels": 1
+  },
+  {
+    "domain": "wise.com",
+    "videos": 12,
+    "channels": 1
+  },
+  {
+    "domain": "wonderfest.com",
+    "videos": 12,
+    "channels": 1
+  },
+  {
+    "domain": "8capchallenges.com",
+    "videos": 11,
+    "channels": 1
+  },
+  {
+    "domain": "ca.gov",
+    "videos": 11,
+    "channels": 1
+  },
+  {
+    "domain": "direct.me",
+    "videos": 11,
+    "channels": 1
+  },
+  {
+    "domain": "efani.com",
+    "videos": 11,
+    "channels": 1
+  },
+  {
+    "domain": "learnplanprofit.com",
+    "videos": 11,
+    "channels": 1
+  },
+  {
+    "domain": "mastodon.social",
+    "videos": 11,
+    "channels": 1
+  },
+  {
+    "domain": "mybrokerbuddy.com",
+    "videos": 11,
+    "channels": 1
+  },
+  {
+    "domain": "ntck.co",
+    "videos": 11,
+    "channels": 1
+  },
+  {
+    "domain": "provecho.co",
+    "videos": 11,
+    "channels": 1
+  },
+  {
+    "domain": "reuters.com",
+    "videos": 11,
+    "channels": 2
+  },
+  {
+    "domain": "river.com",
+    "videos": 11,
+    "channels": 1
+  },
+  {
+    "domain": "shopseabeyond.com",
+    "videos": 11,
+    "channels": 1
+  },
+  {
+    "domain": "swingtradinglab.com",
+    "videos": 11,
+    "channels": 1
+  },
+  {
+    "domain": "tidd.ly",
+    "videos": 11,
+    "channels": 5
+  },
+  {
+    "domain": "undecided.link",
+    "videos": 11,
+    "channels": 1
+  },
+  {
+    "domain": "undecided.tech",
+    "videos": 11,
+    "channels": 1
+  },
+  {
+    "domain": "wbfuniversity.com",
+    "videos": 11,
+    "channels": 1
+  },
+  {
+    "domain": "whiteboardfinance.com",
+    "videos": 11,
+    "channels": 1
+  },
+  {
+    "domain": "yrxtrk.com",
+    "videos": 11,
+    "channels": 1
+  },
+  {
+    "domain": "amzlink.to",
+    "videos": 10,
+    "channels": 3
+  },
+  {
+    "domain": "chloeting.com",
+    "videos": 10,
+    "channels": 1
+  },
+  {
+    "domain": "chrissain.com",
+    "videos": 10,
+    "channels": 1
+  },
+  {
+    "domain": "cutlerclub.com",
+    "videos": 10,
+    "channels": 1
+  },
+  {
+    "domain": "dada.link",
+    "videos": 10,
+    "channels": 4
+  },
+  {
+    "domain": "epomaker.com",
+    "videos": 10,
+    "channels": 1
+  },
+  {
+    "domain": "hyperurl.co",
+    "videos": 10,
+    "channels": 1
+  },
+  {
+    "domain": "jaycutler.club",
+    "videos": 10,
+    "channels": 1
+  },
+  {
+    "domain": "jaycutler.com",
+    "videos": 10,
+    "channels": 1
+  },
+  {
+    "domain": "jaycutlershop.com",
+    "videos": 10,
+    "channels": 1
+  },
+  {
+    "domain": "kineticlabs.store",
+    "videos": 10,
+    "channels": 1
+  },
+  {
+    "domain": "megafitmeals.com",
+    "videos": 10,
+    "channels": 1
+  },
+  {
+    "domain": "movementbydavid.com",
+    "videos": 10,
+    "channels": 1
+  },
+  {
+    "domain": "myfitnessmaestro.com",
+    "videos": 10,
+    "channels": 1
+  },
+  {
+    "domain": "namimatcha.com",
+    "videos": 10,
+    "channels": 1
+  },
+  {
+    "domain": "ncs.io",
+    "videos": 10,
+    "channels": 4
+  },
+  {
+    "domain": "onebodyla.com",
+    "videos": 10,
+    "channels": 1
+  },
+  {
+    "domain": "t2m.io",
+    "videos": 10,
+    "channels": 3
+  },
+  {
+    "domain": "trtkingdom.com",
+    "videos": 10,
+    "channels": 1
+  },
+  {
+    "domain": "wondercare.com",
+    "videos": 10,
+    "channels": 1
+  },
+  {
+    "domain": "academymuseum.org",
+    "videos": 9,
+    "channels": 1
+  },
+  {
+    "domain": "accio.com",
+    "videos": 9,
+    "channels": 7
+  },
+  {
+    "domain": "acortar.link",
+    "videos": 9,
+    "channels": 1
+  },
+  {
+    "domain": "aifreedomlife.com",
+    "videos": 9,
+    "channels": 1
+  },
+  {
+    "domain": "app.link",
+    "videos": 9,
+    "channels": 2
+  },
+  {
+    "domain": "archive.org",
+    "videos": 9,
+    "channels": 4
+  },
+  {
+    "domain": "forthepeople.com",
+    "videos": 9,
+    "channels": 3
+  },
+  {
+    "domain": "gbrasilfit.com.br",
+    "videos": 9,
+    "channels": 1
+  },
+  {
+    "domain": "hipyo.co",
+    "videos": 9,
+    "channels": 1
+  },
+  {
+    "domain": "hometownbygabi.com",
+    "videos": 9,
+    "channels": 1
+  },
+  {
+    "domain": "hpfl.store",
+    "videos": 9,
+    "channels": 1
+  },
+  {
+    "domain": "kick.com",
+    "videos": 9,
+    "channels": 2
+  },
+  {
+    "domain": "larrywheels.com",
+    "videos": 9,
+    "channels": 1
+  },
+  {
+    "domain": "maxjerky.com",
+    "videos": 9,
+    "channels": 1
+  },
+  {
+    "domain": "netflix.com",
+    "videos": 9,
+    "channels": 6
+  },
+  {
+    "domain": "oldheadcomic.com",
+    "videos": 9,
+    "channels": 1
+  },
+  {
+    "domain": "pixai.art",
+    "videos": 9,
+    "channels": 3
+  },
+  {
+    "domain": "playbookapp.io",
+    "videos": 9,
+    "channels": 1
+  },
+  {
+    "domain": "pod.link",
+    "videos": 9,
+    "channels": 1
+  },
+  {
+    "domain": "solacehealth.com",
+    "videos": 9,
+    "channels": 1
+  },
+  {
+    "domain": "thegravgear.com",
+    "videos": 9,
+    "channels": 1
+  },
+  {
+    "domain": "tradinglab.ai",
+    "videos": 9,
+    "channels": 1
+  },
+  {
+    "domain": "uqr.to",
+    "videos": 9,
+    "channels": 1
+  },
+  {
+    "domain": "wsj.com",
+    "videos": 9,
+    "channels": 1
+  },
+  {
+    "domain": "allout.game",
+    "videos": 8,
+    "channels": 1
+  },
+  {
+    "domain": "beardedbutchers.com",
+    "videos": 8,
+    "channels": 1
+  },
+  {
+    "domain": "binance.com",
+    "videos": 8,
+    "channels": 3
+  },
+  {
+    "domain": "bitfundedxpedrosilva.com",
+    "videos": 8,
+    "channels": 1
+  },
+  {
+    "domain": "ck.page",
+    "videos": 8,
+    "channels": 1
+  },
+  {
+    "domain": "claude.ai",
+    "videos": 8,
+    "channels": 3
+  },
+  {
+    "domain": "ergolifefitness.com",
+    "videos": 8,
+    "channels": 1
+  },
+  {
+    "domain": "flow.page",
+    "videos": 8,
+    "channels": 1
+  },
+  {
+    "domain": "flowcode.com",
+    "videos": 8,
+    "channels": 1
+  },
+  {
+    "domain": "freshsupps.com",
+    "videos": 8,
+    "channels": 1
+  },
+  {
+    "domain": "fundednext.com",
+    "videos": 8,
+    "channels": 1
+  },
+  {
+    "domain": "giovanaguido.com.br",
+    "videos": 8,
+    "channels": 1
+  },
+  {
+    "domain": "ifixit.com",
+    "videos": 8,
+    "channels": 1
+  },
+  {
+    "domain": "lttstore.com",
+    "videos": 8,
+    "channels": 1
+  },
+  {
+    "domain": "moneypickle.com",
+    "videos": 8,
+    "channels": 1
+  },
+  {
+    "domain": "myrongainesx.store",
+    "videos": 8,
+    "channels": 1
+  },
+  {
+    "domain": "opus.pro",
+    "videos": 8,
+    "channels": 5
+  },
+  {
+    "domain": "prestonplayz.gg",
+    "videos": 8,
+    "channels": 2
+  },
+  {
+    "domain": "rblx.co",
+    "videos": 8,
+    "channels": 1
+  },
+  {
+    "domain": "rmg.gg",
+    "videos": 8,
+    "channels": 5
+  },
+  {
+    "domain": "snipercommunication.com",
+    "videos": 8,
+    "channels": 1
+  },
+  {
+    "domain": "streamyard.com",
+    "videos": 8,
+    "channels": 2
+  },
+  {
+    "domain": "the3dprintingnerd.com",
+    "videos": 8,
+    "channels": 1
+  },
+  {
+    "domain": "theorywear.store",
+    "videos": 8,
+    "channels": 2
+  },
+  {
+    "domain": "tlfapparel.com",
+    "videos": 8,
+    "channels": 1
+  },
+  {
+    "domain": "volitionbeauty.com",
+    "videos": 8,
+    "channels": 1
+  },
+  {
+    "domain": "wl.tools",
+    "videos": 8,
+    "channels": 1
+  },
+  {
+    "domain": "youngla.com",
+    "videos": 8,
+    "channels": 1
+  },
+  {
+    "domain": "333beverlyhills.com",
+    "videos": 7,
+    "channels": 1
+  },
+  {
+    "domain": "airbnb.com",
+    "videos": 7,
+    "channels": 2
+  },
+  {
+    "domain": "aka.ms",
+    "videos": 7,
+    "channels": 1
+  },
+  {
+    "domain": "bankrate.com",
+    "videos": 7,
+    "channels": 4
+  },
+  {
+    "domain": "beardbrand.com",
+    "videos": 7,
+    "channels": 1
+  },
+  {
+    "domain": "charthackers.com",
+    "videos": 7,
+    "channels": 1
+  },
+  {
+    "domain": "dbrand.com",
+    "videos": 7,
+    "channels": 2
+  },
+  {
+    "domain": "dubly.ai",
+    "videos": 7,
+    "channels": 1
+  },
+  {
+    "domain": "etsy.com",
+    "videos": 7,
+    "channels": 4
+  },
+  {
+    "domain": "grahamstephan.com",
+    "videos": 7,
+    "channels": 1
+  },
+  {
+    "domain": "kmail-lists.com",
+    "videos": 7,
+    "channels": 1
+  },
+  {
+    "domain": "lifebymikeg.com",
+    "videos": 7,
+    "channels": 1
+  },
+  {
+    "domain": "lolesports.com",
+    "videos": 7,
+    "channels": 1
+  },
+  {
+    "domain": "micro.center",
+    "videos": 7,
+    "channels": 3
+  },
+  {
+    "domain": "microsoft.ai",
+    "videos": 7,
+    "channels": 1
+  },
+  {
+    "domain": "networkchuck.com",
+    "videos": 7,
+    "channels": 1
+  },
+  {
+    "domain": "nyu.edu",
+    "videos": 7,
+    "channels": 2
+  },
+  {
+    "domain": "pcgamer.com",
+    "videos": 7,
+    "channels": 4
+  },
+  {
+    "domain": "poshmark.com",
+    "videos": 7,
+    "channels": 1
+  },
+  {
+    "domain": "prsciences.com",
+    "videos": 7,
+    "channels": 1
+  },
+  {
+    "domain": "revolut.com",
+    "videos": 7,
+    "channels": 5
+  },
+  {
+    "domain": "rosehan.com",
+    "videos": 7,
+    "channels": 1
+  },
+  {
+    "domain": "smartrisk.net",
+    "videos": 7,
+    "channels": 1
+  },
+  {
+    "domain": "soundcore.tech",
+    "videos": 7,
+    "channels": 6
+  },
+  {
+    "domain": "teachingmensfashion.com",
+    "videos": 7,
+    "channels": 1
+  },
+  {
+    "domain": "txflow.com",
+    "videos": 7,
+    "channels": 1
+  },
+  {
+    "domain": "typeform.com",
+    "videos": 7,
+    "channels": 2
+  },
+  {
+    "domain": "vincentchan.co",
+    "videos": 7,
+    "channels": 1
+  },
+  {
+    "domain": "247terminal.com",
+    "videos": 6,
+    "channels": 1
+  },
+  {
+    "domain": "academycollection.org",
+    "videos": 6,
+    "channels": 1
+  },
+  {
+    "domain": "arxiv.org",
+    "videos": 6,
+    "channels": 2
+  },
+  {
+    "domain": "bequiet.com",
+    "videos": 6,
+    "channels": 1
+  },
+  {
+    "domain": "blakemenard.com",
+    "videos": 6,
+    "channels": 1
+  },
+  {
+    "domain": "claude.com",
+    "videos": 6,
+    "channels": 3
+  },
+  {
+    "domain": "collarsandco.com",
+    "videos": 6,
+    "channels": 2
+  },
+  {
+    "domain": "community.com",
+    "videos": 6,
+    "channels": 1
+  },
+  {
+    "domain": "cookunity.com",
+    "videos": 6,
+    "channels": 4
+  },
+  {
+    "domain": "esntls.co",
+    "videos": 6,
+    "channels": 1
+  },
+  {
+    "domain": "extrememusic.com",
+    "videos": 6,
+    "channels": 2
+  },
+  {
+    "domain": "fgteev.com",
+    "videos": 6,
+    "channels": 1
+  },
+  {
+    "domain": "flexclip.com",
+    "videos": 6,
+    "channels": 1
+  },
+  {
+    "domain": "flimflam.shop",
+    "videos": 6,
+    "channels": 1
+  },
+  {
+    "domain": "forbes.com",
+    "videos": 6,
+    "channels": 3
+  },
+  {
+    "domain": "fortune.com",
+    "videos": 6,
+    "channels": 1
+  },
+  {
+    "domain": "genspark.ai",
+    "videos": 6,
+    "channels": 5
+  },
+  {
+    "domain": "goldentrinitygroup.com",
+    "videos": 6,
+    "channels": 1
+  },
+  {
+    "domain": "granola.ai",
+    "videos": 6,
+    "channels": 3
+  },
+  {
+    "domain": "gusto.com",
+    "videos": 6,
+    "channels": 2
+  },
+  {
+    "domain": "hastybake.com",
+    "videos": 6,
+    "channels": 1
+  },
+  {
+    "domain": "hegrooming.co",
+    "videos": 6,
+    "channels": 1
+  },
+  {
+    "domain": "hoo.be",
+    "videos": 6,
+    "channels": 1
+  },
+  {
+    "domain": "https",
+    "videos": 6,
+    "channels": 1
+  },
+  {
+    "domain": "ihascupquake.com",
+    "videos": 6,
+    "channels": 1
+  },
+  {
+    "domain": "instantramen.com",
+    "videos": 6,
+    "channels": 1
+  },
+  {
+    "domain": "kine.to",
+    "videos": 6,
+    "channels": 1
+  },
+  {
+    "domain": "lunarbeauty.com",
+    "videos": 6,
+    "channels": 1
+  },
+  {
+    "domain": "maangchi.com",
+    "videos": 6,
+    "channels": 1
+  },
+  {
+    "domain": "metro2bandklan.com",
+    "videos": 6,
+    "channels": 1
+  },
+  {
+    "domain": "minimla.co",
+    "videos": 6,
+    "channels": 1
+  },
+  {
+    "domain": "mrbeast.store",
+    "videos": 6,
+    "channels": 2
+  },
+  {
+    "domain": "nber.org",
+    "videos": 6,
+    "channels": 2
+  },
+  {
+    "domain": "nexo.com",
+    "videos": 6,
+    "channels": 3
+  },
+  {
+    "domain": "northwestregisteredagent.com",
+    "videos": 6,
+    "channels": 1
+  },
+  {
+    "domain": "omorpho.com",
+    "videos": 6,
+    "channels": 1
+  },
+  {
+    "domain": "oscars.org",
+    "videos": 6,
+    "channels": 1
+  },
+  {
+    "domain": "pewresearch.org",
+    "videos": 6,
+    "channels": 2
+  },
+  {
+    "domain": "refinery29.com",
+    "videos": 6,
+    "channels": 1
+  },
+  {
+    "domain": "rosannapansino.com",
+    "videos": 6,
+    "channels": 1
+  },
+  {
+    "domain": "rossmanngroup.com",
+    "videos": 6,
+    "channels": 1
+  },
+  {
+    "domain": "rugiet.com",
+    "videos": 6,
+    "channels": 2
+  },
+  {
+    "domain": "short.gy",
+    "videos": 6,
+    "channels": 3
+  },
+  {
+    "domain": "superhuman.com",
+    "videos": 6,
+    "channels": 3
+  },
+  {
+    "domain": "tartecosmetics.com",
+    "videos": 6,
+    "channels": 1
+  },
+  {
+    "domain": "thegainzcenter.com",
+    "videos": 6,
+    "channels": 1
+  },
+  {
+    "domain": "transcendcompany.com",
+    "videos": 6,
+    "channels": 1
+  },
+  {
+    "domain": "websitelearners.com",
+    "videos": 6,
+    "channels": 1
+  },
+  {
+    "domain": "wikipedia.org",
+    "videos": 6,
+    "channels": 5
+  },
+  {
+    "domain": "wisprflow.ai",
+    "videos": 6,
+    "channels": 4
+  },
+  {
+    "domain": "247research.trade",
+    "videos": 5,
+    "channels": 1
+  },
+  {
+    "domain": "alnk.to",
+    "videos": 5,
+    "channels": 1
+  },
+  {
+    "domain": "ankerfast.club",
+    "videos": 5,
+    "channels": 4
+  },
+  {
+    "domain": "beatsaver.com",
+    "videos": 5,
+    "channels": 1
+  },
+  {
+    "domain": "brianjung.co",
+    "videos": 5,
+    "channels": 1
+  },
+  {
+    "domain": "buffdudes.us",
+    "videos": 5,
+    "channels": 1
+  },
+  {
+    "domain": "cnn.com",
+    "videos": 5,
+    "channels": 3
+  },
+  {
+    "domain": "coderabbit.link",
+    "videos": 5,
+    "channels": 2
+  },
+  {
+    "domain": "continuumcon.com",
+    "videos": 5,
+    "channels": 1
+  },
+  {
+    "domain": "coworkacademy.ai",
+    "videos": 5,
+    "channels": 1
+  },
+  {
+    "domain": "cybag.com",
+    "videos": 5,
+    "channels": 1
+  },
+  {
+    "domain": "doobymart.com",
+    "videos": 5,
+    "channels": 1
+  },
+  {
+    "domain": "ea.com",
+    "videos": 5,
+    "channels": 4
+  },
+  {
+    "domain": "essenrecipes.com",
+    "videos": 5,
+    "channels": 1
+  },
+  {
+    "domain": "fashionnova.com",
+    "videos": 5,
+    "channels": 1
+  },
+  {
+    "domain": "giztop.com",
+    "videos": 5,
+    "channels": 1
+  },
+  {
+    "domain": "ground.news",
+    "videos": 5,
+    "channels": 4
+  },
+  {
+    "domain": "internetcomputer.org",
+    "videos": 5,
+    "channels": 1
+  },
+  {
+    "domain": "jeffsu.org",
+    "videos": 5,
+    "channels": 1
+  },
+  {
+    "domain": "jumpropedudes.com",
+    "videos": 5,
+    "channels": 1
+  },
+  {
+    "domain": "kaizen.gg",
+    "videos": 5,
+    "channels": 1
+  },
+  {
+    "domain": "latinowallstreet.co",
+    "videos": 5,
+    "channels": 1
+  },
+  {
+    "domain": "meetfabric.com",
+    "videos": 5,
+    "channels": 1
+  },
+  {
+    "domain": "mikerashid.com",
+    "videos": 5,
+    "channels": 1
+  },
+  {
+    "domain": "milartmarroquin.com",
+    "videos": 5,
+    "channels": 1
+  },
+  {
+    "domain": "msshiandmrhe.com",
+    "videos": 5,
+    "channels": 1
+  },
+  {
+    "domain": "music.apple",
+    "videos": 5,
+    "channels": 1
+  },
+  {
+    "domain": "myconquering.com",
+    "videos": 5,
+    "channels": 1
+  },
+  {
+    "domain": "nih.gov",
+    "videos": 5,
+    "channels": 3
+  },
+  {
+    "domain": "noellesnewbook.com",
+    "videos": 5,
+    "channels": 1
+  },
+  {
+    "domain": "odoo.com",
+    "videos": 5,
+    "channels": 3
+  },
+  {
+    "domain": "pressplay.cc",
+    "videos": 5,
+    "channels": 1
+  },
+  {
+    "domain": "sovrn.co",
+    "videos": 5,
+    "channels": 1
+  },
+  {
+    "domain": "stlouisfed.org",
+    "videos": 5,
+    "channels": 1
+  },
+  {
+    "domain": "storyblocks.com",
+    "videos": 5,
+    "channels": 1
+  },
+  {
+    "domain": "taxfreewealthbook.com",
+    "videos": 5,
+    "channels": 1
+  },
+  {
+    "domain": "techcrunch.com",
+    "videos": 5,
+    "channels": 2
+  },
+  {
+    "domain": "tello.com",
+    "videos": 5,
+    "channels": 3
+  },
+  {
+    "domain": "tfwadvisors.us",
+    "videos": 5,
+    "channels": 1
+  },
+  {
+    "domain": "thursdayboots.com",
+    "videos": 5,
+    "channels": 2
+  },
+  {
+    "domain": "time.com",
+    "videos": 5,
+    "channels": 2
+  },
+  {
+    "domain": "tomshardware.com",
+    "videos": 5,
+    "channels": 2
+  },
+  {
+    "domain": "upwork.com",
+    "videos": 5,
+    "channels": 1
+  },
+  {
+    "domain": "variety.com",
+    "videos": 5,
+    "channels": 2
+  },
+  {
+    "domain": "vestafitness.com",
+    "videos": 5,
+    "channels": 1
+  },
+  {
+    "domain": "videogameschronicle.com",
+    "videos": 5,
+    "channels": 1
+  },
+  {
+    "domain": "wealthability.com",
+    "videos": 5,
+    "channels": 1
+  },
+  {
+    "domain": "yandex.com",
+    "videos": 5,
+    "channels": 1
+  },
+  {
+    "domain": "7tiv.net",
+    "videos": 4,
+    "channels": 2
+  },
+  {
+    "domain": "alexeubankcoaching.com",
+    "videos": 4,
+    "channels": 1
+  },
+  {
+    "domain": "anydesk.com",
+    "videos": 4,
+    "channels": 2
+  },
+  {
+    "domain": "autodraft.in",
+    "videos": 4,
+    "channels": 1
+  },
+  {
+    "domain": "azoth-peptides.com",
+    "videos": 4,
+    "channels": 1
+  },
+  {
+    "domain": "babi.sh",
+    "videos": 4,
+    "channels": 1
+  },
+  {
+    "domain": "banggood.com",
+    "videos": 4,
+    "channels": 1
+  },
+  {
+    "domain": "base44.com",
+    "videos": 4,
+    "channels": 1
+  },
+  {
+    "domain": "battlefy.com",
+    "videos": 4,
+    "channels": 1
+  },
+  {
+    "domain": "equipfoods.com",
+    "videos": 4,
+    "channels": 1
+  },
+  {
+    "domain": "ethos.com",
+    "videos": 4,
+    "channels": 1
+  },
+  {
+    "domain": "evenrealities.bio",
+    "videos": 4,
+    "channels": 2
+  },
+  {
+    "domain": "eventbrite.com",
+    "videos": 4,
+    "channels": 4
+  },
+  {
+    "domain": "facet.com",
+    "videos": 4,
+    "channels": 1
+  },
+  {
+    "domain": "falconnorthwest.com.",
+    "videos": 4,
+    "channels": 1
+  },
+  {
+    "domain": "fanduel.com",
+    "videos": 4,
+    "channels": 1
+  },
+  {
+    "domain": "feastables.com",
+    "videos": 4,
+    "channels": 2
+  },
+  {
+    "domain": "flg.top",
+    "videos": 4,
+    "channels": 3
+  },
+  {
+    "domain": "frankmedrano.com",
+    "videos": 4,
+    "channels": 1
+  },
+  {
+    "domain": "freetouse.com",
+    "videos": 4,
+    "channels": 1
+  },
+  {
+    "domain": "gamedeveloper.com",
+    "videos": 4,
+    "channels": 4
+  },
+  {
+    "domain": "gornation.com",
+    "videos": 4,
+    "channels": 1
+  },
+  {
+    "domain": "gym.sh",
+    "videos": 4,
+    "channels": 1
+  },
+  {
+    "domain": "herschel.com",
+    "videos": 4,
+    "channels": 1
+  },
+  {
+    "domain": "hi3d.ai",
+    "videos": 4,
+    "channels": 4
+  },
+  {
+    "domain": "huggingface.co",
+    "videos": 4,
+    "channels": 2
+  },
+  {
+    "domain": "igorvoitenko.com",
+    "videos": 4,
+    "channels": 1
+  },
+  {
+    "domain": "joingelt.com",
+    "videos": 4,
+    "channels": 1
+  },
+  {
+    "domain": "joinplaybook.com",
+    "videos": 4,
+    "channels": 1
+  },
+  {
+    "domain": "kimi.com",
+    "videos": 4,
+    "channels": 2
+  },
+  {
+    "domain": "knbefx.com",
+    "videos": 4,
+    "channels": 1
+  },
+  {
+    "domain": "kotaku.com",
+    "videos": 4,
+    "channels": 2
+  },
+  {
+    "domain": "load.gg",
+    "videos": 4,
+    "channels": 2
+  },
+  {
+    "domain": "ltk.com",
+    "videos": 4,
+    "channels": 2
+  },
+  {
+    "domain": "lvnta.com",
+    "videos": 4,
+    "channels": 2
+  },
+  {
+    "domain": "masterclass.com",
+    "videos": 4,
+    "channels": 2
+  },
+  {
+    "domain": "milivineboutique.com",
+    "videos": 4,
+    "channels": 1
+  },
+  {
+    "domain": "musttravelkorea.com",
+    "videos": 4,
+    "channels": 1
+  },
+  {
+    "domain": "nbcnews.com",
+    "videos": 4,
+    "channels": 2
+  },
+  {
+    "domain": "netsuite.ai",
+    "videos": 4,
+    "channels": 2
+  },
+  {
+    "domain": "noellesfreetraining.com",
+    "videos": 4,
+    "channels": 1
+  },
+  {
+    "domain": "npr.org",
+    "videos": 4,
+    "channels": 1
+  },
+  {
+    "domain": "obsw.it",
+    "videos": 4,
+    "channels": 1
+  },
+  {
+    "domain": "oiioii.ai",
+    "videos": 4,
+    "channels": 4
+  },
+  {
+    "domain": "one-tab.com",
+    "videos": 4,
+    "channels": 1
+  },
+  {
+    "domain": "onelink.to",
+    "videos": 4,
+    "channels": 1
+  },
+  {
+    "domain": "oss300.com",
+    "videos": 4,
+    "channels": 1
+  },
+  {
+    "domain": "pastebin.com",
+    "videos": 4,
+    "channels": 1
+  },
+  {
+    "domain": "pbs.org",
+    "videos": 4,
+    "channels": 2
+  },
+  {
+    "domain": "pinterest.ph",
+    "videos": 4,
+    "channels": 1
+  },
+  {
+    "domain": "pippit.ai",
+    "videos": 4,
+    "channels": 4
+  },
+  {
+    "domain": "policygenius.com",
+    "videos": 4,
+    "channels": 2
+  },
+  {
+    "domain": "pplx.ai",
+    "videos": 4,
+    "channels": 2
+  },
+  {
+    "domain": "prioritygoldpartners-17.com",
+    "videos": 4,
+    "channels": 1
+  },
+  {
+    "domain": "prism-ranking.com",
+    "videos": 4,
+    "channels": 1
+  },
+  {
+    "domain": "privacy.com",
+    "videos": 4,
+    "channels": 2
+  },
+  {
+    "domain": "ranxbitfunded.com",
+    "videos": 4,
+    "channels": 1
+  },
+  {
+    "domain": "rbxcloud.xyz",
+    "videos": 4,
+    "channels": 1
+  },
+  {
+    "domain": "richiele.com",
+    "videos": 4,
+    "channels": 1
+  },
+  {
+    "domain": "shopcoolkicks.com",
+    "videos": 4,
+    "channels": 1
+  },
+  {
+    "domain": "short-url.cc",
+    "videos": 4,
+    "channels": 1
+  },
+  {
+    "domain": "standard.tv",
+    "videos": 4,
+    "channels": 2
+  },
+  {
+    "domain": "statista.com",
+    "videos": 4,
+    "channels": 1
+  },
+  {
+    "domain": "statquest.org",
+    "videos": 4,
+    "channels": 1
+  },
+  {
+    "domain": "strangeparts.com",
+    "videos": 4,
+    "channels": 1
+  },
+  {
+    "domain": "syuh.net",
+    "videos": 4,
+    "channels": 2
+  },
+  {
+    "domain": "the90dc.team",
+    "videos": 4,
+    "channels": 1
+  },
+  {
+    "domain": "thefinancialdiet.com",
+    "videos": 4,
+    "channels": 1
+  },
+  {
+    "domain": "tr.ee",
+    "videos": 4,
+    "channels": 1
+  },
+  {
+    "domain": "tradingeconomics.com",
+    "videos": 4,
+    "channels": 1
+  },
+  {
+    "domain": "tribute.shop",
+    "videos": 4,
+    "channels": 1
+  },
+  {
+    "domain": "trustandwill.com",
+    "videos": 4,
+    "channels": 1
+  },
+  {
+    "domain": "ulinkinvite.com",
+    "videos": 4,
+    "channels": 1
+  },
+  {
+    "domain": "versagripps.com",
+    "videos": 4,
+    "channels": 1
+  },
+  {
+    "domain": "vimeworld.com",
+    "videos": 4,
+    "channels": 1
+  },
+  {
+    "domain": "visualstudio.com",
+    "videos": 4,
+    "channels": 2
+  },
+  {
+    "domain": "wccftech.com",
+    "videos": 4,
+    "channels": 3
+  },
+  {
+    "domain": "weaverleathersupply.com",
+    "videos": 4,
+    "channels": 1
+  },
+  {
+    "domain": "winwinwealthstrategy.com",
+    "videos": 4,
+    "channels": 1
+  },
+  {
+    "domain": "yogaformenbook.com",
+    "videos": 4,
+    "channels": 1
+  },
+  {
+    "domain": "5percentnutrition.com",
+    "videos": 3,
+    "channels": 1
+  },
+  {
+    "domain": "abacus.ai",
+    "videos": 3,
+    "channels": 2
+  },
+  {
+    "domain": "activebooty.com",
+    "videos": 3,
+    "channels": 1
+  },
+  {
+    "domain": "airalo.com",
+    "videos": 3,
+    "channels": 2
+  },
+  {
+    "domain": "alibabacocreate.com",
+    "videos": 3,
+    "channels": 3
+  },
+  {
+    "domain": "americanprogress.org",
+    "videos": 3,
+    "channels": 2
+  },
+  {
+    "domain": "amz.cx",
+    "videos": 3,
+    "channels": 3
+  },
+  {
+    "domain": "anthropic.com",
+    "videos": 3,
+    "channels": 3
+  },
+  {
+    "domain": "asus.com",
+    "videos": 3,
+    "channels": 3
+  },
+  {
+    "domain": "axios.com",
+    "videos": 3,
+    "channels": 1
+  },
+  {
+    "domain": "baselane.com",
+    "videos": 3,
+    "channels": 2
+  },
+  {
+    "domain": "bbc.com",
+    "videos": 3,
+    "channels": 2
+  },
+  {
+    "domain": "bestbuy.com",
+    "videos": 3,
+    "channels": 2
+  },
+  {
+    "domain": "bitfundedxsheldon.com",
+    "videos": 3,
+    "channels": 1
+  },
+  {
+    "domain": "boot.dev",
+    "videos": 3,
+    "channels": 1
+  },
+  {
+    "domain": "callofduty.com",
+    "videos": 3,
+    "channels": 1
+  },
+  {
+    "domain": "cape.co",
+    "videos": 3,
+    "channels": 2
+  },
+  {
+    "domain": "carefortheculture.com",
+    "videos": 3,
+    "channels": 1
+  },
+  {
+    "domain": "cbsnews.com",
+    "videos": 3,
+    "channels": 2
+  },
+  {
+    "domain": "chrisheria.com",
+    "videos": 3,
+    "channels": 1
+  },
+  {
+    "domain": "clapperapp.com",
+    "videos": 3,
+    "channels": 3
+  },
+  {
+    "domain": "cupshe.shopping",
+    "videos": 3,
+    "channels": 2
+  },
+  {
+    "domain": "domoai.app",
+    "videos": 3,
+    "channels": 3
+  },
+  {
+    "domain": "economist.com",
+    "videos": 3,
+    "channels": 2
+  },
+  {
+    "domain": "elguzii.com",
+    "videos": 3,
+    "channels": 1
+  },
+  {
+    "domain": "emergent.sh",
+    "videos": 3,
+    "channels": 3
+  },
+  {
+    "domain": "eurogamer.net",
+    "videos": 3,
+    "channels": 1
+  },
+  {
+    "domain": "fandf.co",
+    "videos": 3,
+    "channels": 2
+  },
+  {
+    "domain": "fandom.com",
+    "videos": 3,
+    "channels": 2
+  },
+  {
+    "domain": "fastcompany.com",
+    "videos": 3,
+    "channels": 2
+  },
+  {
+    "domain": "federalreserve.gov",
+    "videos": 3,
+    "channels": 2
+  },
+  {
+    "domain": "feelgoodfoodie.net",
+    "videos": 3,
+    "channels": 1
+  },
+  {
+    "domain": "fidelity.com",
+    "videos": 3,
+    "channels": 3
+  },
+  {
+    "domain": "flova.ai",
+    "videos": 3,
+    "channels": 3
+  },
+  {
+    "domain": "flow.google",
+    "videos": 3,
+    "channels": 1
+  },
+  {
+    "domain": "fn.gg",
+    "videos": 3,
+    "channels": 1
+  },
+  {
+    "domain": "ft.com",
+    "videos": 3,
+    "channels": 1
+  },
+  {
+    "domain": "funderpro.com",
+    "videos": 3,
+    "channels": 1
+  },
+  {
+    "domain": "fxo.co",
+    "videos": 3,
+    "channels": 2
+  },
+  {
+    "domain": "gameinformer.com",
+    "videos": 3,
+    "channels": 1
+  },
+  {
+    "domain": "gamesradar.com",
+    "videos": 3,
+    "channels": 1
+  },
+  {
+    "domain": "gatesfx.com",
+    "videos": 3,
+    "channels": 1
+  },
+  {
+    "domain": "github.io",
+    "videos": 3,
+    "channels": 3
+  },
+  {
+    "domain": "gmlft.co",
+    "videos": 3,
+    "channels": 1
+  },
+  {
+    "domain": "goodsweethomes.com",
+    "videos": 3,
+    "channels": 1
+  },
+  {
+    "domain": "growtherapy.com",
+    "videos": 3,
+    "channels": 1
+  },
+  {
+    "domain": "gryphline.com",
+    "videos": 3,
+    "channels": 3
+  },
+  {
+    "domain": "gsght.com",
+    "videos": 3,
+    "channels": 3
+  },
+  {
+    "domain": "heat.ly",
+    "videos": 3,
+    "channels": 3
+  },
+  {
+    "domain": "hfly.co",
+    "videos": 3,
+    "channels": 1
+  },
+  {
+    "domain": "hyper3d.ai",
+    "videos": 3,
+    "channels": 3
+  },
+  {
+    "domain": "hyperagent.com",
+    "videos": 3,
+    "channels": 2
+  },
+  {
+    "domain": "ieee.org",
+    "videos": 3,
+    "channels": 3
+  },
+  {
+    "domain": "insider-gaming.com",
+    "videos": 3,
+    "channels": 1
+  },
+  {
+    "domain": "investopedia.com",
+    "videos": 3,
+    "channels": 2
+  },
+  {
+    "domain": "kucoin.com",
+    "videos": 3,
+    "channels": 1
+  },
+  {
+    "domain": "leesa.com",
+    "videos": 3,
+    "channels": 1
+  },
+  {
+    "domain": "liezljayne.com",
+    "videos": 3,
+    "channels": 1
+  },
+  {
+    "domain": "maizen.com",
+    "videos": 3,
+    "channels": 1
+  },
+  {
+    "domain": "manscaped.com",
+    "videos": 3,
+    "channels": 1
+  },
+  {
+    "domain": "mckinsey.com",
+    "videos": 3,
+    "channels": 2
+  },
+  {
+    "domain": "meshy.ai",
+    "videos": 3,
+    "channels": 1
+  },
+  {
+    "domain": "meta.com",
+    "videos": 3,
+    "channels": 1
+  },
+  {
+    "domain": "mojang.com",
+    "videos": 3,
+    "channels": 1
+  },
+  {
+    "domain": "mrbeastjobs.com",
+    "videos": 3,
+    "channels": 1
+  },
+  {
+    "domain": "nebula.tv",
+    "videos": 3,
+    "channels": 2
+  },
+  {
+    "domain": "noellesfreebook.com",
+    "videos": 3,
+    "channels": 1
+  },
+  {
+    "domain": "openart.ai",
+    "videos": 3,
+    "channels": 3
+  },
+  {
+    "domain": "pitchdecks.com",
+    "videos": 3,
+    "channels": 1
+  },
+  {
+    "domain": "planetminecraft.com",
+    "videos": 3,
+    "channels": 2
+  },
+  {
+    "domain": "pokemonsleep.net",
+    "videos": 3,
+    "channels": 1
+  },
+  {
+    "domain": "pokemonxp.com",
+    "videos": 3,
+    "channels": 1
+  },
+  {
+    "domain": "polygon.com",
+    "videos": 3,
+    "channels": 2
+  },
+  {
+    "domain": "raised.online",
+    "videos": 3,
+    "channels": 1
+  },
+  {
+    "domain": "reinax.ai",
+    "videos": 3,
+    "channels": 3
+  },
+  {
+    "domain": "reinax.io",
+    "videos": 3,
+    "channels": 3
+  },
+  {
+    "domain": "rockpapershotgun.com",
+    "videos": 3,
+    "channels": 2
+  },
+  {
+    "domain": "rockstargames.com",
+    "videos": 3,
+    "channels": 2
+  },
+  {
+    "domain": "ronniecoleman.net",
+    "videos": 3,
+    "channels": 1
+  },
+  {
+    "domain": "sagepub.com",
+    "videos": 3,
+    "channels": 1
+  },
+  {
+    "domain": "sec.gov",
+    "videos": 3,
+    "channels": 3
+  },
+  {
+    "domain": "seekingalpha.com",
+    "videos": 3,
+    "channels": 1
+  },
+  {
+    "domain": "share.google",
+    "videos": 3,
+    "channels": 1
+  },
+  {
+    "domain": "si.edu",
+    "videos": 3,
+    "channels": 1
+  },
+  {
+    "domain": "simplehomeedit.com",
+    "videos": 3,
+    "channels": 1
+  },
+  {
+    "domain": "sleepandglow.com",
+    "videos": 3,
+    "channels": 1
+  },
+  {
+    "domain": "smokeywoodsbbq.com",
+    "videos": 3,
+    "channels": 1
+  },
+  {
+    "domain": "smokinpecan.com",
+    "videos": 3,
+    "channels": 1
+  },
+  {
+    "domain": "snipfeed.co",
+    "videos": 3,
+    "channels": 1
+  },
+  {
+    "domain": "stanford.edu",
+    "videos": 3,
+    "channels": 3
+  },
+  {
+    "domain": "startdev.link",
+    "videos": 3,
+    "channels": 1
+  },
+  {
+    "domain": "stripe.com",
+    "videos": 3,
+    "channels": 1
+  },
+  {
+    "domain": "switchy.io",
+    "videos": 3,
+    "channels": 1
+  },
+  {
+    "domain": "theatlantic.com",
+    "videos": 3,
+    "channels": 2
+  },
+  {
+    "domain": "theconversation.com",
+    "videos": 3,
+    "channels": 1
+  },
+  {
+    "domain": "theguardian.com",
+    "videos": 3,
+    "channels": 2
+  },
+  {
+    "domain": "thenx.com",
+    "videos": 3,
+    "channels": 1
+  },
+  {
+    "domain": "thetekkitrealm.com",
+    "videos": 3,
+    "channels": 1
+  },
+  {
+    "domain": "trainwell.net",
+    "videos": 3,
+    "channels": 3
+  },
+  {
+    "domain": "trdfloor.com",
+    "videos": 3,
+    "channels": 1
+  },
+  {
+    "domain": "tubebuddy.com",
+    "videos": 3,
+    "channels": 1
+  },
+  {
+    "domain": "ugreen.com",
+    "videos": 3,
+    "channels": 2
+  },
+  {
+    "domain": "uppitynegress.com",
+    "videos": 3,
+    "channels": 1
+  },
+  {
+    "domain": "vice.com",
+    "videos": 3,
+    "channels": 3
+  },
+  {
+    "domain": "viewstats.com",
+    "videos": 3,
+    "channels": 1
+  },
+  {
+    "domain": "visualcapitalist.com",
+    "videos": 3,
+    "channels": 1
+  },
+  {
+    "domain": "webspacekit.com",
+    "videos": 3,
+    "channels": 1
+  },
+  {
+    "domain": "wo.ws",
+    "videos": 3,
+    "channels": 2
+  },
+  {
+    "domain": "wondertrust.com",
+    "videos": 3,
+    "channels": 1
+  },
+  {
+    "domain": "1000xstocks.com",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "3footedmonster.com",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "adjust.com",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "adobe.ly",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "alibaba.com",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "aliexpress.ru",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "alpinebutchershop.com",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "amp.ai",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "androidheadlines.com",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "ansonbelt.com",
+    "videos": 2,
+    "channels": 2
+  },
+  {
+    "domain": "arenaclub.com",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "artisancutlery.net",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "aven.com",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "bain.com",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "berkeley.edu",
+    "videos": 2,
+    "channels": 2
+  },
+  {
+    "domain": "bethesda.net",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "blacksmith.sh",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "bls.gov",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "bluedot.org",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "bose.com",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "bostonfed.org",
+    "videos": 2,
+    "channels": 2
+  },
+  {
+    "domain": "branch.education",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "breatheandflow.yoga",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "brennancenter.org",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "broadcastretirementnetwork.com",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "bromabakery.com",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "bung.ie",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "canva.com",
+    "videos": 2,
+    "channels": 2
+  },
+  {
+    "domain": "canva.site",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "carawayhome.com",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "cgaihlp.com",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "change.org",
+    "videos": 2,
+    "channels": 2
+  },
+  {
+    "domain": "cjrb.net",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "claires.com",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "clarityforamerica.com",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "clau.de",
+    "videos": 2,
+    "channels": 2
+  },
+  {
+    "domain": "clerk.com",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "clickhubspot.com",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "comanstore.com",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "creality.com",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "creao.ai",
+    "videos": 2,
+    "channels": 2
+  },
+  {
+    "domain": "cryptohayes.com",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "cryptowhales.pt",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "crystaltamar.com",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "current.com",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "dailythrive.app",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "daymwear.com.",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "deadline.com",
+    "videos": 2,
+    "channels": 2
+  },
+  {
+    "domain": "dearlybethany.com",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "dhh.dk",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "doi.org",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "dreame.shopping",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "dualshockers.com",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "eff.org",
+    "videos": 2,
+    "channels": 2
+  },
+  {
+    "domain": "eia.gov",
+    "videos": 2,
+    "channels": 2
+  },
+  {
+    "domain": "elevenlabs.io",
+    "videos": 2,
+    "channels": 2
+  },
+  {
+    "domain": "engadget.com",
+    "videos": 2,
+    "channels": 2
+  },
+  {
+    "domain": "epjewels.co",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "euhomy.com",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "everydayastronaut.com",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "fablefury.com",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "fabricmc.net",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "factoryent.com",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "fancysmth.com",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "ffm.to",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "fivebelow.com",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "flodesk.com",
+    "videos": 2,
+    "channels": 2
+  },
+  {
+    "domain": "fluxcharts.com",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "foodiefamfest.com",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "forteseries.com",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "freeturobook.com",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "fsastore.com",
+    "videos": 2,
+    "channels": 2
+  },
+  {
+    "domain": "ftc.gov",
+    "videos": 2,
+    "channels": 2
+  },
+  {
+    "domain": "fulltimefilmmaker.com",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "gam-anon.org",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "gamblersanonymous.org",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "gamerant.com",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "gamesindustry.biz",
+    "videos": 2,
+    "channels": 2
+  },
+  {
+    "domain": "gamespot.com",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "gamma.app",
+    "videos": 2,
+    "channels": 2
+  },
+  {
+    "domain": "gauthmath.com",
+    "videos": 2,
+    "channels": 2
+  },
+  {
+    "domain": "getkikoff.com",
+    "videos": 2,
+    "channels": 2
+  },
+  {
+    "domain": "git-scm.com",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "glnk.io",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "gofundme.com",
+    "videos": 2,
+    "channels": 2
+  },
+  {
+    "domain": "gog.com",
+    "videos": 2,
+    "channels": 2
+  },
+  {
+    "domain": "goldcast.io",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "goodr.com",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "got.cr",
+    "videos": 2,
+    "channels": 2
+  },
+  {
+    "domain": "gov.au",
+    "videos": 2,
+    "channels": 2
+  },
+  {
+    "domain": "gurobi.com",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "gurumannnutrition.com",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "happyhorse.com",
+    "videos": 2,
+    "channels": 2
+  },
+  {
+    "domain": "hawaii.edu",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "hbr.org",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "hey.com",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "heygen.com",
+    "videos": 2,
+    "channels": 2
+  },
+  {
+    "domain": "hillseyewear.com",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "hisense-usa.com",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "hostinger.com",
+    "videos": 2,
+    "channels": 2
+  },
+  {
+    "domain": "hoverair.com",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "hunt.io",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "imdb.me",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "incogniton.com",
+    "videos": 2,
+    "channels": 2
+  },
+  {
+    "domain": "inmotionworld.com",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "insta360.com",
+    "videos": 2,
+    "channels": 2
+  },
+  {
+    "domain": "intuit.com",
+    "videos": 2,
+    "channels": 2
+  },
+  {
+    "domain": "islandtacos.com",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "jujimufu.com",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "justhacking.com",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "kickbooster.me",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "kiwico.com",
+    "videos": 2,
+    "channels": 2
+  },
+  {
+    "domain": "kiwihome.shop",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "latinoawards.org",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "lenovo.com",
+    "videos": 2,
+    "channels": 2
+  },
+  {
+    "domain": "leosculpt.com",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "level1techs.com",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "limbmedia.ru",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "link.amazon",
+    "videos": 2,
+    "channels": 2
+  },
+  {
+    "domain": "lovable.dev",
+    "videos": 2,
+    "channels": 2
+  },
+  {
+    "domain": "lumalabs.ai",
+    "videos": 2,
+    "channels": 2
+  },
+  {
+    "domain": "macrofactor.com",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "macrotrends.net",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "madein.cc",
+    "videos": 2,
+    "channels": 2
+  },
+  {
+    "domain": "maelstrom.fund",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "mangopower.com",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "manus.im",
+    "videos": 2,
+    "channels": 2
+  },
+  {
+    "domain": "marekhealth.com",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "mas.to",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "merchlabs.com",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "mikmak.ai",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "minecraft.wiki",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "minehut.com",
+    "videos": 2,
+    "channels": 2
+  },
+  {
+    "domain": "missuniverse.com",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "monarch.com",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "money.com",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "mrbruh.com",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "mvfx.co",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "myapartmentchoice.com",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "ncpgambling.org",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "neural4d.com",
+    "videos": 2,
+    "channels": 2
+  },
+  {
+    "domain": "newyorkfed.org",
+    "videos": 2,
+    "channels": 2
+  },
+  {
+    "domain": "noellesfreegift.com",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "nsf.gov",
+    "videos": 2,
+    "channels": 2
+  },
+  {
+    "domain": "nypost.com",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "nzxt.co",
+    "videos": 2,
+    "channels": 2
+  },
+  {
+    "domain": "odysseymovie.com",
+    "videos": 2,
+    "channels": 2
+  },
+  {
+    "domain": "omahasteaks.com",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "omarchy.org",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "oneskin.co",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "openrouter.ai",
+    "videos": 2,
+    "channels": 2
+  },
+  {
+    "domain": "opensauce.com",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "ourworldindata.org",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "pcmag.com",
+    "videos": 2,
+    "channels": 2
+  },
+  {
+    "domain": "peluva.com",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "people.com",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "photoshoptrainingchannel.com",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "politico.com",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "printify.com",
+    "videos": 2,
+    "channels": 2
+  },
+  {
+    "domain": "prozis.com",
+    "videos": 2,
+    "channels": 2
+  },
+  {
+    "domain": "ptcvids.com",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "python.org",
+    "videos": 2,
+    "channels": 2
+  },
+  {
+    "domain": "qvc.co",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "qz-l.com",
+    "videos": 2,
+    "channels": 2
+  },
+  {
+    "domain": "railway.com",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "realmentor.net",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "realtor.com",
+    "videos": 2,
+    "channels": 2
+  },
+  {
+    "domain": "redfin.com",
+    "videos": 2,
+    "channels": 2
+  },
+  {
+    "domain": "render.com",
+    "videos": 2,
+    "channels": 2
+  },
+  {
+    "domain": "rescented.com",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "researchgate.net",
+    "videos": 2,
+    "channels": 2
+  },
+  {
+    "domain": "richdadtraining.com",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "richdadworld.com",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "sciencedirect.com",
+    "videos": 2,
+    "channels": 2
+  },
+  {
+    "domain": "seza.ne",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "shm.to",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "shuntours.com",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "simplicity.com",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "skywork.ai",
+    "videos": 2,
+    "channels": 2
+  },
+  {
+    "domain": "smallworldcastle.com",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "solin.stream",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "springer.com",
+    "videos": 2,
+    "channels": 2
+  },
+  {
+    "domain": "statefarm.com",
+    "videos": 2,
+    "channels": 2
+  },
+  {
+    "domain": "strutt.inc",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "strutt.us",
+    "videos": 2,
+    "channels": 2
+  },
+  {
+    "domain": "tailorstore.com",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "techspot.com",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "techsummit.nz",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "temu.com",
+    "videos": 2,
+    "channels": 2
+  },
+  {
+    "domain": "texasattorneygeneral.gov",
+    "videos": 2,
+    "channels": 2
+  },
+  {
+    "domain": "theblockchainassociation.org",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "thedonbies.com",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "thegamer.com",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "thelastronin.com",
+    "videos": 2,
+    "channels": 2
+  },
+  {
+    "domain": "theorist.media",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "theregister.com",
+    "videos": 2,
+    "channels": 2
+  },
+  {
+    "domain": "thestreet.com",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "threatlocker.com",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "tomsguide.com",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "trae.ai",
+    "videos": 2,
+    "channels": 2
+  },
+  {
+    "domain": "ubi.li",
+    "videos": 2,
+    "channels": 2
+  },
+  {
+    "domain": "ubisoft.com",
+    "videos": 2,
+    "channels": 2
+  },
+  {
+    "domain": "umich.edu",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "unblockchainweek.com",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "unrealengine.com",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "usnews.com",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "vertu.com",
+    "videos": 2,
+    "channels": 2
+  },
+  {
+    "domain": "washingtonpost.com",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "wbgames.com",
+    "videos": 2,
+    "channels": 2
+  },
+  {
+    "domain": "weex.tech",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "wheresyoured.at",
+    "videos": 2,
+    "channels": 2
+  },
+  {
+    "domain": "whitefoxboutique.com",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "wikimedia.org",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "wiley.com",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "wireshark.org",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "withveta.com",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "womensbest.com",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "xbox.com",
+    "videos": 2,
+    "channels": 2
+  },
+  {
+    "domain": "xlean.technology",
+    "videos": 2,
+    "channels": 2
+  },
+  {
+    "domain": "yanagiya.mx",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "zappycoffee.com",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "zbtsol.com",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": "zonveermoto.com",
+    "videos": 2,
+    "channels": 1
+  },
+  {
+    "domain": ".tv",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "100solidllc.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "1024ex.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "163.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "20k.org",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "21again.co",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "3dprintingisnotacrime.org",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "400do-pizza.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "4dgaming.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "6meridian.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "8849tech.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "9minecraft.net",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "9to5google.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "9to5mac.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "aamc.org",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "aau.edu",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "abaco.org.co",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "abc.net.au",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "abendzeitung-muenchen.de",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "acon24.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "actawear.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "adoptium.net",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "afr.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "agent-plugins.org",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "agentspan.ai",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "ahacreator.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "ahrefs.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "ai-blueprint.dev",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "aibm.org",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "aibottlenecks.app",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "aientrepreneurclub.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "aippt.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "airbaton.net",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "airseekers-robotics.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "alessandroxbitfunded.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "alianzasalud.org.mx",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "alibabacloud.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "aljazeera.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "alwaysfromscratch.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "amandasoukoulis.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "amazn.so",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "ambrosiacollective.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "amibeingpwned.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "analemma.ai",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "ankersolix.tech",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "anthony.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "anycubic.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "anysearch.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "apachepokerchips.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "apnews.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "appkmn.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "aps.org",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "arcgis.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "archlinux.org",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "arstechnica.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "arthursroundtableshow.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "artstation.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "asciimation.co.nz",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "asoundeffect.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "assassinscreedblackflagresynced.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "assetara.ai",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "astral.sh",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "atgonlinecoaching.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "athleanxcomtbfree",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "atlassian.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "authorsguild.org",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "automaton-media.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "autosinnovate.org",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "avieradvisors.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "awealthofcommonsense.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "awscloud.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "backgroundless.io",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "baggu.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "baldtourage.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "balena.io",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "bamboohr.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "bandcamp.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "bathmatedirect.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "battlebeavercustoms.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "battlebornbatteries.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "bbc.co.uk",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "bcslots.com!",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "beatbot.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "beautyhouse.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "benjaminkeen.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "betterwild.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "bharatgen.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "billboard.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "biohub.ai",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "birbigs.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "birchliving.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "bitdefend.me",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "blackforgegames.co.nz",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "bleepingcomputer.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "blenderguru.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "blink.new",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "blockchaincenter.net",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "blockmaze.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "blog.youtube",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "bloomberglaw.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "blossomsocial.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "bluewin.ch",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "bnbriches.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "bradtoken.io",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "brandonrohrer.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "breakoutprop.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "breatheandflow.shop",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "brianjung.org",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "bridgingthegap.org",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "brilliant.org",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "brrrr.ai",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "bruntworkwear.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "bu.edu",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "buckmason.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "bullmania.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "buyblack.us",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "buzzy.now",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "byfood.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "bylarq.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "byteplus.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "caia.org",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "calendly.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "calstate.edu",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "canadiangoldfields.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "canadianmortgagetrends.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "canarytokens.org",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "candy-trap.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "capcutaichallenge.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "capitalone.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "caranddriver.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "carbonmarketwatch.org",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "cardiodance.fit",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "careeronestop.org",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "carhartt.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "carnegieendowment.org",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "carpodgo.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "carrd.co",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "casetify.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "cbslocal.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "cdprojekt.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "census.gov",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "cfr.org",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "champcamp.org",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "chatgpt.site",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "chefiq.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "chefkoudy.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "childcareaware.org",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "chintsolar.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "cholyknight.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "chrisharrison.net",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "cio.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "circleback.ai",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "citizensforethics.org",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "civicclerk.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "clawd.rip",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "clearvalueinvesting.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "cliamp.stream",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "clickurl.ca",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "cna.st",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "cnnbrasil.com.br",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "codiesanchez.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "coherent.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "coincu.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "coindesk.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "comestible.info",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "cometeer.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "companiesmarketcap.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "comparecredit.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "computerworld.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "conductor.build",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "congress.gov",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "constellium.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "constitutioncenter.org",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "consumerfinance.gov",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "contrarianthinking.biz",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "controlgame.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "converge.ai",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "cookieandkate.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "corsair.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "coryames.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "costco.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "coub.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "coupert.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "coursiv.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "coveron.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "cozmicscalemodels.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "crunchyroll.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "cruzrojacolombiana.org",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "ctfassets.net",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "cults3d.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "cup-holder2026.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "curbed.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "cursor.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "customuse.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "dailymotion.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "daisysound.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "dal.ca",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "danielmiessler.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "dannygonzalez.live",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "darkreading.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "datainspired.org",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "davidlaid.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "dealabs.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "dealism.ai",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "dealmachine.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "decdp.co.uk",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "declandp.info",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "defcon.org",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "dell.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "deltacapacity.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "deltacharge.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "deltarune.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "denniskoburger.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "depotcharge.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "dexerto.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "dfb.de",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "dietaryguidelines.gov",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "digitalcontentnext.org",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "digitallydownloaded.net",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "disneyplus.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "divaangel.life",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "divaangelart.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "divinikey.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "diysolarforum.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "doggiedocdesigns.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "domdomhamburger.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "domegaia.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "doracamperstudio.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "dosedaily.co",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "dreametech.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "drinkbison.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "ead.me",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "easy-peasy.ai",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "easyhomemeals.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "eayonhair.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "ebay.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "ebay.to",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "ebsco.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "ecozy.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "edmunds.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "educationdata.org",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "edweek.org",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "ekwb.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "elehear.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "elevatefithealth.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "elle.com.au",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "ellenmacarthurfoundation.org",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "elmwealth.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "endercup.live",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "enshrouded.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "enviro-pak.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "equality-of-opportunity.org",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "equinix.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "eriktheelectric.shop",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "escapethepermanentunderclass.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "espn.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "essencemakeup.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "eternalquestions.ai",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "evolutionofsmooth.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "excelsior.com.mx",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "experian.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "exploratorium.edu",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "extradollar.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "fabletics.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "faceapp.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "fakereviewwatch.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "fanatical.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "farandahotels.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "farlightgames.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "fastmoss.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "fec.gov",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "feedingyourfam.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "fentybeauty.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "fico.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "fifthwavemfg.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "fillout.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "financialpost.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "firefox.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "firstresponse.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "fitbook.de",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "flexispot.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "fliptradegroup.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "flo.health",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "flowmusic.app",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "flydigi.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "food.ru",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "foodnetwork.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "fool.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "foreo.se",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "fotor.me",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "foundersfund.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "frame.work",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "framia.pro",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "freebeat.ai",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "freep.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "freewayfranchise.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "fruitful.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "frvr.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "futurism.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "fwfg.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "gag.gg",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "gallup.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "gam.link",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "gamdias.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "gamebanana.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "gamebillet.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "gamefile.news",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "gameobserver.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "gamingonlinux.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "garena.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "geekom.ca",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "geekompc.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "gematsu.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "gemini.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "gentlemansgazette.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "georgetown.edu",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "get.online",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "getmerlin.in",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "getproton.me",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "gettrusupps.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "ggcont.me",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "ggood.vip",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "ghost.io",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "ghost.org",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "ghostty.org",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "gleam.io",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "gmu.edu",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "go.jp",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "go.link",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "godmodesciences.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "gofund.me",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "goldmansachs.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "goldstandardir.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "golpoai.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "goodinside.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "google.com.ua",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "gothamist.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "gov.uk",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "govt.nz",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "grams28.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "grandviewresearch.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "greenmangaming.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "gutenberg.org",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "guyspier.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "halara.link",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "hankotrade.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "harpercollins.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "harrys.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "harvardfcu.org",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "hasbropulse.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "hbomax.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "healthwealthpurpose.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "hellominds.ai",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "heretohelppod.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "heritagegap.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "hero-rations.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "hims.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "hiringlab.org",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "history.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "hlevkin.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "home-assistant.io",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "honor.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "houseofdastan.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "howmuch.net",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "howtomarketagame.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "hrexecutive.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "hrgrapevine.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "hstgr.cloud",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "http",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "hulu.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "huntress.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "hybridcalisthenics.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "hypershell.tech",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "hyperx.gg",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "hypr.land",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "hystar.gg",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "ibctours.tv",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "ic3.gov",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "ie.social",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "iea.org",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "ignite.trade",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "ijaminecraft.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "imf.org",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "imgur.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "imprintnews.org",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "inc.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "infosys.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "inman.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "instacart.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "intereconomics.eu",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "internationalbanker.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "investinguncomplicated.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "investmentnews.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "iop.org",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "ioym.net",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "iqunix.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "irs.gov",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "itch.iothat",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "itsjustwaterweight.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "jablinn.store",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "jacobin.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "jarsy.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "jasoneatonstudio.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "jazzincdioramas.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "jb.gg",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "jezebel.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "jfa.jp",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "jiji.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "jimmytechsf.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "jito.network",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "jlc3dp.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "jmbullion.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "joshjohnsoncomedy.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "joshuaweissman.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "journeygoaltravel.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "justia.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "kali.org",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "kathokbhutan.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "kcl.ac.uk",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "kentwang.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "kielinstitut.de",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "kimchimari.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "kineticlabs.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "klarna.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "kling.ai",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "kodak.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "kondorblue.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "kotapska.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "kration.info",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "kzu.cc",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "l1nk.dev",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "labs.google",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "laffercenter.org",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "laserpowers.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "lasso.to",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "laurainthekitchen.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "lauramathewsart.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "legiscan.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "legistorm.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "lego.build",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "libernovo.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "lifeatthespeedofplay.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "liketk.it",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "linktw.in",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "litho.ai",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "lithosphere.network",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "littleremyfood.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "llbean.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "llm-stats.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "lmg.gg",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "lolablankets.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "lookingfor.game",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "lovable.link",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "low.es",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "luluisa.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "luma.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "lunchly.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "lurkit.cc",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "macromicro.me",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "macrumors.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "madd.org",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "made-in-china.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "magbak.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "magiclight.ai",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "mailhooks.dev",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "make.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "maltice.jp",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "maono.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "marcianotech.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "mathsgear.co.uk",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "matterhackers.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "maxaroma.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "mccapes.net",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "me-l.co",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "medalhunter.link",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "medallia.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "meesho.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "meliopayments.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "merzbschwanen.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "meta.ai",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "metafilter.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "metalworkbymeola.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "mi.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "michaels.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "midwestgamingclassic.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "mikeroweworks.org",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "milesfranklin.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "minecraftforum.net",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "minepi.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "minimax.io",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "mintmobile.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "mintmobile.com.",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "miora.design",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "miora.design,",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "mit.edu",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "mobbin.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "modernasianbaking.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "modumbank.kr",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "morningstar.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "motionpictureminiatures.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "motorola.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "moxiefestival.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "moxo.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "mp1st.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "mule.page",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "mulerun.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "multpl.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "musetopia.co",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "mykajabi.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "myrmikan.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "myskylight.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "nar.realtor",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "nature.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "natureofcode.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "neon.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "neowin.net",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "newrepublic.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "news.com.au",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "newsnationnow.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "newzoo.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "nextworkoutapp.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "ninakscreations.de",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "ninite.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "ninjakidzparks.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "nintendoeverything.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "nintendolife.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "nkg-foods.co.jp",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "nkwcmr.net",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "nockbk.kr",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "nodejs.org",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "noellesfreeclass.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "northspore.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "nostromocrew.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "notawheelchair.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "notebookcheck.net",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "nothing.tech",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "notion.site",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "nourish.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "nps.gov",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "npsfoundation.org",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "ntck-ac.co",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "nutrifono.com.br",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "nutritiondetective.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "nzherald.co.nz",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "objection.ai",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "observer.co.uk",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "obsidian.md",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "odepoetry.ai",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "oica.net",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "okinos.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "oldnavy.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "omarchyplugins.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "omenbycatpierce.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "omniarchive.uk",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "onestate.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "onewheel.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "oo-software.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "ooni.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "opencode.ai",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "opensecrets.org",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "opnsense.org",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "oppo.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "opportunityatlas.org",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "oppostore.com.au",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "opr.as",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "or.jp",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "originusa.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "oukitel.store",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "oup.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "outskill.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "oxfamamerica.org",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "ozon.ru",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "p5js.org",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "panlasangpinoy.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "parsec.app",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "parts-people.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "pastryschiff.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "paufit.co",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "paymentsdive.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "pcserverandparts.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "peacocktv.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "peoplesreserve.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "pepeheimer.io",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "peptidepressure.io",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "perelelhealth.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "pestakeholder.org",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "phanteks.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "pilaenergy.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "pioneer.ai",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "pizzahut.jp",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "planetfitness.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "plantifique.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "playbeatbox.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "ploy.ai",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "plrk.co",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "pocketuniverse.app",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "poliigon.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "politico.eu",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "pongbotsports.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "powerupgaming.co.uk",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "pragmaticengineer.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "praxisnation.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "prnewswire.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "processing.org",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "prodigygame.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "prohomecooksu.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "pronomos.vc",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "propublica.org",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "protectli.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "proxmox.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "pushsquare.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "q4cdn.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "quantts.ai",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "quickshell.org",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "qwencloud.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "rainbowrailroad.org",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "raspberrypi.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "rbc.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "realgoodai.org",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "reel-e.ai",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "reelsportswear.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "repc.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "research.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "resetera.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "reshoevn8r.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "ritual.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "rivian.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "ro.co",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "roboneo.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "rocketnode.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "rork.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "rosier-fruits.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "royaldressforms.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "rufus.ie",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "rugsusa.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "ryvntec.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "s.gy",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "saleslinq.io",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "saltandlavender.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "saltnsprinkles.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "san.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "santamariatimes.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "sarahbethyoga.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "sashajuliard.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "sber.ru",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "sbird.co",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "schau-schau.at",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "schwab.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "scirp.org",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "sdocpa.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "seattlemathmuseum.org",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "senate.gov",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "sephora.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "setosa.io",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "sfgate.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "sfstandard.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "shacknews.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "shein.top",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "shokz.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "shopify.link",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "shopkatakomb.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "shroud.gg",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "shyft.finance",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "si.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "sihoo.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "sihoooffice.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "siidequest.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "simplisafe.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "simplywall.st",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "siphoxhealth.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "skdy.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "sketchfab.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "slate.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "slickgorilla.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "slicktext.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "slideshare.net",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "smartcredit.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "smsng.co",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "snwbl.io",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "social.godaddy",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "solarscooters.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "sommerraysshop.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "sotazine.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "spglobal.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "spidermanmovie.net",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "spierandmackay.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "splashthat.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "ssrn.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "stalzone.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "stanfordreview.org",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "start.dev",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "stashofsprues.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "state.gov",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "steampowered.comnight",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "stellarinfo.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "stopkillinggames.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "streetfighter.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "stybaevlabs.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "sungrowinstaller.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "superpower.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "surveysparrow.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "swedieshop.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "sweetnight.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "sweetyhigh.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "swiy.co",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "synthesia.io",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "t-mobile.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "take2games.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "talkshop.live",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "tastee.net",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "taxfoundation.org",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "taxpolicycenter.org",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "tblink.co",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "tcd.ie",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "tcrf.net",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "tech-insider.org",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "techbuthuman.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "techdirt.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "techpod.store",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "techpowerup.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "techradar.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "teemdrop.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "temu.to",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "tencentcloud.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "terra.com.br",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "terranova.inc",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "thanos.fi",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "thatparkplace.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "thatprivacyguy.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "the-scientist.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "thebattlebunker.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "thecodingtrain.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "thecut.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "theesa.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "thefarmersdog.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "thefloatlife.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "thegamebusiness.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "thegepi.org",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "theharrispoll.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "thejournalofcosmology.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "thelancet.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "thelumebox.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "thenextweb.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "therpf.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "theworknumber.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "thinborne.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "thisweekinvideogames.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "thomabravo.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "thrivemarket.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "ticker.io",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "tigsource.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "tipcryp.io",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "tipcryp.me",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "together.ai",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "tokay0.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "tomspinadesigns.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "tornadomotorsport.co.uk",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "totym.link",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "touchwindow.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "trading212.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "traversymedia.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "traycer.ai",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "trio-inc.jp",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "trovatrip.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "trtc.io",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "trueup.io",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "trumpaccounts.gov",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "trumpmobile.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "tryhackme.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "tryit.cc",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "trymidi.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "tryx.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "tumblr.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "tutti.sh",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "tweaktown.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "twin.so",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "typecraft.dev",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "tyrastable.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "uchicago.edu",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "ucsd.edu",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "ui.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "unehomes.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "uniqmagx.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "unitree.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "uqhv.net",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "urban.org",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "urldefense.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "usbcnocap.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "usblackchambers.org",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "uscourts.gov",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "utm.io",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "vanguard.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "vanta.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "vecteezy.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "venice.ai",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "verdent.ai",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "verifiedinvesting.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "verifiedinvestingeducation.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "victorylaprentals.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "videocardz.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "videomule.ai",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "vimeo.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "visier.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "visitnatives.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "vivasaudedigital.com.br",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "vogue.co.uk",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "vortex.channel",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "vsu.edu",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "wa.gov",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "wagnardsoft.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "wagyuburger-hirokiya.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "wallacehillpartners.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "walserwealth.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "wanotifier.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "wardsauto.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "watson.ch",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "wavytalk.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "webhook.site",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "webstaurantstore.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "weforum.org",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "wego.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "werecoverdata.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "weryai.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "whatismyipaddress.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "whitecoatinvestor.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "whop.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "wiki.gg",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "wildgrain.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "windsurf.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "wired.me",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "wix.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "wixsitbe.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "wizstar.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "wl.coupons",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "woma2027.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "wondershare.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "woojer.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "wordpress.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "wordpress.org",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "worldpopulationreview.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "wtm.game",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "wtplay.link",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "wuji.tech",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "xcancel.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "yale.edu",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "yardeni.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "yourfamilyfarmer.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "ywigs.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "zapier.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "zazzle.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "zillow.com",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "zksync.io",
+    "videos": 1,
+    "channels": 1
+  },
+  {
+    "domain": "zuzkalight.com",
+    "videos": 1,
+    "channels": 1
+  }
+]

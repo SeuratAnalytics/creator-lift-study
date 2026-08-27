@@ -60,6 +60,15 @@ NON_SPONSOR_DOMAINS = {
     "podcasts.apple.com", "amazon.com", "linktr.ee", "beacons.ai",
     "github.com", "threads.net", "bsky.app", "substack.com",
     "gmail.com", "paypal.com", "venmo.com", "ko-fi.com",
+    # Added from reconnaissance over 857 channels / 59,034 videos. Each
+    # appeared on many channels as a creator's own social or platform link.
+    # snapchat.com led the entire unmapped ranking at 1,722 videos across 23
+    # channels, which is what a missing blocklist entry looks like rather than
+    # what a sponsor looks like.
+    "snapchat.com", "t.me", "telegram.me", "whatsapp.com", "pinterest.com",
+    "google.com", "roblox.com", "steampowered.com", "creativecommons.org",
+    "curseforge.com", "epicgames.com", "playstation.com", "xbox.com",
+    "nintendo.com", "twitter.com", "vm.tiktok.com",
 }
 
 # The trigger phrase is matched case-insensitively; the code itself is matched

@@ -38,6 +38,11 @@ SHORTENERS = {
     "geni.us", "bit.ly", "amzn.to", "tinyurl.com", "ow.ly", "buff.ly",
     "rb.gy", "t.co", "shorturl.at", "cutt.ly", "lnk.to", "fanlink.to",
     "smarturl.it", "trib.al", "shop.link", "linkto.hn",
+    # From reconnaissance. yt.link topped the cross-channel ranking at 40
+    # channels, which under tier-2 attribution would have entered the sample
+    # as the brand "yt".
+    "yt.link", "goo.gl", "apple.co", "a.co", "onelink.me", "magik.ly",
+    "cnb.cx", "ter.li", "bit.do", "spoti.fi", "nbcnews.to",
 }
 
 # Affiliate networks and link-monetisation platforms. The destination is a
