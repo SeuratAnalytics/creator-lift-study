@@ -7,8 +7,19 @@ Last updated: 2026-08-27.
 
 ## Blocking
 
-**Nothing blocking the agent's queue.** Reconnaissance is ready and waits only
+**Queue item 1 needs a founder decision; items 2-6 do not and continue.**
+See `frame-research-2026-08-27.md`. Reconnaissance is ready and waits only
 on `channels.csv`, which is founder-owned.
+
+### Resolved: the 3.3.3 word list
+
+`data/frozen/common_words_5000.txt` arrived (at the repo root; moved into
+`data/frozen/`). Verified on receipt: 5,000 non-empty lines, all lowercase, no
+whitespace inside terms, no duplicates, LF endings, sha256
+`6d0652ca22d84a8b9a1c54f77b28edbb5ea6c330cfa46272e01d4ab4d6133b11`. All eight
+roster terms plan 3.3.3 names — public, article, future, purple, square, ridge,
+element, factor — are present. Provenance in `data/frozen/RETRIEVED.json`,
+file added to the frozen-artifact hash set. The 3.3.3 screen now runs.
 
 ### Resolved: the stale handoff brief
 
@@ -95,6 +106,28 @@ file does not exist yet, and choosing its source sets an exclusion, which is
 sample definition and therefore the founder's. `load_word_list` raises rather
 than improvising, since running the screen against whichever list came to hand
 would let the exclusion depend on that choice.
+
+## Queue (GOVERNANCE §6)
+
+1. **Frame research — DONE, decision pending.** Confirmed Social Blade ranks by
+   YouTube's 15-category taxonomy, which has no Food, Lifestyle, Fitness or
+   Finance. Prototyped `topicDetails`: 1 unit per 50 channels, classifies
+   Technology/Food/Fitness/Gaming cleanly, returns nothing usable for Finance
+   or Lifestyle, and is lookup rather than enumeration so it cannot build a
+   frame. Recommended a two-stage route, ChannelCrawler for enumeration plus
+   `topicDetails` for published per-channel verification, ~$59-99 for one
+   month plus 18 quota units.
+2. **Per-event estimation** — next.
+3. Falsification battery. 4. Detection floor. 5. Pooling. 6. Threshold.
+7. Reconnaissance and roster — blocked on the frame decision and `channels.csv`.
+8. Pre-freeze checklist.
+
+**Environment finding affecting items 2, 5, 6.** The plan names CausalImpact,
+`brms` and `metafor::rma.mv`, all R. R is absent from the device VM and cannot
+be installed there (no root). It is installable in the cloud container. Either
+the R layers run somewhere other than where the repo lives, or the named
+implementations change, which is founder sign-off. Not blocking item 2's
+runner, which can be written and tested against synthetic series.
 
 ## Open, agent-owned, not blocked
 

@@ -185,7 +185,60 @@ registration, by widening the frame or the band, not after.
 
 ---
 
-## 6. Working files
+## 6. Work queue and reporting
+
+**Work the queue in order. Do not stop at the end of an item.** When one is
+blocked or done, take the next. Only surface when the whole queue is blocked
+or a milestone below is reached.
+
+Almost everything here needs no retrieved data. The plan specifies the
+estimation and pooling layers completely, and they can be built and tested
+against synthetic series long before any outcome exists. Being blocked on
+`channels.csv` blocks reconnaissance, not the study.
+
+1. **Frame research.** Section 3.1 names a source that cannot produce four of
+   its six categories. Research what per-niche US channel ranking sources
+   exist; prototype the free route through `channels.list` `topicDetails`,
+   which returns Wikipedia topic URLs including Health, Physical fitness,
+   Food and Finance; establish whether any of them supports enumeration
+   rather than only lookup. Bring a recommendation with costs. The decision
+   is the founder's, the research and prototype are not.
+2. **Per-event estimation.** The CausalImpact runner to plan 5.3, persisting
+   full posterior draws rather than point estimates. Testable now against
+   synthetic series with known injected effects, which is a better test than
+   real data because the right answer is known.
+3. **The falsification battery**, plan 8.2. Placebo in time, placebo in
+   units, and the full-sample distributions both produce. Include the
+   interpretation rule that halts the study if placebos are not centered near
+   zero.
+4. **Detection floor**, plan 5.5. Computed before each read, published beside
+   the estimate.
+5. **Pooling**, plan 6.1 and 6.2. `brms` multilevel meta-regression with
+   crossed brand and creator effects; `metafor::rma.mv` with REML and
+   cluster-robust errors as the confirmatory model. Validate on simulated
+   data where the true pooled effect and heterogeneity are known.
+6. **Threshold procedure**, plan 7, in the order the plan fixes: existence
+   test, then location, then permutation, then holdout. Validate that it
+   finds a threshold in simulated data containing one and does not find one
+   in data without.
+7. **Reconnaissance and roster construction**, once the frame is settled.
+8. The pre-freeze checklist in donor mapping section 10.
+
+**Reporting cadence.** Write findings to dated files and keep `STATUS.md`
+current as you go. Report to the founder at these points only:
+
+- The queue is fully blocked.
+- A decision is required that meets the section 2 bar and no conservative
+  provisional exists.
+- A milestone: frame recommendation ready, estimation and pooling validated
+  on simulated data, reconnaissance complete, event count known against the
+  3.4 floors.
+- Something is discovered that invalidates work already done.
+
+A completed queue item is not by itself a reason to report. Several items
+finishing together warrant one report, not several.
+
+## 7. Working files
 
 | File | Owner | Status |
 |---|---|---|
