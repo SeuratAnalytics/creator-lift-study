@@ -130,21 +130,45 @@ def load_word_list(path: Path) -> set[str]:
 # ---------- construction ----------
 
 def build_candidates(videos, channel_category, domain_index=None,
-                     blocklist=None) -> list[CandidateEvent]:
-    """Apply plan 3.2 to each video and keep those carrying two of three signals.
+                     blocklist=None) -> tuple[list[CandidateEvent], list[dict]]:
+    """Apply plan 3.2 and return (candidates, non_candidate_log).
 
     `videos` is an iterable of dicts with id, channel_id, published_at, title,
     description, view_count, paid_flag. `channel_category` maps channel_id to
     its assigned category from the snapshot.
+
+    Plan 3.2 also requires the second return value. A video naming two sponsors
+    fails signal 3, which needs attribution to one brand; holding only a
+    disclosure token it has one signal and is filtered here rather than
+    reaching section 3.3. That is correct — a non-candidate is not an excluded
+    event — but it would leave the number of multi-sponsor videos absent from
+    the published record entirely. Every video carrying at least one signal
+    without qualifying is therefore logged, with the signals that fired and the
+    attribution reason. Published alongside the exclusion log, not inside it.
     """
-    out = []
+    out, non_candidates = [], []
     for v in videos:
         ev = sponsorship.detect(
             v["title"], v.get("description", ""),
             paid_flag=bool(v.get("paid_flag")),
             domain_index=domain_index,
+            channel_handle=v.get("channel_handle", v["channel_id"]),
+            channel_name=v.get("channel_name", ""),
         )
         if not ev.qualifies:
+            if ev.count >= 1:
+                non_candidates.append({
+                    "video_id": v["id"],
+                    "channel_id": v["channel_id"],
+                    "channel_category": channel_category.get(v["channel_id"], ""),
+                    "published_at": v["published_at"],
+                    "signal_count": ev.count,
+                    "s1_paid_flag": ev.s1_paid_flag,
+                    "s2_tokens": ev.s2_tokens,
+                    "s3_domains": ev.s3_domains,
+                    "s3_codes": ev.s3_codes,
+                    "s3_reason": ev.s3_reason,
+                })
             continue
         out.append(CandidateEvent(
             video_id=v["id"],
@@ -158,7 +182,7 @@ def build_candidates(videos, channel_category, domain_index=None,
             brand_term=getattr(ev, "s3_term", None),
             brand_source=getattr(ev, "s3_source", ""),
         ))
-    return out
+    return out, non_candidates
 
 
 # ---------- exclusions ----------
@@ -220,6 +244,26 @@ def write_exclusion_log(events: list[CandidateEvent], path: Path) -> None:
     with path.open("w") as fh:
         for e in events:
             fh.write(json.dumps(e.log_row(), sort_keys=True) + "\n")
+
+
+def write_non_candidate_log(rows: list[dict], path: Path) -> None:
+    """Plan 3.2's separate log. Published alongside the exclusion log rather
+    than merged into it, because these videos were never candidate events and
+    counting them as exclusions would misstate both numbers."""
+    path.parent.mkdir(parents=True, exist_ok=True)
+    with path.open("w") as fh:
+        for r in rows:
+            fh.write(json.dumps(r, sort_keys=True) + "\n")
+
+
+def summarise_non_candidates(rows: list[dict]) -> dict:
+    """What the log exists to make visible."""
+    multi = sum(1 for r in rows if "multiple roster sponsors" in r["s3_reason"])
+    return {
+        "non_candidates_with_a_signal": len(rows),
+        "named_multiple_sponsors": multi,
+        "one_signal_only": sum(1 for r in rows if r["signal_count"] == 1),
+    }
 
 
 def summarise(events: list[CandidateEvent]) -> dict:

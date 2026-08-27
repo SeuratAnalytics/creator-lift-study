@@ -217,7 +217,9 @@ def test_modified_artifact_refuses_to_run():
         root, rec = Path(d), Path(d) / "h.json"
         import src.snapshot as sn
         for name in sn.FROZEN_ARTIFACTS:
-            (root / name).write_text("original")
+            f = root / name
+            f.parent.mkdir(parents=True, exist_ok=True)
+            f.write_text("original")
         record_hashes(root=root, path=rec)
         verify_frozen(root=root, path=rec)              # clean
         (root / "channels.csv").write_text("tampered")  # edit after freeze

@@ -22,6 +22,8 @@ import re
 from dataclasses import dataclass, field
 from urllib.parse import urlparse
 
+from .link_infrastructure import is_infrastructure
+
 # Disclosure tokens. This list is fixed by pre-analysis plan section 3.2,
 # which is under [LOCK]. It is SIX entries and must not be extended here.
 # Adding tokens in code would widen the sample beyond the registered rule
@@ -46,12 +48,17 @@ THANKS_PATTERN = re.compile(
 
 # Domains that appear in nearly every creator description and never indicate
 # a sponsorship. Excluded before link-based brand attribution.
+#
+# Social and platform links only. Shorteners, affiliate networks and creator
+# tooling live in link_infrastructure.py: they fail for a different reason (a
+# shortener conceals a sponsor rather than not being one) and one domain
+# belongs to exactly one list, so neither can quietly diverge from the other.
 NON_SPONSOR_DOMAINS = {
     "youtube.com", "youtu.be", "instagram.com", "twitter.com", "x.com",
     "tiktok.com", "facebook.com", "patreon.com", "discord.gg", "discord.com",
     "twitch.tv", "reddit.com", "linkedin.com", "spotify.com", "apple.com",
-    "podcasts.apple.com", "amazon.com", "amzn.to", "linktr.ee", "beacons.ai",
-    "bit.ly", "github.com", "threads.net", "bsky.app", "substack.com",
+    "podcasts.apple.com", "amazon.com", "linktr.ee", "beacons.ai",
+    "github.com", "threads.net", "bsky.app", "substack.com",
     "gmail.com", "paypal.com", "venmo.com", "ko-fi.com",
 }
 
@@ -142,11 +149,34 @@ def registrable_domain(url: str) -> str | None:
     return ".".join(parts[-2:]) if len(parts) >= 2 else host
 
 
+def is_creator_owned(domain: str, channel_handle: str, channel_name: str = "") -> bool:
+    """Is this domain the channel's own property rather than a sponsor?
+
+    PROVISIONAL, see PROPOSED-AMENDMENTS.md. Tier-2 attribution resolves a
+    single unmapped domain to the brand named by its label, which admits a
+    creator's own site as a sponsor of their own video. In the probe corpus
+    `ludwig.gg` on @Ludwig produced 8 of 21 resolved events, 38% of the sample,
+    from a domain nobody paid for.
+
+    The test is deliberately narrow: the domain's label must equal the channel
+    handle or the channel name with non-alphanumerics removed. It does not
+    guess from substrings, so `lttstore.com` on @LinusTechTips is NOT caught —
+    a broader rule would start excluding real sponsors whose name resembles a
+    creator's, and the reconnaissance roster is the mechanism meant to resolve
+    those.
+    """
+    label = domain.split(".")[0].lower()
+    norm = lambda s: "".join(c for c in s.lower() if c.isalnum())
+    return bool(label) and label in {norm(channel_handle), norm(channel_name)} - {""}
+
+
 def detect(
     title: str,
     description: str,
     paid_flag: bool = False,
     domain_index: dict[str, str] | None = None,
+    channel_handle: str = "",
+    channel_name: str = "",
 ) -> SignalEvidence:
     """Apply the three signals to one video's public metadata."""
     ev = SignalEvidence(s1_paid_flag=bool(paid_flag))
@@ -159,7 +189,8 @@ def detect(
     seen: list[str] = []
     for raw in URL.findall(description or ""):
         dom = registrable_domain(raw)
-        if dom and dom not in NON_SPONSOR_DOMAINS and dom not in seen:
+        if (dom and dom not in NON_SPONSOR_DOMAINS
+                and not is_infrastructure(dom) and dom not in seen):
             seen.append(dom)
     ev.s3_domains = seen
 
@@ -200,10 +231,16 @@ def detect(
     else:
         unmapped = [d for d in ev.s3_domains]
         if len(unmapped) == 1:
-            ev.s3_brand = unmapped[0]
-            ev.s3_term = unmapped[0].split(".")[0]
-            ev.s3_source = "domain label"
-            ev.s3_reason = "single unmapped sponsor domain"
+            if is_creator_owned(unmapped[0], channel_handle, channel_name):
+                ev.s3_reason = (
+                    f"sole domain {unmapped[0]} is the channel's own property, "
+                    "not a sponsor"
+                )
+            else:
+                ev.s3_brand = unmapped[0]
+                ev.s3_term = unmapped[0].split(".")[0]
+                ev.s3_source = "domain label"
+                ev.s3_reason = "single unmapped sponsor domain"
         elif unmapped:
             ev.s3_reason = (
                 f"{len(unmapped)} unmapped domains, none on the roster; "

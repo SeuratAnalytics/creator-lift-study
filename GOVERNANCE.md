@@ -26,8 +26,40 @@ nothing catches it. Everything below follows from keeping that separation.
 implements the plan as written. Where code and plan conflict, **the plan wins
 and the code changes.**
 
-**The agent may not edit** `pre-analysis-plan-v1.md` or
-`donor-term-mapping-v1.md`. When either needs amending, append the case to
+**The agent may edit both documents.** What requires the founder is not which
+section is touched but what the change does. Earlier drafts of this file drew
+the line at sections 3.1 through 3.4, which was wrong: those sections contain
+both the universe definition, which determines what the study measures, and
+matters like whether a log is published, which do not.
+
+**The founder is required for exactly two things:**
+
+1. A change that alters **which events enter the sample** or **what the study
+   claims**. The universe, the exclusion rules, the floors in 3.4, the
+   estimator, the pooling structure, the threshold procedure, the failure
+   conditions in section 9.
+2. Registration.
+
+Everything else the agent decides and applies: implementation, logging, what
+gets published, file layout, tooling, and any specification wording that
+leaves the sample unchanged.
+
+**When a decision is needed and no rule covers it, do not stop.** Choose the
+most conservative option that is mechanical and reproducible, implement it,
+record it in `PROPOSED-AMENDMENTS.md` as `PROVISIONAL` with the alternatives
+considered, and continue. Nothing before registration is irreversible, so a
+provisional choice costs a reversal at worst while stopping costs a round trip
+every time. Conservative means the option that excludes more, claims less, and
+requires less judgment to apply.
+
+The founder reviews all `PROVISIONAL` entries in one pass before registration.
+That review is the checkpoint; the individual decisions are not.
+
+**Escalate immediately only when** the work cannot proceed at all without an
+answer, or when a provisional choice would itself be irreversible. Otherwise
+accumulate the questions and raise them together.
+
+For a change that does require the founder, append to
 `PROPOSED-AMENDMENTS.md` in this form:
 
     ## <short title>
@@ -37,8 +69,7 @@ and the code changes.**
     Effect:         <what this does to the sample, quantified where possible>
     Status:         PROPOSED
 
-The founder rules on these in batches and makes the edit. Nothing else edits
-those two files.
+The founder rules on these in batches. The agent makes the edit once ruled.
 
 **Only the founder registers.** Registration is a signature committing to
 publish under the failure conditions in plan section 9. It is not delegable.

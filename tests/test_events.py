@@ -5,8 +5,10 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
 from src.events import (
     build_candidates, apply_exclusions, summarise, load_word_list,
-    write_exclusion_log, WordListMissing, PRE_PERIOD_DAYS, OUTCOME_WINDOW_DAYS,
+    write_exclusion_log, write_non_candidate_log, summarise_non_candidates,
+    WordListMissing, PRE_PERIOD_DAYS, OUTCOME_WINDOW_DAYS,
 )
+from src.link_infrastructure import is_infrastructure
 
 CATS = {"UCa": "Technology", "UCb": "Finance"}
 WORDS = {"public", "future", "article", "purple", "stash"}
@@ -19,12 +21,18 @@ def _v(vid, desc, title="v", ch="UCa", pub="2026-04-10T00:00:00Z",
 
 
 def _run(videos):
-    ev = build_candidates(videos, CATS)
+    ev, _ = build_candidates(videos, CATS)
     return apply_exclusions(ev, WORDS)
 
 
+def _noncand(videos):
+    return build_candidates(videos, CATS)[1]
+
+
 def test_unsignalled_video_is_not_a_candidate():
-    assert build_candidates([_v("x", "just a video, no links")], CATS) == []
+    cands, non = build_candidates([_v("x", "just a video, no links")], CATS)
+    assert cands == []
+    assert non == []   # no signal fired at all, so nothing to log
 
 
 def test_roster_brand_survives_every_pre_outcome_rule():
@@ -37,8 +45,12 @@ def test_multiple_sponsors_never_reach_3_3_at_all():
     """Consequence of S3 requiring attribution: a multi-sponsor video fails S3,
     so with only S2 it has one signal and is filtered at 3.2 as a non-candidate
     rather than logged as a 3.3.1 exclusion."""
-    assert build_candidates(
-        [_v("x", "#ad https://nordvpn.com/a and https://olipop.com/b")], CATS) == []
+    cands, non = build_candidates(
+        [_v("x", "#ad https://nordvpn.com/a and https://olipop.com/b")], CATS)
+    assert cands == []
+    # plan 3.2: it carried a signal, so it must appear in the non-candidate log
+    assert len(non) == 1 and non[0]["signal_count"] == 1
+    assert "multiple roster sponsors" in non[0]["s3_reason"]
 
 
 def test_multiple_roster_sponsors_excluded_by_3_3_1_when_s1_and_s2_carry_it():
@@ -126,6 +138,57 @@ def test_summary_reports_concentration_without_capping():
     assert s["max_events_one_brand"] == 2
     assert abs(s["share_largest_brand"] - 2 / 3) < 1e-9
     assert s["meets_3_4_floors"] is False
+
+
+def test_shortener_alone_is_not_attributed_as_a_brand():
+    """Without the infrastructure list, geni.us is the single unmapped domain
+    and tier-2 attribution would enter the sample as the brand 'geni'."""
+    assert is_infrastructure("geni.us")
+    cands, non = build_candidates([_v("x", "#ad https://geni.us/abc")], CATS)
+    assert cands == []
+    assert non and non[0]["s3_domains"] == []
+
+
+def test_shortener_does_not_mask_a_real_sponsor_on_the_same_video():
+    e = _run([_v("x", "#ad https://geni.us/abc https://nordvpn.com/deal")])
+    assert e[0].included and e[0].brand == "NordVPN"
+
+
+def test_non_candidate_summary_counts_multi_sponsor_videos():
+    rows = _noncand([
+        _v("x", "#ad https://nordvpn.com/a and https://olipop.com/b"),
+        _v("y", "#ad https://geni.us/z"),
+    ])
+    s = summarise_non_candidates(rows)
+    assert s["non_candidates_with_a_signal"] == 2
+    assert s["named_multiple_sponsors"] == 1
+
+
+def test_non_candidate_log_is_written_separately():
+    rows = _noncand([_v("x", "#ad https://nordvpn.com/a and https://olipop.com/b")])
+    with tempfile.TemporaryDirectory() as d:
+        p = Path(d) / "non_candidates.jsonl"
+        write_non_candidate_log(rows, p)
+        got = [json.loads(l) for l in p.read_text().splitlines()]
+    assert len(got) == 1 and got[0]["video_id"] == "x"
+
+
+def test_channels_own_domain_is_not_a_sponsor():
+    """ludwig.gg on @Ludwig produced 8 of 21 resolved events in the probe."""
+    v = _v("x", "#ad https://ludwig.gg/merch", ch="@Ludwig")
+    v["channel_handle"] = "@Ludwig"
+    cands, non = build_candidates([v], {"@Ludwig": "Gaming"})
+    assert cands == []
+    assert "channel's own property" in non[0]["s3_reason"]
+
+
+def test_creator_screen_does_not_catch_merely_similar_names():
+    """lttstore.com on @LinusTechTips is not caught: a substring rule would
+    start excluding real sponsors, and the roster is what resolves those."""
+    v = _v("x", "#ad https://lttstore.com/x", ch="@LinusTechTips")
+    v["channel_handle"] = "@LinusTechTips"
+    e = apply_exclusions(build_candidates([v], {"@LinusTechTips": "Technology"})[0], WORDS)
+    assert e[0].included and e[0].brand == "lttstore.com"
 
 
 def test_missing_word_list_raises_rather_than_improvising():

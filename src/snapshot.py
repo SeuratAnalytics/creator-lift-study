@@ -59,6 +59,11 @@ FROZEN_ARTIFACTS = (
     "pre-analysis-plan-v1.md",
     "donor-term-mapping-v1.md",
     "channels.csv",
+    # Plan 3.3.3: the word list decides which brand terms are excluded as
+    # common words, so it is frozen and verified exactly like the documents
+    # that name it. A later change to the upstream source must not be able to
+    # alter, silently, which brands the study excluded.
+    "data/frozen/common_words_5000.txt",
 )
 
 HASH_RECORD = config.REPO_ROOT / "data" / "frozen_hashes.json"

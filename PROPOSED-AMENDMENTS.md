@@ -87,3 +87,101 @@ disclosure token list, signal 3 attribution clause, roster-as-whitelist,
 one keyword per request, window stitching removal, missingness bound,
 entity-clause withdrawal, concentration reporting, universe size and the
 snapshot schema.
+
+
+---
+
+## PROVISIONAL: link infrastructure is a frozen list separate from social links
+
+Current text:   GOVERNANCE decision log, "Shorteners and affiliate infrastructure
+                are a separate frozen list."
+Problem:        The decision was settled but unimplemented. `detect()` filtered
+                only the social blocklist, so a video whose sole outbound link
+                was `geni.us` had one unmapped domain and tier-2 attribution
+                entered it in the sample as the brand "geni".
+Implemented:    `src/link_infrastructure.py`, 42 domains across shorteners,
+                affiliate networks, and creator tooling, wired into `detect()`.
+                `amzn.to` and `bit.ly` moved out of the social blocklist so one
+                domain belongs to exactly one list. Integrity checked both ways:
+                no domain is both infrastructure and roster.
+Effect:         A video whose only link is infrastructure has no attributable
+                sponsor, fails signal 3, and is logged. Correct — the sponsor
+                genuinely is not identifiable from the description.
+Status:         PROVISIONAL. The membership of the list is seeded from the
+                seven-channel probe plus well-known members of the same
+                families. Reconnaissance over the full channel set will surface
+                more; completed from that output before the roster freezes.
+                Alternative considered: resolve shortener redirects at build
+                time. Rejected — it needs a network call whose destination can
+                change after the fact, so the sponsor would not be recoverable
+                from the metadata the study commits to.
+
+## PROVISIONAL: a channel's own domain is not a sponsor
+
+Current text:   Plan 3.3.2a, tier 2: "a single unmapped non-blocklisted domain
+                is attributed with its brand term derived from the domain's
+                first label."
+Problem:        Tier 2 admits a creator's own property as a sponsor of their own
+                video. Re-scoring the probe corpus, `ludwig.gg` on @Ludwig
+                produced 8 of 21 resolved events — 38% of the sample — from a
+                domain nobody paid for. That is the concentration risk in 3.4
+                arriving as an artifact rather than as a fact about advertising.
+Implemented:    `sponsorship.is_creator_owned`. The domain's label must equal
+                the channel handle or channel name with non-alphanumerics
+                removed. Deliberately narrow: `lttstore.com` on @LinusTechTips
+                is NOT caught, because a substring rule would start removing
+                real sponsors whose names resemble creators', and the roster is
+                the mechanism meant to resolve those.
+Effect:         Probe corpus: brand-resolved events 21 -> 13, distinct brands
+                7 -> 6, and the largest single "brand" is no longer a creator's
+                own store. Strictly removes non-sponsorships; adds nothing.
+Status:         PROVISIONAL. This changes which events enter the sample, which
+                is founder territory, so it is flagged rather than settled.
+                Alternatives: (a) leave it, and accept creator merch as events;
+                (b) a broader substring or channel-title match, which catches
+                lttstore.com but risks real sponsors; (c) handle it purely
+                through the roster by listing creator-owned domains as
+                infrastructure. (c) is probably the cleanest long-run answer and
+                the reconnaissance output is what would populate it.
+
+## Known defect, not fixed: domain hacks yield truncated brand terms
+
+Current text:   Plan 3.3.2a tier 2, term "derived from the domain's first label".
+Problem:        Where the brand name spans the dot, the label is a fragment.
+                `clau.de` is a genuine `#ad` for Claude on @aliabdaal, and the
+                derived term is "clau", which is not a searchable brand. The
+                event survives every pre-outcome exclusion and reaches Trends
+                carrying a term that will fail the 3.3.5 volume and missingness
+                floors, costing five pulls and a real event.
+Why not fixed:  Recovering "claude" from "clau.de" means joining the label to
+                the TLD, which is a guess that works here and misfires broadly.
+                Any rule that rewrites derived terms changes which events enter
+                the sample on the basis of inference rather than evidence.
+Correct fix:    The roster. `clau.de -> Claude` as a tier-1 entry resolves it
+                properly, and reconnaissance is what surfaces such domains.
+                Recommend the recon report flag short labels and domain-hack
+                TLDs for roster attention.
+Status:         PROVISIONAL, no code change. Recorded so the 3.3.5 exclusions it
+                causes are not later read as evidence that those brands were
+                too small to measure.
+
+## BLOCKING: the 3.3.3 word list cannot be retrieved from this session
+
+Current text:   Plan 3.3.3: "The list is `data/frozen/common_words_5000.txt`,
+                being the first 5,000 entries of the `google-10000-english` word
+                list ... retrieved on a recorded date and committed."
+Problem:        The retrieval tooling available here converts fetched pages
+                through a summarising model rather than returning bytes; it
+                reported a line count for the upstream file that does not match
+                it, so it cannot produce 5,000 lines faithfully. Other fetch
+                routes are not available to this session.
+Not improvised: Substituting a different frequency list was rejected. The list
+                decides which brand terms are excluded as common words, so a
+                different corpus is a different sample.
+Effect:         `load_word_list` raises, so the 3.3.3 screen cannot run and the
+                event build cannot complete. Everything upstream of it works.
+Needed:         `head -5000 google-10000-english.txt > data/frozen/common_words_5000.txt`
+                plus the retrieval date. Spec and command are in
+                `data/frozen/README.md`. Already wired into the frozen-artifact
+                hash set.
+Status:         BLOCKING, founder action.
