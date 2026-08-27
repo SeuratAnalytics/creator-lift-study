@@ -1,0 +1,15 @@
+{
+  "etag": "R9nRxzl5h1q1hAQXd6EZC0fIe9k",
+  "items": [
+    {
+      "etag": "NhG-Bl2js3ORbmA_1tNU4h-w3jg",
+      "id": "UChBEbMKI1eCcejTtmI32UEw",
+      "kind": "youtube#channel"
+    }
+  ],
+  "kind": "youtube#channelListResponse",
+  "pageInfo": {
+    "resultsPerPage": 5,
+    "totalResults": 1
+  }
+}

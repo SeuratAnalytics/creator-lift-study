@@ -1,0 +1,44 @@
+{
+  "cost": 0.0027,
+  "status_code": 20000,
+  "status_message": "Ok.",
+  "tasks": [
+    {
+      "cost": 0.0027,
+      "data": {
+        "api": "keywords_data",
+        "category_code": 0,
+        "date_from": "2024-01-01",
+        "date_to": "2024-12-31",
+        "function": "explore",
+        "item_types": [
+          "google_trends_graph"
+        ],
+        "keywords": [
+          "christmas tree"
+        ],
+        "language_code": "en",
+        "location_name": "United States",
+        "se": "google_trends",
+        "type": "web"
+      },
+      "id": "08271928-2394-0170-0000-a4d8c162e8d1",
+      "path": [
+        "v3",
+        "keywords_data",
+        "google_trends",
+        "explore",
+        "task_post"
+      ],
+      "result": null,
+      "result_count": 0,
+      "status_code": 20100,
+      "status_message": "Task Created.",
+      "time": "0.0042 sec."
+    }
+  ],
+  "tasks_count": 1,
+  "tasks_error": 0,
+  "time": "0.0561 sec.",
+  "version": "0.1.20260826"
+}

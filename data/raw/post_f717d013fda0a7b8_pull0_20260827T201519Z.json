@@ -1,0 +1,38 @@
+{
+  "status_code": 20000,
+  "tasks": [
+    {
+      "cost": 0.0027,
+      "data": {
+        "api": "keywords_data",
+        "category_code": 0,
+        "date_from": "2026-01-01",
+        "date_to": "2026-04-14",
+        "function": "explore",
+        "item_types": [
+          "google_trends_graph"
+        ],
+        "keywords": [
+          "monarch money"
+        ],
+        "language_code": "en",
+        "location_name": "United States",
+        "se": "google_trends",
+        "type": "web"
+      },
+      "id": "08272015-2394-0170-0000-98aa5941ae3d",
+      "path": [
+        "v3",
+        "keywords_data",
+        "google_trends",
+        "explore",
+        "task_post"
+      ],
+      "result": null,
+      "result_count": 0,
+      "status_code": 20100,
+      "status_message": "Task Created.",
+      "time": "0.0000 sec."
+    }
+  ]
+}

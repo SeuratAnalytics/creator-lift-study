@@ -1,0 +1,10 @@
+{
+  "etag": "UBAOiXjvY0CZ7Ub9tJDO9bUtsU8",
+  "items": [],
+  "kind": "youtube#searchListResponse",
+  "pageInfo": {
+    "resultsPerPage": 0,
+    "totalResults": 0
+  },
+  "regionCode": "US"
+}

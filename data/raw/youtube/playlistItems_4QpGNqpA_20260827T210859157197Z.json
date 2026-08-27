@@ -1,0 +1,2597 @@
+{
+  "etag": "-NURtuI_aBfN-q5_QiVDez-h5wk",
+  "items": [
+    {
+      "contentDetails": {
+        "videoId": "YqJssAyEgu4",
+        "videoPublishedAt": "2026-06-20T01:14:22Z"
+      },
+      "etag": "aQdX8uNCcYVG1QRGAs2MBvHkBL4",
+      "id": "VVVyUHNlWUxHcE55Z1ZpMzRRcEdOcXBBLllxSnNzQXlFZ3U0",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCrPseYLGpNygVi34QpGNqpA",
+        "channelTitle": "Ludwig",
+        "description": "JOIN THE CHAT \u25ba https://www.twitch.tv/popout/ludwig/chat\n\nFOLLOW OFFBRAND BEFORE WE'RE ALL DEAD \u25ba https://offbrand.games\nBUY RIVALS 2 \u25ba https://rivals2.gg\nBUY AETHERMANCER ITS FIRE \u25ba https://aethermancer.gg\nBUY OUR WEIRD FROG GAME \u25ba https://frogtime.gg/\nSTRETCH EVERYTHING \u25ba https://stretchmancer.gg\nMAKING A GAME WITH NORTHERNLION \u25ba https://demonbluff.gg\nBE DOPE SWAG & CHILL, COME TO SECRET SAUCE! \u25ba https://opensauce.com\n\nDONATE FOR TTS HERE (PLEASE READ THE TOP OF THE PAGE PLEASE) \u25ba https://streamelements.com/ludwig/tip\nAI TTS GUIDE (ONLY WORKS WITH ABOVE LINbabyK) \u25ba https://tts.monster/ludwig\n\nWATCH ME LIVE \u25ba https://www.twitch.tv/ludwig\nfollow me on twitter \u25ba https://www.twitter.com/ludwigahgren\nfollow me on tiktok \u25ba https://www.tiktok.com/@ludwig\nfollow me on instagram \u25ba https://www.instagram.com/ludwigahgren\njoin my subreddit \u25ba https://old.reddit.com/r/LudwigAhgren/\njoin my discord \u25ba https://discord.gg/ludwig\n\n#ludwig #live #stream",
+        "playlistId": "UUrPseYLGpNygVi34QpGNqpA",
+        "position": 150,
+        "publishedAt": "2026-06-20T01:14:22Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "YqJssAyEgu4"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/YqJssAyEgu4/default.jpg",
+            "width": 120
+          },
+          "fhd": {
+            "height": 1080,
+            "url": "https://i.ytimg.com/vi/YqJssAyEgu4/fhddefault.jpg",
+            "width": 1920
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/YqJssAyEgu4/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/YqJssAyEgu4/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/YqJssAyEgu4/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/YqJssAyEgu4/sddefault.jpg",
+            "width": 640
+          }
+        },
+        "title": "\u2728GAMING WITH LESLIE, RAE, AND SQUEEX\u2728",
+        "videoOwnerChannelId": "UCrPseYLGpNygVi34QpGNqpA",
+        "videoOwnerChannelTitle": "Ludwig"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "v6qESjPQW50",
+        "videoPublishedAt": "2026-06-19T22:23:09Z"
+      },
+      "etag": "0QaET2GKP8d7TXdZb3-VuTpsrg4",
+      "id": "VVVyUHNlWUxHcE55Z1ZpMzRRcEdOcXBBLnY2cUVTalBRVzUw",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCrPseYLGpNygVi34QpGNqpA",
+        "channelTitle": "Ludwig",
+        "description": "WATCH ME LIVE \u25ba https://www.twitch.tv/ludwig\nfollow me on twitter \u25ba https://www.twitter.com/ludwigahgren\nfollow me on tiktok \u25ba https://www.tiktok.com/@ludwig\nfollow me on instagram \u25ba https://www.instagram.com/ludwigahgren\njoin my subreddit \u25ba https://old.reddit.com/r/LudwigAhgren/\njoin my discord \u25ba https://discord.gg/ludwig\n\n\nedited by: https://twitter.com/\n\n#ludwig #mecchachameleon",
+        "playlistId": "UUrPseYLGpNygVi34QpGNqpA",
+        "position": 151,
+        "publishedAt": "2026-06-19T22:23:09Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "v6qESjPQW50"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/v6qESjPQW50/default.jpg",
+            "width": 120
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/v6qESjPQW50/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/v6qESjPQW50/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/v6qESjPQW50/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/v6qESjPQW50/sddefault.jpg",
+            "width": 640
+          }
+        },
+        "title": "What gave it away???",
+        "videoOwnerChannelId": "UCrPseYLGpNygVi34QpGNqpA",
+        "videoOwnerChannelTitle": "Ludwig"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "Gte0ZuQVDE8",
+        "videoPublishedAt": "2026-06-19T08:51:34Z"
+      },
+      "etag": "QlGlNhr7d1BuTau-m0eLkDdeSjY",
+      "id": "VVVyUHNlWUxHcE55Z1ZpMzRRcEdOcXBBLkd0ZTBadVFWREU4",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCrPseYLGpNygVi34QpGNqpA",
+        "channelTitle": "Ludwig",
+        "description": "WATCH ME LIVE \u25ba https://www.twitch.tv/ludwig\nfollow me on twitter \u25ba https://www.twitter.com/ludwigahgren\nfollow me on tiktok \u25ba https://www.tiktok.com/@ludwig\nfollow me on instagram \u25ba https://www.instagram.com/ludwigahgren\njoin my subreddit \u25ba https://old.reddit.com/r/LudwigAhgren/\njoin my discord \u25ba https://discord.gg/ludwig\n\n\nedited by: https://twitter.com/\n\n#ludwig #mecchachameleon",
+        "playlistId": "UUrPseYLGpNygVi34QpGNqpA",
+        "position": 152,
+        "publishedAt": "2026-06-19T08:51:34Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "Gte0ZuQVDE8"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/Gte0ZuQVDE8/default.jpg",
+            "width": 120
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/Gte0ZuQVDE8/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/Gte0ZuQVDE8/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/Gte0ZuQVDE8/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/Gte0ZuQVDE8/sddefault.jpg",
+            "width": 640
+          }
+        },
+        "title": "I might be blind\u2026",
+        "videoOwnerChannelId": "UCrPseYLGpNygVi34QpGNqpA",
+        "videoOwnerChannelTitle": "Ludwig"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "IjePyDs02ks",
+        "videoPublishedAt": "2026-06-19T01:56:25Z"
+      },
+      "etag": "6JE5_QnvNmKI19NjX_L9e77ch0Y",
+      "id": "VVVyUHNlWUxHcE55Z1ZpMzRRcEdOcXBBLklqZVB5RHMwMmtz",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCrPseYLGpNygVi34QpGNqpA",
+        "channelTitle": "Ludwig",
+        "description": "WATCH ME LIVE \u25ba https://www.twitch.tv/ludwig\nfollow me on twitter \u25ba https://www.twitter.com/ludwigahgren\nfollow me on tiktok \u25ba https://www.tiktok.com/@ludwig\nfollow me on instagram \u25ba https://www.instagram.com/ludwigahgren\njoin my subreddit \u25ba https://old.reddit.com/r/LudwigAhgren/\njoin my discord \u25ba https://discord.gg/ludwig\n\n\nedited by: https://twitter.com/shakedrizzle\n\n#ludwig",
+        "playlistId": "UUrPseYLGpNygVi34QpGNqpA",
+        "position": 153,
+        "publishedAt": "2026-06-19T01:56:25Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "IjePyDs02ks"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/IjePyDs02ks/default.jpg",
+            "width": 120
+          },
+          "fhd": {
+            "height": 1080,
+            "url": "https://i.ytimg.com/vi/IjePyDs02ks/fhddefault.jpg",
+            "width": 1920
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/IjePyDs02ks/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/IjePyDs02ks/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/IjePyDs02ks/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/IjePyDs02ks/sddefault.jpg",
+            "width": 640
+          }
+        },
+        "title": "Wikipedia Speedruns are insane",
+        "videoOwnerChannelId": "UCrPseYLGpNygVi34QpGNqpA",
+        "videoOwnerChannelTitle": "Ludwig"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "pjYD_WNQWlo",
+        "videoPublishedAt": "2026-06-19T00:45:15Z"
+      },
+      "etag": "5WWnFsFllcGX2Y33SQTiXDkoHBY",
+      "id": "VVVyUHNlWUxHcE55Z1ZpMzRRcEdOcXBBLnBqWURfV05RV2xv",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCrPseYLGpNygVi34QpGNqpA",
+        "channelTitle": "Ludwig",
+        "description": "JOIN THE CHAT \u25ba https://www.twitch.tv/popout/ludwig/chat\n\nFOLLOW OFFBRAND BEFORE WE'RE ALL DEAD \u25ba https://offbrand.games\nBUY RIVALS 2 \u25ba https://rivals2.gg\nBUY AETHERMANCER ITS FIRE \u25ba https://aethermancer.gg\nBUY OUR WEIRD FROG GAME \u25ba https://frogtime.gg/\nSTRETCH EVERYTHING \u25ba https://stretchmancer.gg\nMAKING A GAME WITH NORTHERNLION \u25ba https://demonbluff.gg\nBE DOPE SWAG & CHILL, COME TO SECRET SAUCE! \u25ba https://opensauce.com\n\nDONATE FOR TTS HERE (PLEASE READ THE TOP OF THE PAGE PLEASE) \u25ba https://streamelements.com/ludwig/tip\nAI TTS GUIDE (ONLY WORKS WITH ABOVE LINbabyK) \u25ba https://tts.monster/ludwig\n\nWATCH ME LIVE \u25ba https://www.twitch.tv/ludwig\nfollow me on twitter \u25ba https://www.twitter.com/ludwigahgren\nfollow me on tiktok \u25ba https://www.tiktok.com/@ludwig\nfollow me on instagram \u25ba https://www.instagram.com/ludwigahgren\njoin my subreddit \u25ba https://old.reddit.com/r/LudwigAhgren/\njoin my discord \u25ba https://discord.gg/ludwig\n\n#ludwig #live #stream",
+        "playlistId": "UUrPseYLGpNygVi34QpGNqpA",
+        "position": 154,
+        "publishedAt": "2026-06-19T00:45:15Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "pjYD_WNQWlo"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/pjYD_WNQWlo/default.jpg",
+            "width": 120
+          },
+          "fhd": {
+            "height": 1080,
+            "url": "https://i.ytimg.com/vi/pjYD_WNQWlo/fhddefault.jpg",
+            "width": 1920
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/pjYD_WNQWlo/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/pjYD_WNQWlo/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/pjYD_WNQWlo/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/pjYD_WNQWlo/sddefault.jpg",
+            "width": 640
+          }
+        },
+        "title": "\ud83c\udfa8BIGGEST MECCHA CHAMELEON LOBBY \ud83c\udfa8",
+        "videoOwnerChannelId": "UCrPseYLGpNygVi34QpGNqpA",
+        "videoOwnerChannelTitle": "Ludwig"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "BoyOENxxfLU",
+        "videoPublishedAt": "2026-06-18T23:34:01Z"
+      },
+      "etag": "52NGaZpstbZKWIwsOZwTFDk2UuU",
+      "id": "VVVyUHNlWUxHcE55Z1ZpMzRRcEdOcXBBLkJveU9FTnh4ZkxV",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCrPseYLGpNygVi34QpGNqpA",
+        "channelTitle": "Ludwig",
+        "description": "WATCH ME LIVE \u25ba https://www.twitch.tv/ludwig\nfollow me on twitter \u25ba https://www.twitter.com/ludwigahgren\nfollow me on tiktok \u25ba https://www.tiktok.com/@ludwig\nfollow me on instagram \u25ba https://www.instagram.com/ludwigahgren\njoin my subreddit \u25ba https://old.reddit.com/r/LudwigAhgren/\njoin my discord \u25ba https://discord.gg/ludwig\n\n\nedited by: https://twitter.com/\n\n#ludwig #mecchachameleon",
+        "playlistId": "UUrPseYLGpNygVi34QpGNqpA",
+        "position": 155,
+        "publishedAt": "2026-06-18T23:34:01Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "BoyOENxxfLU"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/BoyOENxxfLU/default.jpg",
+            "width": 120
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/BoyOENxxfLU/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/BoyOENxxfLU/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/BoyOENxxfLU/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/BoyOENxxfLU/sddefault.jpg",
+            "width": 640
+          }
+        },
+        "title": "Possibly the best hiding spot i've ever made...",
+        "videoOwnerChannelId": "UCrPseYLGpNygVi34QpGNqpA",
+        "videoOwnerChannelTitle": "Ludwig"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "D89wINjmWmo",
+        "videoPublishedAt": "2026-06-18T08:32:29Z"
+      },
+      "etag": "JDrdLbG2BRETMyDMNVlGiEmcKP8",
+      "id": "VVVyUHNlWUxHcE55Z1ZpMzRRcEdOcXBBLkQ4OXdJTmptV21v",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCrPseYLGpNygVi34QpGNqpA",
+        "channelTitle": "Ludwig",
+        "description": "WATCH ME LIVE \u25ba https://www.twitch.tv/ludwig\nfollow me on twitter \u25ba https://www.twitter.com/ludwigahgren\nfollow me on tiktok \u25ba https://www.tiktok.com/@ludwig\nfollow me on instagram \u25ba https://www.instagram.com/ludwigahgren\njoin my subreddit \u25ba https://old.reddit.com/r/LudwigAhgren/\njoin my discord \u25ba https://discord.gg/ludwig\n\n\nedited by: https://twitter.com/\n\n#ludwig",
+        "playlistId": "UUrPseYLGpNygVi34QpGNqpA",
+        "position": 156,
+        "publishedAt": "2026-06-18T08:32:29Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "D89wINjmWmo"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/D89wINjmWmo/default.jpg",
+            "width": 120
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/D89wINjmWmo/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/D89wINjmWmo/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/D89wINjmWmo/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/D89wINjmWmo/sddefault.jpg",
+            "width": 640
+          }
+        },
+        "title": "He won\u2019t let me have any fun\u2026",
+        "videoOwnerChannelId": "UCrPseYLGpNygVi34QpGNqpA",
+        "videoOwnerChannelTitle": "Ludwig"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "HGlIoPYZwPA",
+        "videoPublishedAt": "2026-06-18T04:24:35Z"
+      },
+      "etag": "IsdhaGVBZncp0Z9C_T7a2dgetlc",
+      "id": "VVVyUHNlWUxHcE55Z1ZpMzRRcEdOcXBBLkhHbElvUFlad1BB",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCrPseYLGpNygVi34QpGNqpA",
+        "channelTitle": "Ludwig",
+        "description": "JOIN THE CHAT \u25ba https://www.twitch.tv/popout/ludwig/chat\n\nFOLLOW OFFBRAND BEFORE WE'RE ALL DEAD \u25ba https://offbrand.games\nBUY RIVALS 2 \u25ba https://rivals2.gg\nBUY AETHERMANCER ITS FIRE \u25ba https://aethermancer.gg\nBUY OUR WEIRD FROG GAME \u25ba https://frogtime.gg/\nSTRETCH EVERYTHING \u25ba https://stretchmancer.gg\nMAKING A GAME WITH NORTHERNLION \u25ba https://demonbluff.gg\nBE DOPE SWAG & CHILL, COME TO SECRET SAUCE! \u25ba https://opensauce.com\n\nDONATE FOR TTS HERE (PLEASE READ THE TOP OF THE PAGE PLEASE) \u25ba https://streamelements.com/ludwig/tip\nAI TTS GUIDE (ONLY WORKS WITH ABOVE LINbabyK) \u25ba https://tts.monster/ludwig\n\nWATCH ME LIVE \u25ba https://www.twitch.tv/ludwig\nfollow me on twitter \u25ba https://www.twitter.com/ludwigahgren\nfollow me on tiktok \u25ba https://www.tiktok.com/@ludwig\nfollow me on instagram \u25ba https://www.instagram.com/ludwigahgren\njoin my subreddit \u25ba https://old.reddit.com/r/LudwigAhgren/\njoin my discord \u25ba https://discord.gg/ludwig\n\n#ludwig #live #stream",
+        "playlistId": "UUrPseYLGpNygVi34QpGNqpA",
+        "position": 157,
+        "publishedAt": "2026-06-18T04:24:35Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "HGlIoPYZwPA"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/HGlIoPYZwPA/default.jpg",
+            "width": 120
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/HGlIoPYZwPA/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/HGlIoPYZwPA/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/HGlIoPYZwPA/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/HGlIoPYZwPA/sddefault.jpg",
+            "width": 640
+          }
+        },
+        "title": "\ud83c\udfae GOD GAMER GAUNTLET \ud83c\udfae",
+        "videoOwnerChannelId": "UCrPseYLGpNygVi34QpGNqpA",
+        "videoOwnerChannelTitle": "Ludwig"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "MfMGYbpUsIo",
+        "videoPublishedAt": "2026-06-18T03:50:34Z"
+      },
+      "etag": "reHez2i8JfCw22e002RigB64jtQ",
+      "id": "VVVyUHNlWUxHcE55Z1ZpMzRRcEdOcXBBLk1mTUdZYnBVc0lv",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCrPseYLGpNygVi34QpGNqpA",
+        "channelTitle": "Ludwig",
+        "description": "WATCH ME LIVE \u25ba https://www.twitch.tv/ludwig\nfollow me on twitter \u25ba https://www.twitter.com/ludwigahgren\nfollow me on tiktok \u25ba https://www.tiktok.com/@ludwig\nfollow me on instagram \u25ba https://www.instagram.com/ludwigahgren\njoin my subreddit \u25ba https://old.reddit.com/r/LudwigAhgren/\njoin my discord \u25ba https://discord.gg/ludwig\n\n\nedited by: https://twitter.com/\n\n#ludwig #northernlion",
+        "playlistId": "UUrPseYLGpNygVi34QpGNqpA",
+        "position": 158,
+        "publishedAt": "2026-06-18T03:50:34Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "MfMGYbpUsIo"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/MfMGYbpUsIo/default.jpg",
+            "width": 120
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/MfMGYbpUsIo/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/MfMGYbpUsIo/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/MfMGYbpUsIo/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/MfMGYbpUsIo/sddefault.jpg",
+            "width": 640
+          }
+        },
+        "title": "The game will never be the same.",
+        "videoOwnerChannelId": "UCrPseYLGpNygVi34QpGNqpA",
+        "videoOwnerChannelTitle": "Ludwig"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "sX8X1aOOX20",
+        "videoPublishedAt": "2026-06-17T04:37:22Z"
+      },
+      "etag": "18LQLO4b0G4L5KHXCnoDY2GdGtk",
+      "id": "VVVyUHNlWUxHcE55Z1ZpMzRRcEdOcXBBLnNYOFgxYU9PWDIw",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCrPseYLGpNygVi34QpGNqpA",
+        "channelTitle": "Ludwig",
+        "description": "JOIN THE CHAT \u25ba https://www.twitch.tv/popout/ludwig/chat\n\nFOLLOW OFFBRAND BEFORE WE'RE ALL DEAD \u25ba https://offbrand.games\nBUY RIVALS 2 \u25ba https://rivals2.gg\nBUY AETHERMANCER ITS FIRE \u25ba https://aethermancer.gg\nBUY OUR WEIRD FROG GAME \u25ba https://frogtime.gg/\nSTRETCH EVERYTHING \u25ba https://stretchmancer.gg\nMAKING A GAME WITH NORTHERNLION \u25ba https://demonbluff.gg\nBE DOPE SWAG & CHILL, COME TO SECRET SAUCE! \u25ba https://opensauce.com\n\nDONATE FOR TTS HERE (PLEASE READ THE TOP OF THE PAGE PLEASE) \u25ba https://streamelements.com/ludwig/tip\nAI TTS GUIDE (ONLY WORKS WITH ABOVE LINbabyK) \u25ba https://tts.monster/ludwig\n\nWATCH ME LIVE \u25ba https://www.twitch.tv/ludwig\nfollow me on twitter \u25ba https://www.twitter.com/ludwigahgren\nfollow me on tiktok \u25ba https://www.tiktok.com/@ludwig\nfollow me on instagram \u25ba https://www.instagram.com/ludwigahgren\njoin my subreddit \u25ba https://old.reddit.com/r/LudwigAhgren/\njoin my discord \u25ba https://discord.gg/ludwig\n\n#ludwig #live #stream",
+        "playlistId": "UUrPseYLGpNygVi34QpGNqpA",
+        "position": 159,
+        "publishedAt": "2026-06-17T04:37:22Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "sX8X1aOOX20"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/sX8X1aOOX20/default.jpg",
+            "width": 120
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/sX8X1aOOX20/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/sX8X1aOOX20/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/sX8X1aOOX20/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/sX8X1aOOX20/sddefault.jpg",
+            "width": 640
+          }
+        },
+        "title": "\ud83c\udfa8 MECCHA CHAMELEON WITH FRIENDS :) \ud83c\udfa8",
+        "videoOwnerChannelId": "UCrPseYLGpNygVi34QpGNqpA",
+        "videoOwnerChannelTitle": "Ludwig"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "zqRnajytMdI",
+        "videoPublishedAt": "2026-06-16T06:50:07Z"
+      },
+      "etag": "YklFyGpgM4GiMEBPEceRuIOCEqY",
+      "id": "VVVyUHNlWUxHcE55Z1ZpMzRRcEdOcXBBLnpxUm5hanl0TWRJ",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCrPseYLGpNygVi34QpGNqpA",
+        "channelTitle": "Ludwig",
+        "description": "WATCH ME LIVE \u25ba https://www.twitch.tv/ludwig\nfollow me on twitter \u25ba https://www.twitter.com/ludwigahgren\nfollow me on tiktok \u25ba https://www.tiktok.com/@ludwig\nfollow me on instagram \u25ba https://www.instagram.com/ludwigahgren\njoin my subreddit \u25ba https://old.reddit.com/r/LudwigAhgren/\njoin my discord \u25ba https://discord.gg/ludwig\n\n\nedited by: https://twitter.com/radstads\n\n#ludwig",
+        "playlistId": "UUrPseYLGpNygVi34QpGNqpA",
+        "position": 160,
+        "publishedAt": "2026-06-16T06:50:07Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "zqRnajytMdI"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/zqRnajytMdI/default.jpg",
+            "width": 120
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/zqRnajytMdI/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/zqRnajytMdI/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/zqRnajytMdI/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/zqRnajytMdI/sddefault.jpg",
+            "width": 640
+          }
+        },
+        "title": "The most valuable thing I'll ever own...",
+        "videoOwnerChannelId": "UCrPseYLGpNygVi34QpGNqpA",
+        "videoOwnerChannelTitle": "Ludwig"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "ksrA59VjnzI",
+        "videoPublishedAt": "2026-06-15T06:31:03Z"
+      },
+      "etag": "eOWpamvTYb5vc0XpndhlO0r8AmE",
+      "id": "VVVyUHNlWUxHcE55Z1ZpMzRRcEdOcXBBLmtzckE1OVZqbnpJ",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCrPseYLGpNygVi34QpGNqpA",
+        "channelTitle": "Ludwig",
+        "description": "WATCH ME LIVE \u25ba https://www.twitch.tv/ludwig\nfollow me on twitter \u25ba https://www.twitter.com/ludwigahgren\nfollow me on tiktok \u25ba https://www.tiktok.com/@ludwig\nfollow me on instagram \u25ba https://www.instagram.com/ludwigahgren\njoin my subreddit \u25ba https://old.reddit.com/r/LudwigAhgren/\njoin my discord \u25ba https://discord.gg/ludwig\n\n\nedited by: https://twitter.com/\n\n#ludwig #northernlion",
+        "playlistId": "UUrPseYLGpNygVi34QpGNqpA",
+        "position": 161,
+        "publishedAt": "2026-06-15T06:31:03Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "ksrA59VjnzI"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/ksrA59VjnzI/default.jpg",
+            "width": 120
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/ksrA59VjnzI/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/ksrA59VjnzI/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/ksrA59VjnzI/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/ksrA59VjnzI/sddefault.jpg",
+            "width": 640
+          }
+        },
+        "title": "He might be the Lebron of this...",
+        "videoOwnerChannelId": "UCrPseYLGpNygVi34QpGNqpA",
+        "videoOwnerChannelTitle": "Ludwig"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "W545j9SkCpY",
+        "videoPublishedAt": "2026-06-15T00:50:47Z"
+      },
+      "etag": "Eqmf-d8TrixvPlT2xOmv2V2mRek",
+      "id": "VVVyUHNlWUxHcE55Z1ZpMzRRcEdOcXBBLlc1NDVqOVNrQ3BZ",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCrPseYLGpNygVi34QpGNqpA",
+        "channelTitle": "Ludwig",
+        "description": "JOIN THE CHAT \u25ba https://www.twitch.tv/popout/ludwig/chat\n\nFOLLOW OFFBRAND BEFORE WE'RE ALL DEAD \u25ba https://offbrand.games\nBUY RIVALS 2 \u25ba https://rivals2.gg\nBUY AETHERMANCER ITS FIRE \u25ba https://aethermancer.gg\nBUY OUR WEIRD FROG GAME \u25ba https://frogtime.gg/\nSTRETCH EVERYTHING \u25ba https://stretchmancer.gg\nMAKING A GAME WITH NORTHERNLION \u25ba https://demonbluff.gg\nBE DOPE SWAG & CHILL, COME TO SECRET SAUCE! \u25ba https://opensauce.com\n\nDONATE FOR TTS HERE (PLEASE READ THE TOP OF THE PAGE PLEASE) \u25ba https://streamelements.com/ludwig/tip\nAI TTS GUIDE (ONLY WORKS WITH ABOVE LINbabyK) \u25ba https://tts.monster/ludwig\n\nWATCH ME LIVE \u25ba https://www.twitch.tv/ludwig\nfollow me on twitter \u25ba https://www.twitter.com/ludwigahgren\nfollow me on tiktok \u25ba https://www.tiktok.com/@ludwig\nfollow me on instagram \u25ba https://www.instagram.com/ludwigahgren\njoin my subreddit \u25ba https://old.reddit.com/r/LudwigAhgren/\njoin my discord \u25ba https://discord.gg/ludwig\n\n#ludwig #live #stream",
+        "playlistId": "UUrPseYLGpNygVi34QpGNqpA",
+        "position": 162,
+        "publishedAt": "2026-06-15T00:50:47Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "W545j9SkCpY"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/W545j9SkCpY/default.jpg",
+            "width": 120
+          },
+          "fhd": {
+            "height": 1080,
+            "url": "https://i.ytimg.com/vi/W545j9SkCpY/fhddefault.jpg",
+            "width": 1920
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/W545j9SkCpY/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/W545j9SkCpY/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/W545j9SkCpY/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/W545j9SkCpY/sddefault.jpg",
+            "width": 640
+          }
+        },
+        "title": "\u26a0\ufe0f BRO V BRO AGAINST A VIEWER \u26a0\ufe0f",
+        "videoOwnerChannelId": "UCrPseYLGpNygVi34QpGNqpA",
+        "videoOwnerChannelTitle": "Ludwig"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "OkqXaDvtUNE",
+        "videoPublishedAt": "2026-06-14T10:18:10Z"
+      },
+      "etag": "u4zeXQgOROVEmgFCQM5QdIRK7H8",
+      "id": "VVVyUHNlWUxHcE55Z1ZpMzRRcEdOcXBBLk9rcVhhRHZ0VU5F",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCrPseYLGpNygVi34QpGNqpA",
+        "channelTitle": "Ludwig",
+        "description": "WATCH ME LIVE \u25ba https://www.twitch.tv/ludwig\nfollow me on twitter \u25ba https://www.twitter.com/ludwigahgren\nfollow me on tiktok \u25ba https://www.tiktok.com/@ludwig\nfollow me on instagram \u25ba https://www.instagram.com/ludwigahgren\njoin my subreddit \u25ba https://old.reddit.com/r/LudwigAhgren/\njoin my discord \u25ba https://discord.gg/ludwig\n\n\nedited by: https://twitter.com/\n\n#ludwig #squidgame #valkyrae #fuslie",
+        "playlistId": "UUrPseYLGpNygVi34QpGNqpA",
+        "position": 163,
+        "publishedAt": "2026-06-14T10:18:10Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "OkqXaDvtUNE"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/OkqXaDvtUNE/default.jpg",
+            "width": 120
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/OkqXaDvtUNE/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/OkqXaDvtUNE/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/OkqXaDvtUNE/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/OkqXaDvtUNE/sddefault.jpg",
+            "width": 640
+          }
+        },
+        "title": "so we're just lying now...",
+        "videoOwnerChannelId": "UCrPseYLGpNygVi34QpGNqpA",
+        "videoOwnerChannelTitle": "Ludwig"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "wwjJ3rxjIgk",
+        "videoPublishedAt": "2026-06-14T03:37:14Z"
+      },
+      "etag": "uk3-VT6UORSuZq2h9xI9vhrObM4",
+      "id": "VVVyUHNlWUxHcE55Z1ZpMzRRcEdOcXBBLnd3akozcnhqSWdr",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCrPseYLGpNygVi34QpGNqpA",
+        "channelTitle": "Ludwig",
+        "description": "JOIN THE CHAT \u25ba https://www.twitch.tv/popout/ludwig/chat\n\nFOLLOW OFFBRAND BEFORE WE'RE ALL DEAD \u25ba https://offbrand.games\nBUY RIVALS 2 \u25ba https://rivals2.gg\nBUY AETHERMANCER ITS FIRE \u25ba https://aethermancer.gg\nBUY OUR WEIRD FROG GAME \u25ba https://frogtime.gg/\nSTRETCH EVERYTHING \u25ba https://stretchmancer.gg\nMAKING A GAME WITH NORTHERNLION \u25ba https://demonbluff.gg\nBE DOPE SWAG & CHILL, COME TO SECRET SAUCE! \u25ba https://opensauce.com\n\nDONATE FOR TTS HERE (PLEASE READ THE TOP OF THE PAGE PLEASE) \u25ba https://streamelements.com/ludwig/tip\nAI TTS GUIDE (ONLY WORKS WITH ABOVE LINbabyK) \u25ba https://tts.monster/ludwig\n\nWATCH ME LIVE \u25ba https://www.twitch.tv/ludwig\nfollow me on twitter \u25ba https://www.twitter.com/ludwigahgren\nfollow me on tiktok \u25ba https://www.tiktok.com/@ludwig\nfollow me on instagram \u25ba https://www.instagram.com/ludwigahgren\njoin my subreddit \u25ba https://old.reddit.com/r/LudwigAhgren/\njoin my discord \u25ba https://discord.gg/ludwig\n\n#ludwig #live #stream",
+        "playlistId": "UUrPseYLGpNygVi34QpGNqpA",
+        "position": 164,
+        "publishedAt": "2026-06-14T03:37:14Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "wwjJ3rxjIgk"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/wwjJ3rxjIgk/default.jpg",
+            "width": 120
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/wwjJ3rxjIgk/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/wwjJ3rxjIgk/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/wwjJ3rxjIgk/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/wwjJ3rxjIgk/sddefault.jpg",
+            "width": 640
+          }
+        },
+        "title": "\u26beUNBAN FORMS\u26beREACT\u26beGOD GAMER GAUNTLET\u26beCOOTER GOT HIS FASTBALL BACK\u26be",
+        "videoOwnerChannelId": "UCrPseYLGpNygVi34QpGNqpA",
+        "videoOwnerChannelTitle": "Ludwig"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "dfgd1hXzoCk",
+        "videoPublishedAt": "2026-06-12T22:54:02Z"
+      },
+      "etag": "3lOUP__jLkBqZdbX3VBRdT7WHcM",
+      "id": "VVVyUHNlWUxHcE55Z1ZpMzRRcEdOcXBBLmRmZ2QxaFh6b0Nr",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCrPseYLGpNygVi34QpGNqpA",
+        "channelTitle": "Ludwig",
+        "description": "WATCH ME LIVE \u25ba https://www.twitch.tv/ludwig\nfollow me on twitter \u25ba https://www.twitter.com/ludwigahgren\nfollow me on tiktok \u25ba https://www.tiktok.com/@ludwig\nfollow me on instagram \u25ba https://www.instagram.com/ludwigahgren\njoin my subreddit \u25ba https://old.reddit.com/r/LudwigAhgren/\njoin my discord \u25ba https://discord.gg/ludwig\n\n\nedited by: https://twitter.com/\n\n#ludwig",
+        "playlistId": "UUrPseYLGpNygVi34QpGNqpA",
+        "position": 165,
+        "publishedAt": "2026-06-12T22:54:02Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "dfgd1hXzoCk"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/dfgd1hXzoCk/default.jpg",
+            "width": 120
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/dfgd1hXzoCk/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/dfgd1hXzoCk/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/dfgd1hXzoCk/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/dfgd1hXzoCk/sddefault.jpg",
+            "width": 640
+          }
+        },
+        "title": "And that's what we call impact",
+        "videoOwnerChannelId": "UCrPseYLGpNygVi34QpGNqpA",
+        "videoOwnerChannelTitle": "Ludwig"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "pPZ2uW0pTPg",
+        "videoPublishedAt": "2026-06-12T05:37:24Z"
+      },
+      "etag": "Qccsrla3XzGa5V3nmFzGO-UMTY4",
+      "id": "VVVyUHNlWUxHcE55Z1ZpMzRRcEdOcXBBLnBQWjJ1VzBwVFBn",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCrPseYLGpNygVi34QpGNqpA",
+        "channelTitle": "Ludwig",
+        "description": "WATCH ME LIVE \u25ba https://www.twitch.tv/ludwig\nfollow me on twitter \u25ba https://www.twitter.com/ludwigahgren\nfollow me on tiktok \u25ba https://www.tiktok.com/@ludwig\nfollow me on instagram \u25ba https://www.instagram.com/ludwigahgren\njoin my subreddit \u25ba https://old.reddit.com/r/LudwigAhgren/\njoin my discord \u25ba https://discord.gg/ludwig\n\n\nedited by: https://twitter.com/\n\n#ludwig #fuslie #squeex #valkyrae",
+        "playlistId": "UUrPseYLGpNygVi34QpGNqpA",
+        "position": 166,
+        "publishedAt": "2026-06-12T05:37:24Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "pPZ2uW0pTPg"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/pPZ2uW0pTPg/default.jpg",
+            "width": 120
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/pPZ2uW0pTPg/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/pPZ2uW0pTPg/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/pPZ2uW0pTPg/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/pPZ2uW0pTPg/sddefault.jpg",
+            "width": 640
+          }
+        },
+        "title": "We've all got that one friend...",
+        "videoOwnerChannelId": "UCrPseYLGpNygVi34QpGNqpA",
+        "videoOwnerChannelTitle": "Ludwig"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "KsYxaU6p8EA",
+        "videoPublishedAt": "2026-06-12T01:08:17Z"
+      },
+      "etag": "-KW34N1AURHkhDSEHSbL8WTbr_U",
+      "id": "VVVyUHNlWUxHcE55Z1ZpMzRRcEdOcXBBLktzWXhhVTZwOEVB",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCrPseYLGpNygVi34QpGNqpA",
+        "channelTitle": "Ludwig",
+        "description": "JOIN THE CHAT \u25ba https://www.twitch.tv/popout/ludwig/chat\n\nFOLLOW OFFBRAND BEFORE WE'RE ALL DEAD \u25ba https://offbrand.games\nBUY RIVALS 2 \u25ba https://rivals2.gg\nBUY AETHERMANCER ITS FIRE \u25ba https://aethermancer.gg\nBUY OUR WEIRD FROG GAME \u25ba https://frogtime.gg/\nSTRETCH EVERYTHING \u25ba https://stretchmancer.gg\nMAKING A GAME WITH NORTHERNLION \u25ba https://demonbluff.gg\nBE DOPE SWAG & CHILL, COME TO SECRET SAUCE! \u25ba https://opensauce.com\n\nDONATE FOR TTS HERE (PLEASE READ THE TOP OF THE PAGE PLEASE) \u25ba https://streamelements.com/ludwig/tip\nAI TTS GUIDE (ONLY WORKS WITH ABOVE LINbabyK) \u25ba https://tts.monster/ludwig\n\nWATCH ME LIVE \u25ba https://www.twitch.tv/ludwig\nfollow me on twitter \u25ba https://www.twitter.com/ludwigahgren\nfollow me on tiktok \u25ba https://www.tiktok.com/@ludwig\nfollow me on instagram \u25ba https://www.instagram.com/ludwigahgren\njoin my subreddit \u25ba https://old.reddit.com/r/LudwigAhgren/\njoin my discord \u25ba https://discord.gg/ludwig\n\n#ludwig #live #stream",
+        "playlistId": "UUrPseYLGpNygVi34QpGNqpA",
+        "position": 167,
+        "publishedAt": "2026-06-12T01:08:17Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "KsYxaU6p8EA"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/KsYxaU6p8EA/default.jpg",
+            "width": 120
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/KsYxaU6p8EA/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/KsYxaU6p8EA/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/KsYxaU6p8EA/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/KsYxaU6p8EA/sddefault.jpg",
+            "width": 640
+          }
+        },
+        "title": "\ud83e\udd0fGAMES WITH friends :)\ud83e\udd0fCOFFEEZILLA REACT\ud83e\udd0fNEW GAME DROPPED\ud83e\udd0f!ultrapool",
+        "videoOwnerChannelId": "UCrPseYLGpNygVi34QpGNqpA",
+        "videoOwnerChannelTitle": "Ludwig"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "9tc1mvm6K1I",
+        "videoPublishedAt": "2026-06-11T05:23:51Z"
+      },
+      "etag": "_D0gyu_5S8pwUK_qRdmdqwuDGB4",
+      "id": "VVVyUHNlWUxHcE55Z1ZpMzRRcEdOcXBBLjl0YzFtdm02SzFJ",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCrPseYLGpNygVi34QpGNqpA",
+        "channelTitle": "Ludwig",
+        "description": "WATCH ME LIVE \u25ba https://www.twitch.tv/ludwig\nfollow me on twitter \u25ba https://www.twitter.com/ludwigahgren\nfollow me on tiktok \u25ba https://www.tiktok.com/@ludwig\nfollow me on instagram \u25ba https://www.instagram.com/ludwigahgren\njoin my subreddit \u25ba https://old.reddit.com/r/LudwigAhgren/\njoin my discord \u25ba https://discord.gg/ludwig\n\n\nedited by: https://twitter.com/\n\n#ludwig #squeex",
+        "playlistId": "UUrPseYLGpNygVi34QpGNqpA",
+        "position": 168,
+        "publishedAt": "2026-06-11T05:23:51Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "9tc1mvm6K1I"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/9tc1mvm6K1I/default.jpg",
+            "width": 120
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/9tc1mvm6K1I/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/9tc1mvm6K1I/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/9tc1mvm6K1I/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/9tc1mvm6K1I/sddefault.jpg",
+            "width": 640
+          }
+        },
+        "title": "For some reason I just don't believe him...,",
+        "videoOwnerChannelId": "UCrPseYLGpNygVi34QpGNqpA",
+        "videoOwnerChannelTitle": "Ludwig"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "4uZovliZQTo",
+        "videoPublishedAt": "2026-06-11T05:07:47Z"
+      },
+      "etag": "yCufRxZCCn0rU9nW81viO8vL1IQ",
+      "id": "VVVyUHNlWUxHcE55Z1ZpMzRRcEdOcXBBLjR1Wm92bGlaUVRv",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCrPseYLGpNygVi34QpGNqpA",
+        "channelTitle": "Ludwig",
+        "description": "JOIN THE CHAT \u25ba https://www.twitch.tv/popout/ludwig/chat\n\nFOLLOW OFFBRAND BEFORE WE'RE ALL DEAD \u25ba https://offbrand.games\nBUY RIVALS 2 \u25ba https://rivals2.gg\nBUY AETHERMANCER ITS FIRE \u25ba https://aethermancer.gg\nBUY OUR WEIRD FROG GAME \u25ba https://frogtime.gg/\nSTRETCH EVERYTHING \u25ba https://stretchmancer.gg\nMAKING A GAME WITH NORTHERNLION \u25ba https://demonbluff.gg\nBE DOPE SWAG & CHILL, COME TO SECRET SAUCE! \u25ba https://opensauce.com\n\nDONATE FOR TTS HERE (PLEASE READ THE TOP OF THE PAGE PLEASE) \u25ba https://streamelements.com/ludwig/tip\nAI TTS GUIDE (ONLY WORKS WITH ABOVE LINbabyK) \u25ba https://tts.monster/ludwig\n\nWATCH ME LIVE \u25ba https://www.twitch.tv/ludwig\nfollow me on twitter \u25ba https://www.twitter.com/ludwigahgren\nfollow me on tiktok \u25ba https://www.tiktok.com/@ludwig\nfollow me on instagram \u25ba https://www.instagram.com/ludwigahgren\njoin my subreddit \u25ba https://old.reddit.com/r/LudwigAhgren/\njoin my discord \u25ba https://discord.gg/ludwig\n\n#ludwig #live #stream",
+        "playlistId": "UUrPseYLGpNygVi34QpGNqpA",
+        "position": 169,
+        "publishedAt": "2026-06-11T05:07:47Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "4uZovliZQTo"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/4uZovliZQTo/default.jpg",
+            "width": 120
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/4uZovliZQTo/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/4uZovliZQTo/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/4uZovliZQTo/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/4uZovliZQTo/sddefault.jpg",
+            "width": 640
+          }
+        },
+        "title": "\ud83c\udff3\ufe0f\u200d\ud83c\udf08 GAMING WITH \ud83e\udd22\ufe0f @fuslie  \ud83e\udd22\ufe0f \u2764\ufe0f @Squeex  \u2764\ufe0f AND \ud83e\udd2e @Valkyrae  \ud83e\udd2e \ud83c\udff3\ufe0f\u200d\ud83c\udf08  !ultrapool !roadtoempress",
+        "videoOwnerChannelId": "UCrPseYLGpNygVi34QpGNqpA",
+        "videoOwnerChannelTitle": "Ludwig"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "9oS6Lt0Hzp0",
+        "videoPublishedAt": "2026-06-10T08:33:16Z"
+      },
+      "etag": "OCHA3BxzFgb2Luyr1cYmLUH0-os",
+      "id": "VVVyUHNlWUxHcE55Z1ZpMzRRcEdOcXBBLjlvUzZMdDBIenAw",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCrPseYLGpNygVi34QpGNqpA",
+        "channelTitle": "Ludwig",
+        "description": "WATCH ME LIVE \u25ba https://www.twitch.tv/ludwig\nfollow me on twitter \u25ba https://www.twitter.com/ludwigahgren\nfollow me on tiktok \u25ba https://www.tiktok.com/@ludwig\nfollow me on instagram \u25ba https://www.instagram.com/ludwigahgren\njoin my subreddit \u25ba https://old.reddit.com/r/LudwigAhgren/\njoin my discord \u25ba https://discord.gg/ludwig\n\n\nedited by: https://twitter.com/\n\n#ludwig #valkyrae #fuslie #squeex",
+        "playlistId": "UUrPseYLGpNygVi34QpGNqpA",
+        "position": 170,
+        "publishedAt": "2026-06-10T08:33:16Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "9oS6Lt0Hzp0"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/9oS6Lt0Hzp0/default.jpg",
+            "width": 120
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/9oS6Lt0Hzp0/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/9oS6Lt0Hzp0/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/9oS6Lt0Hzp0/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/9oS6Lt0Hzp0/sddefault.jpg",
+            "width": 640
+          }
+        },
+        "title": "Bet you didn't think about that possibility huh.",
+        "videoOwnerChannelId": "UCrPseYLGpNygVi34QpGNqpA",
+        "videoOwnerChannelTitle": "Ludwig"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "BKiwFqV67Bc",
+        "videoPublishedAt": "2026-06-10T06:49:17Z"
+      },
+      "etag": "2odwKqYssElWe3QUag3acT7rCf8",
+      "id": "VVVyUHNlWUxHcE55Z1ZpMzRRcEdOcXBBLkJLaXdGcVY2N0Jj",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCrPseYLGpNygVi34QpGNqpA",
+        "channelTitle": "Ludwig",
+        "description": "WATCH ME LIVE \u25ba https://www.twitch.tv/ludwig\nfollow me on twitter \u25ba https://www.twitter.com/ludwigahgren\nfollow me on tiktok \u25ba https://www.tiktok.com/@ludwig\nfollow me on instagram \u25ba https://www.instagram.com/ludwigahgren\njoin my subreddit \u25ba https://old.reddit.com/r/LudwigAhgren/\njoin my discord \u25ba https://discord.gg/ludwig\n\n\nedited by: https://twitter.com/politesl\n\n#ludwig #porterrobinson #flstudio",
+        "playlistId": "UUrPseYLGpNygVi34QpGNqpA",
+        "position": 171,
+        "publishedAt": "2026-06-10T06:49:17Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "BKiwFqV67Bc"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/BKiwFqV67Bc/default.jpg",
+            "width": 120
+          },
+          "fhd": {
+            "height": 1080,
+            "url": "https://i.ytimg.com/vi/BKiwFqV67Bc/fhddefault.jpg",
+            "width": 1920
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/BKiwFqV67Bc/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/BKiwFqV67Bc/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/BKiwFqV67Bc/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/BKiwFqV67Bc/sddefault.jpg",
+            "width": 640
+          }
+        },
+        "title": "The Beat Off 2026",
+        "videoOwnerChannelId": "UCrPseYLGpNygVi34QpGNqpA",
+        "videoOwnerChannelTitle": "Ludwig"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "oja_wUOFAz8",
+        "videoPublishedAt": "2026-06-10T01:16:41Z"
+      },
+      "etag": "rueqRcYb_Wf3WTidRKZHpthh71g",
+      "id": "VVVyUHNlWUxHcE55Z1ZpMzRRcEdOcXBBLm9qYV93VU9GQXo4",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCrPseYLGpNygVi34QpGNqpA",
+        "channelTitle": "Ludwig",
+        "description": "JOIN THE CHAT \u25ba https://www.twitch.tv/popout/ludwig/chat\n\nFOLLOW OFFBRAND BEFORE WE'RE ALL DEAD \u25ba https://offbrand.games\nBUY RIVALS 2 \u25ba https://rivals2.gg\nBUY AETHERMANCER ITS FIRE \u25ba https://aethermancer.gg\nBUY OUR WEIRD FROG GAME \u25ba https://frogtime.gg/\nSTRETCH EVERYTHING \u25ba https://stretchmancer.gg\nMAKING A GAME WITH NORTHERNLION \u25ba https://demonbluff.gg\nBE DOPE SWAG & CHILL, COME TO SECRET SAUCE! \u25ba https://opensauce.com\n\nDONATE FOR TTS HERE (PLEASE READ THE TOP OF THE PAGE PLEASE) \u25ba https://streamelements.com/ludwig/tip\nAI TTS GUIDE (ONLY WORKS WITH ABOVE LINbabyK) \u25ba https://tts.monster/ludwig\n\nWATCH ME LIVE \u25ba https://www.twitch.tv/ludwig\nfollow me on twitter \u25ba https://www.twitter.com/ludwigahgren\nfollow me on tiktok \u25ba https://www.tiktok.com/@ludwig\nfollow me on instagram \u25ba https://www.instagram.com/ludwigahgren\njoin my subreddit \u25ba https://old.reddit.com/r/LudwigAhgren/\njoin my discord \u25ba https://discord.gg/ludwig\n\n#ludwig #live #stream",
+        "playlistId": "UUrPseYLGpNygVi34QpGNqpA",
+        "position": 172,
+        "publishedAt": "2026-06-10T01:16:41Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "oja_wUOFAz8"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/oja_wUOFAz8/default.jpg",
+            "width": 120
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/oja_wUOFAz8/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/oja_wUOFAz8/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/oja_wUOFAz8/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/oja_wUOFAz8/sddefault.jpg",
+            "width": 640
+          }
+        },
+        "title": "\ud83d\udd111V1 LEAGUE TOURNAMENT FT. tyler1\ud83d\udd11KINGDOM HEARTS 4\ud83d\udd11WOW\ud83d\udd11 !ultrapool !roadtoempress",
+        "videoOwnerChannelId": "UCrPseYLGpNygVi34QpGNqpA",
+        "videoOwnerChannelTitle": "Ludwig"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "JXaqzKT9YF4",
+        "videoPublishedAt": "2026-06-09T04:08:43Z"
+      },
+      "etag": "A9_RuFlt9fDnqVMZouKoZUGyXy0",
+      "id": "VVVyUHNlWUxHcE55Z1ZpMzRRcEdOcXBBLkpYYXF6S1Q5WUY0",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCrPseYLGpNygVi34QpGNqpA",
+        "channelTitle": "Ludwig",
+        "description": "JOIN THE CHAT \u25ba https://www.twitch.tv/popout/ludwig/chat\n\nFOLLOW OFFBRAND BEFORE WE'RE ALL DEAD \u25ba https://offbrand.games\nBUY RIVALS 2 \u25ba https://rivals2.gg\nBUY AETHERMANCER ITS FIRE \u25ba https://aethermancer.gg\nBUY OUR WEIRD FROG GAME \u25ba https://frogtime.gg/\nSTRETCH EVERYTHING \u25ba https://stretchmancer.gg\nMAKING A GAME WITH NORTHERNLION \u25ba https://demonbluff.gg\nBE DOPE SWAG & CHILL, COME TO SECRET SAUCE! \u25ba https://opensauce.com\n\nDONATE FOR TTS HERE (PLEASE READ THE TOP OF THE PAGE PLEASE) \u25ba https://streamelements.com/ludwig/tip\nAI TTS GUIDE (ONLY WORKS WITH ABOVE LINbabyK) \u25ba https://tts.monster/ludwig\n\nWATCH ME LIVE \u25ba https://www.twitch.tv/ludwig\nfollow me on twitter \u25ba https://www.twitter.com/ludwigahgren\nfollow me on tiktok \u25ba https://www.tiktok.com/@ludwig\nfollow me on instagram \u25ba https://www.instagram.com/ludwigahgren\njoin my subreddit \u25ba https://old.reddit.com/r/LudwigAhgren/\njoin my discord \u25ba https://discord.gg/ludwig\n\n#ludwig #live #stream",
+        "playlistId": "UUrPseYLGpNygVi34QpGNqpA",
+        "position": 173,
+        "publishedAt": "2026-06-09T04:08:43Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "JXaqzKT9YF4"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/JXaqzKT9YF4/default.jpg",
+            "width": 120
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/JXaqzKT9YF4/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/JXaqzKT9YF4/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/JXaqzKT9YF4/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/JXaqzKT9YF4/sddefault.jpg",
+            "width": 640
+          }
+        },
+        "title": "\ud83c\udfc3 WIKI RACE DAY \ud83c\udfc3 !ultrapool",
+        "videoOwnerChannelId": "UCrPseYLGpNygVi34QpGNqpA",
+        "videoOwnerChannelTitle": "Ludwig"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "9wxRxZvGSGg",
+        "videoPublishedAt": "2026-06-09T03:32:42Z"
+      },
+      "etag": "hS50AFQMLc7TCV01JEvsMZ9nM_U",
+      "id": "VVVyUHNlWUxHcE55Z1ZpMzRRcEdOcXBBLjl3eFJ4WnZHU0dn",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCrPseYLGpNygVi34QpGNqpA",
+        "channelTitle": "Ludwig",
+        "description": "WATCH ME LIVE \u25ba https://www.twitch.tv/ludwig\nfollow me on twitter \u25ba https://www.twitter.com/ludwigahgren\nfollow me on tiktok \u25ba https://www.tiktok.com/@ludwig\nfollow me on instagram \u25ba https://www.instagram.com/ludwigahgren\njoin my subreddit \u25ba https://old.reddit.com/r/LudwigAhgren/\njoin my discord \u25ba https://discord.gg/ludwig\n\n\nedited by: https://twitter.com/\n\n#ludwig",
+        "playlistId": "UUrPseYLGpNygVi34QpGNqpA",
+        "position": 174,
+        "publishedAt": "2026-06-09T03:32:42Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "9wxRxZvGSGg"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/9wxRxZvGSGg/default.jpg",
+            "width": 120
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/9wxRxZvGSGg/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/9wxRxZvGSGg/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/9wxRxZvGSGg/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/9wxRxZvGSGg/sddefault.jpg",
+            "width": 640
+          }
+        },
+        "title": "okay hurtful...",
+        "videoOwnerChannelId": "UCrPseYLGpNygVi34QpGNqpA",
+        "videoOwnerChannelTitle": "Ludwig"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "DdQxMVp24uA",
+        "videoPublishedAt": "2026-06-08T06:49:38Z"
+      },
+      "etag": "YeqHgnBnZIRAgcsDPRWbwyfekpc",
+      "id": "VVVyUHNlWUxHcE55Z1ZpMzRRcEdOcXBBLkRkUXhNVnAyNHVB",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCrPseYLGpNygVi34QpGNqpA",
+        "channelTitle": "Ludwig",
+        "description": "WATCH ME LIVE \u25ba https://www.twitch.tv/ludwig\nfollow me on twitter \u25ba https://www.twitter.com/ludwigahgren\nfollow me on tiktok \u25ba https://www.tiktok.com/@ludwig\nfollow me on instagram \u25ba https://www.instagram.com/ludwigahgren\njoin my subreddit \u25ba https://old.reddit.com/r/LudwigAhgren/\njoin my discord \u25ba https://discord.gg/ludwig\n\n\nedited by: https://twitter.com/\n\n#ludwig #fuslie #squeex #valkyrae",
+        "playlistId": "UUrPseYLGpNygVi34QpGNqpA",
+        "position": 175,
+        "publishedAt": "2026-06-08T06:49:38Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "DdQxMVp24uA"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/DdQxMVp24uA/default.jpg",
+            "width": 120
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/DdQxMVp24uA/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/DdQxMVp24uA/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/DdQxMVp24uA/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/DdQxMVp24uA/sddefault.jpg",
+            "width": 640
+          }
+        },
+        "title": "you'd think I'd learn my lesson by now",
+        "videoOwnerChannelId": "UCrPseYLGpNygVi34QpGNqpA",
+        "videoOwnerChannelTitle": "Ludwig"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "YvGVFI4GM8w",
+        "videoPublishedAt": "2026-06-08T00:39:40Z"
+      },
+      "etag": "_S6ckvpzlio59H4a9yVuOcqsApM",
+      "id": "VVVyUHNlWUxHcE55Z1ZpMzRRcEdOcXBBLll2R1ZGSTRHTTh3",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCrPseYLGpNygVi34QpGNqpA",
+        "channelTitle": "Ludwig",
+        "description": "JOIN THE CHAT \u25ba https://www.twitch.tv/popout/ludwig/chat\n\nFOLLOW OFFBRAND BEFORE WE'RE ALL DEAD \u25ba https://offbrand.games\nBUY RIVALS 2 \u25ba https://rivals2.gg\nBUY AETHERMANCER ITS FIRE \u25ba https://aethermancer.gg\nBUY OUR WEIRD FROG GAME \u25ba https://frogtime.gg/\nSTRETCH EVERYTHING \u25ba https://stretchmancer.gg\nMAKING A GAME WITH NORTHERNLION \u25ba https://demonbluff.gg\nBE DOPE SWAG & CHILL, COME TO SECRET SAUCE! \u25ba https://opensauce.com\n\nDONATE FOR TTS HERE (PLEASE READ THE TOP OF THE PAGE PLEASE) \u25ba https://streamelements.com/ludwig/tip\nAI TTS GUIDE (ONLY WORKS WITH ABOVE LINbabyK) \u25ba https://tts.monster/ludwig\n\nWATCH ME LIVE \u25ba https://www.twitch.tv/ludwig\nfollow me on twitter \u25ba https://www.twitter.com/ludwigahgren\nfollow me on tiktok \u25ba https://www.tiktok.com/@ludwig\nfollow me on instagram \u25ba https://www.instagram.com/ludwigahgren\njoin my subreddit \u25ba https://old.reddit.com/r/LudwigAhgren/\njoin my discord \u25ba https://discord.gg/ludwig\n\n#ludwig #live #stream",
+        "playlistId": "UUrPseYLGpNygVi34QpGNqpA",
+        "position": 176,
+        "publishedAt": "2026-06-08T00:39:40Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "YvGVFI4GM8w"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/YvGVFI4GM8w/default.jpg",
+            "width": 120
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/YvGVFI4GM8w/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/YvGVFI4GM8w/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/YvGVFI4GM8w/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/YvGVFI4GM8w/sddefault.jpg",
+            "width": 640
+          }
+        },
+        "title": "\ud83d\udc8eNEW GAME ANNOUNCEMENT\ud83d\udc8eGOD GAMER GAUNTLET RUN\ud83d\udc8e !ultrapool",
+        "videoOwnerChannelId": "UCrPseYLGpNygVi34QpGNqpA",
+        "videoOwnerChannelTitle": "Ludwig"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "M8FBS73-jCs",
+        "videoPublishedAt": "2026-06-07T07:00:16Z"
+      },
+      "etag": "wIdS8Se6BiH7mzcwEg9nDt3UTzQ",
+      "id": "VVVyUHNlWUxHcE55Z1ZpMzRRcEdOcXBBLk04RkJTNzMtakNz",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCrPseYLGpNygVi34QpGNqpA",
+        "channelTitle": "Ludwig",
+        "description": "WATCH ME LIVE \u25ba https://www.twitch.tv/ludwig\nfollow me on twitter \u25ba https://www.twitter.com/ludwigahgren\nfollow me on tiktok \u25ba https://www.tiktok.com/@ludwig\nfollow me on instagram \u25ba https://www.instagram.com/ludwigahgren\njoin my subreddit \u25ba https://old.reddit.com/r/LudwigAhgren/\njoin my discord \u25ba https://discord.gg/ludwig\n\n\nedited by: https://twitter.com/\n\n#ludwig #squeex #fuslie",
+        "playlistId": "UUrPseYLGpNygVi34QpGNqpA",
+        "position": 177,
+        "publishedAt": "2026-06-07T07:00:16Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "M8FBS73-jCs"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/M8FBS73-jCs/default.jpg",
+            "width": 120
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/M8FBS73-jCs/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/M8FBS73-jCs/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/M8FBS73-jCs/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/M8FBS73-jCs/sddefault.jpg",
+            "width": 640
+          }
+        },
+        "title": "Maybe not the best snack choice...",
+        "videoOwnerChannelId": "UCrPseYLGpNygVi34QpGNqpA",
+        "videoOwnerChannelTitle": "Ludwig"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "q_Xz7XJQz9k",
+        "videoPublishedAt": "2026-06-06T08:58:53Z"
+      },
+      "etag": "VikVLdSJKeeCXE-wY09Sl7qnFlw",
+      "id": "VVVyUHNlWUxHcE55Z1ZpMzRRcEdOcXBBLnFfWHo3WEpRejlr",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCrPseYLGpNygVi34QpGNqpA",
+        "channelTitle": "Ludwig",
+        "description": "WATCH ME LIVE \u25ba https://www.twitch.tv/ludwig\nfollow me on twitter \u25ba https://www.twitter.com/ludwigahgren\nfollow me on tiktok \u25ba https://www.tiktok.com/@ludwig\nfollow me on instagram \u25ba https://www.instagram.com/ludwigahgren\njoin my subreddit \u25ba https://old.reddit.com/r/LudwigAhgren/\njoin my discord \u25ba https://discord.gg/ludwig\n\n\nedited by: https://twitter.com/\n\n#ludwig",
+        "playlistId": "UUrPseYLGpNygVi34QpGNqpA",
+        "position": 178,
+        "publishedAt": "2026-06-06T08:58:53Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "q_Xz7XJQz9k"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/q_Xz7XJQz9k/default.jpg",
+            "width": 120
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/q_Xz7XJQz9k/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/q_Xz7XJQz9k/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/q_Xz7XJQz9k/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/q_Xz7XJQz9k/sddefault.jpg",
+            "width": 640
+          }
+        },
+        "title": "What are friends for ...",
+        "videoOwnerChannelId": "UCrPseYLGpNygVi34QpGNqpA",
+        "videoOwnerChannelTitle": "Ludwig"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "jSiZX_15Nm0",
+        "videoPublishedAt": "2026-06-06T00:43:47Z"
+      },
+      "etag": "_8XP7gdGV7sP_9XlKm6OSoPRrLE",
+      "id": "VVVyUHNlWUxHcE55Z1ZpMzRRcEdOcXBBLmpTaVpYXzE1Tm0w",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCrPseYLGpNygVi34QpGNqpA",
+        "channelTitle": "Ludwig",
+        "description": "JOIN THE CHAT \u25ba https://www.twitch.tv/popout/ludwig/chat\n\nFOLLOW OFFBRAND BEFORE WE'RE ALL DEAD \u25ba https://offbrand.games\nBUY RIVALS 2 \u25ba https://rivals2.gg\nBUY AETHERMANCER ITS FIRE \u25ba https://aethermancer.gg\nBUY OUR WEIRD FROG GAME \u25ba https://frogtime.gg/\nSTRETCH EVERYTHING \u25ba https://stretchmancer.gg\nMAKING A GAME WITH NORTHERNLION \u25ba https://demonbluff.gg\nBE DOPE SWAG & CHILL, COME TO SECRET SAUCE! \u25ba https://opensauce.com\n\nDONATE FOR TTS HERE (PLEASE READ THE TOP OF THE PAGE PLEASE) \u25ba https://streamelements.com/ludwig/tip\nAI TTS GUIDE (ONLY WORKS WITH ABOVE LINbabyK) \u25ba https://tts.monster/ludwig\n\nWATCH ME LIVE \u25ba https://www.twitch.tv/ludwig\nfollow me on twitter \u25ba https://www.twitter.com/ludwigahgren\nfollow me on tiktok \u25ba https://www.tiktok.com/@ludwig\nfollow me on instagram \u25ba https://www.instagram.com/ludwigahgren\njoin my subreddit \u25ba https://old.reddit.com/r/LudwigAhgren/\njoin my discord \u25ba https://discord.gg/ludwig\n\n#ludwig #live #stream",
+        "playlistId": "UUrPseYLGpNygVi34QpGNqpA",
+        "position": 179,
+        "publishedAt": "2026-06-06T00:43:47Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "jSiZX_15Nm0"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/jSiZX_15Nm0/default.jpg",
+            "width": 120
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/jSiZX_15Nm0/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/jSiZX_15Nm0/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/jSiZX_15Nm0/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/jSiZX_15Nm0/sddefault.jpg",
+            "width": 640
+          }
+        },
+        "title": "\ud83c\udfb1UNBAN FORMS\ud83c\udfb1SUMMER GAME FEST BINGO !ultrapool",
+        "videoOwnerChannelId": "UCrPseYLGpNygVi34QpGNqpA",
+        "videoOwnerChannelTitle": "Ludwig"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "_dOuJnccmGo",
+        "videoPublishedAt": "2026-06-05T07:44:19Z"
+      },
+      "etag": "tL2pIwNWoWSr2gKqoubbIVUkiio",
+      "id": "VVVyUHNlWUxHcE55Z1ZpMzRRcEdOcXBBLl9kT3VKbmNjbUdv",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCrPseYLGpNygVi34QpGNqpA",
+        "channelTitle": "Ludwig",
+        "description": "WATCH ME LIVE \u25ba https://www.twitch.tv/ludwig\nfollow me on twitter \u25ba https://www.twitter.com/ludwigahgren\nfollow me on tiktok \u25ba https://www.tiktok.com/@ludwig\nfollow me on instagram \u25ba https://www.instagram.com/ludwigahgren\njoin my subreddit \u25ba https://old.reddit.com/r/LudwigAhgren/\njoin my discord \u25ba https://discord.gg/ludwig\n\n\nedited by: https://twitter.com/\n\n#ludwig",
+        "playlistId": "UUrPseYLGpNygVi34QpGNqpA",
+        "position": 180,
+        "publishedAt": "2026-06-05T07:44:19Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "_dOuJnccmGo"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/_dOuJnccmGo/default.jpg",
+            "width": 120
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/_dOuJnccmGo/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/_dOuJnccmGo/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/_dOuJnccmGo/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/_dOuJnccmGo/sddefault.jpg",
+            "width": 640
+          }
+        },
+        "title": "The greatest gift I\u2019ve ever received\u2026",
+        "videoOwnerChannelId": "UCrPseYLGpNygVi34QpGNqpA",
+        "videoOwnerChannelTitle": "Ludwig"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "faGxdusU2mE",
+        "videoPublishedAt": "2026-06-05T05:04:00Z"
+      },
+      "etag": "ghHZZAWNkSoHGk2TW3zOEwZNGlM",
+      "id": "VVVyUHNlWUxHcE55Z1ZpMzRRcEdOcXBBLmZhR3hkdXNVMm1F",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCrPseYLGpNygVi34QpGNqpA",
+        "channelTitle": "Ludwig",
+        "description": "JOIN THE CHAT \u25ba https://www.twitch.tv/popout/ludwig/chat\n\nFOLLOW OFFBRAND BEFORE WE'RE ALL DEAD \u25ba https://offbrand.games\nBUY RIVALS 2 \u25ba https://rivals2.gg\nBUY AETHERMANCER ITS FIRE \u25ba https://aethermancer.gg\nBUY OUR WEIRD FROG GAME \u25ba https://frogtime.gg/\nSTRETCH EVERYTHING \u25ba https://stretchmancer.gg\nMAKING A GAME WITH NORTHERNLION \u25ba https://demonbluff.gg\nBE DOPE SWAG & CHILL, COME TO SECRET SAUCE! \u25ba https://opensauce.com\n\nDONATE FOR TTS HERE (PLEASE READ THE TOP OF THE PAGE PLEASE) \u25ba https://streamelements.com/ludwig/tip\nAI TTS GUIDE (ONLY WORKS WITH ABOVE LINbabyK) \u25ba https://tts.monster/ludwig\n\nWATCH ME LIVE \u25ba https://www.twitch.tv/ludwig\nfollow me on twitter \u25ba https://www.twitter.com/ludwigahgren\nfollow me on tiktok \u25ba https://www.tiktok.com/@ludwig\nfollow me on instagram \u25ba https://www.instagram.com/ludwigahgren\njoin my subreddit \u25ba https://old.reddit.com/r/LudwigAhgren/\njoin my discord \u25ba https://discord.gg/ludwig\n\n#ludwig #live #stream",
+        "playlistId": "UUrPseYLGpNygVi34QpGNqpA",
+        "position": 181,
+        "publishedAt": "2026-06-05T05:04:00Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "faGxdusU2mE"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/faGxdusU2mE/default.jpg",
+            "width": 120
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/faGxdusU2mE/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/faGxdusU2mE/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/faGxdusU2mE/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/faGxdusU2mE/sddefault.jpg",
+            "width": 640
+          }
+        },
+        "title": "\ud83c\udfb1FSLR GAMING NIGHT \ud83c\udfb1 WE RELEASED A NEW GAME\ud83c\udfb1!ultrapool",
+        "videoOwnerChannelId": "UCrPseYLGpNygVi34QpGNqpA",
+        "videoOwnerChannelTitle": "Ludwig"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "PBZiO12DExs",
+        "videoPublishedAt": "2026-06-05T02:30:51Z"
+      },
+      "etag": "eEG6SSWpcRRZ_5pHhlMew42B9D0",
+      "id": "VVVyUHNlWUxHcE55Z1ZpMzRRcEdOcXBBLlBCWmlPMTJERXhz",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCrPseYLGpNygVi34QpGNqpA",
+        "channelTitle": "Ludwig",
+        "description": "Check out InvincibleVS, available now! #sponsored\n\nWATCH ME LIVE \u25ba https://www.twitch.tv/ludwig\nfollow me on twitter \u25ba https://www.twitter.com/ludwigahgren\nfollow me on tiktok \u25ba https://www.tiktok.com/@ludwig\nfollow me on instagram \u25ba https://www.instagram.com/ludwigahgren\njoin my subreddit \u25ba https://old.reddit.com/r/LudwigAhgren/\njoin my discord \u25ba https://discord.gg/ludwig\n\n\nedited by: https://twitter.com/\n\n#ludwig",
+        "playlistId": "UUrPseYLGpNygVi34QpGNqpA",
+        "position": 182,
+        "publishedAt": "2026-06-05T02:30:51Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "PBZiO12DExs"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/PBZiO12DExs/default.jpg",
+            "width": 120
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/PBZiO12DExs/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/PBZiO12DExs/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/PBZiO12DExs/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/PBZiO12DExs/sddefault.jpg",
+            "width": 640
+          }
+        },
+        "title": "You've either got it or you don't...",
+        "videoOwnerChannelId": "UCrPseYLGpNygVi34QpGNqpA",
+        "videoOwnerChannelTitle": "Ludwig"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "y_SkfPJJPAg",
+        "videoPublishedAt": "2026-06-04T19:00:40Z"
+      },
+      "etag": "dI4PaxetpI9uQtggmyjOAcZvjk4",
+      "id": "VVVyUHNlWUxHcE55Z1ZpMzRRcEdOcXBBLnlfU2tmUEpKUEFn",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCrPseYLGpNygVi34QpGNqpA",
+        "channelTitle": "Ludwig",
+        "description": "Videos I'm reacting to:\nhttps://www.youtube.com/watch?v=wscQpkcwgNU\nhttps://www.youtube.com/watch?v=cxZPfj8AlmY\nhttps://www.youtube.com/watch?v=2YEzhDn0jY8\nhttps://www.youtube.com/watch?v=zedmOopRTm0\nhttps://www.youtube.com/watch?v=imD2U3kCZTA\n\nWATCH ME LIVE \u25ba https://www.twitch.tv/ludwig\nfollow me on twitter \u25ba https://www.twitter.com/ludwigahgren\nfollow me on tiktok \u25ba https://www.tiktok.com/@ludwig\nfollow me on instagram \u25ba https://www.instagram.com/ludwigahgren\njoin my subreddit \u25ba https://old.reddit.com/r/LudwigAhgren/\njoin my discord \u25ba https://discord.gg/ludwig\n\n\nedited by: https://twitter.com/shakedrizzle\n\n#ludwig",
+        "playlistId": "UUrPseYLGpNygVi34QpGNqpA",
+        "position": 183,
+        "publishedAt": "2026-06-04T19:00:40Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "y_SkfPJJPAg"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/y_SkfPJJPAg/default.jpg",
+            "width": 120
+          },
+          "fhd": {
+            "height": 1080,
+            "url": "https://i.ytimg.com/vi/y_SkfPJJPAg/fhddefault.jpg",
+            "width": 1920
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/y_SkfPJJPAg/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/y_SkfPJJPAg/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/y_SkfPJJPAg/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/y_SkfPJJPAg/sddefault.jpg",
+            "width": 640
+          }
+        },
+        "title": "The $200,000 Lego Situation is Insane",
+        "videoOwnerChannelId": "UCrPseYLGpNygVi34QpGNqpA",
+        "videoOwnerChannelTitle": "Ludwig"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "sQozPfULFRo",
+        "videoPublishedAt": "2026-06-04T03:14:33Z"
+      },
+      "etag": "ehTWEAk90N9_5BfD0t1Ud0miQvA",
+      "id": "VVVyUHNlWUxHcE55Z1ZpMzRRcEdOcXBBLnNRb3pQZlVMRlJv",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCrPseYLGpNygVi34QpGNqpA",
+        "channelTitle": "Ludwig",
+        "description": "Check out InvincibleVS, available now! #sponsored\n\nWATCH ME LIVE \u25ba https://www.twitch.tv/ludwig\nfollow me on twitter \u25ba https://www.twitter.com/ludwigahgren\nfollow me on tiktok \u25ba https://www.tiktok.com/@ludwig\nfollow me on instagram \u25ba https://www.instagram.com/ludwigahgren\njoin my subreddit \u25ba https://old.reddit.com/r/LudwigAhgren/\njoin my discord \u25ba https://discord.gg/ludwig\n\n\nedited by: https://twitter.com/\n\n#ludwig",
+        "playlistId": "UUrPseYLGpNygVi34QpGNqpA",
+        "position": 184,
+        "publishedAt": "2026-06-04T03:14:33Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "sQozPfULFRo"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/sQozPfULFRo/default.jpg",
+            "width": 120
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/sQozPfULFRo/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/sQozPfULFRo/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/sQozPfULFRo/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/sQozPfULFRo/sddefault.jpg",
+            "width": 640
+          }
+        },
+        "title": "Maybe we're getting a bit ahead of ourselves here...",
+        "videoOwnerChannelId": "UCrPseYLGpNygVi34QpGNqpA",
+        "videoOwnerChannelTitle": "Ludwig"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "NuHxyfHVQOM",
+        "videoPublishedAt": "2026-06-03T08:25:43Z"
+      },
+      "etag": "JrEb3oH6rzk9LHMhi5_BckhIBZ0",
+      "id": "VVVyUHNlWUxHcE55Z1ZpMzRRcEdOcXBBLk51SHh5ZkhWUU9N",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCrPseYLGpNygVi34QpGNqpA",
+        "channelTitle": "Ludwig",
+        "description": "WATCH ME LIVE \u25ba https://www.twitch.tv/ludwig\nfollow me on twitter \u25ba https://www.twitter.com/ludwigahgren\nfollow me on tiktok \u25ba https://www.tiktok.com/@ludwig\nfollow me on instagram \u25ba https://www.instagram.com/ludwigahgren\njoin my subreddit \u25ba https://old.reddit.com/r/LudwigAhgren/\njoin my discord \u25ba https://discord.gg/ludwig\n\n\nedited by: https://twitter.com/\n\n#ludwig",
+        "playlistId": "UUrPseYLGpNygVi34QpGNqpA",
+        "position": 185,
+        "publishedAt": "2026-06-03T08:25:43Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "NuHxyfHVQOM"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/NuHxyfHVQOM/default.jpg",
+            "width": 120
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/NuHxyfHVQOM/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/NuHxyfHVQOM/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/NuHxyfHVQOM/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/NuHxyfHVQOM/sddefault.jpg",
+            "width": 640
+          }
+        },
+        "title": "We gotta do something about this\u2026",
+        "videoOwnerChannelId": "UCrPseYLGpNygVi34QpGNqpA",
+        "videoOwnerChannelTitle": "Ludwig"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "NLtaqWtQGmg",
+        "videoPublishedAt": "2026-06-03T06:16:53Z"
+      },
+      "etag": "Io1iYCKC0AF1FitYFOvOafoqDp8",
+      "id": "VVVyUHNlWUxHcE55Z1ZpMzRRcEdOcXBBLk5MdGFxV3RRR21n",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCrPseYLGpNygVi34QpGNqpA",
+        "channelTitle": "Ludwig",
+        "description": "JOIN THE CHAT \u25ba https://www.twitch.tv/popout/ludwig/chat\n\nFOLLOW OFFBRAND BEFORE WE'RE ALL DEAD \u25ba https://offbrand.games\nBUY RIVALS 2 \u25ba https://rivals2.gg\nBUY AETHERMANCER ITS FIRE \u25ba https://aethermancer.gg\nBUY OUR WEIRD FROG GAME \u25ba https://frogtime.gg/\nSTRETCH EVERYTHING \u25ba https://stretchmancer.gg\nMAKING A GAME WITH NORTHERNLION \u25ba https://demonbluff.gg\nBE DOPE SWAG & CHILL, COME TO SECRET SAUCE! \u25ba https://opensauce.com\n\nDONATE FOR TTS HERE (PLEASE READ THE TOP OF THE PAGE PLEASE) \u25ba https://streamelements.com/ludwig/tip\nAI TTS GUIDE (ONLY WORKS WITH ABOVE LINbabyK) \u25ba https://tts.monster/ludwig\n\nWATCH ME LIVE \u25ba https://www.twitch.tv/ludwig\nfollow me on twitter \u25ba https://www.twitter.com/ludwigahgren\nfollow me on tiktok \u25ba https://www.tiktok.com/@ludwig\nfollow me on instagram \u25ba https://www.instagram.com/ludwigahgren\njoin my subreddit \u25ba https://old.reddit.com/r/LudwigAhgren/\njoin my discord \u25ba https://discord.gg/ludwig\n\n#ludwig #live #stream",
+        "playlistId": "UUrPseYLGpNygVi34QpGNqpA",
+        "position": 186,
+        "publishedAt": "2026-06-03T06:16:53Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "NLtaqWtQGmg"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/NLtaqWtQGmg/default.jpg",
+            "width": 120
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/NLtaqWtQGmg/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/NLtaqWtQGmg/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/NLtaqWtQGmg/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/NLtaqWtQGmg/sddefault.jpg",
+            "width": 640
+          }
+        },
+        "title": "GOD GAMER GAUNTLET THEN 1V1ING CHAT",
+        "videoOwnerChannelId": "UCrPseYLGpNygVi34QpGNqpA",
+        "videoOwnerChannelTitle": "Ludwig"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "Xqa4svyIwDw",
+        "videoPublishedAt": "2026-06-03T06:11:08Z"
+      },
+      "etag": "Qze8bGoqv4tkhpnAQXJC4JZyjtw",
+      "id": "VVVyUHNlWUxHcE55Z1ZpMzRRcEdOcXBBLlhxYTRzdnlJd0R3",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCrPseYLGpNygVi34QpGNqpA",
+        "channelTitle": "Ludwig",
+        "description": "WATCH ME LIVE \u25ba https://www.twitch.tv/ludwig\nfollow me on twitter \u25ba https://www.twitter.com/ludwigahgren\nfollow me on tiktok \u25ba https://www.tiktok.com/@ludwig\nfollow me on instagram \u25ba https://www.instagram.com/ludwigahgren\njoin my subreddit \u25ba https://old.reddit.com/r/LudwigAhgren/\njoin my discord \u25ba https://discord.gg/ludwig\n\n\nedited by: https://twitter.com/shakedrizzle\n\n#ludwig",
+        "playlistId": "UUrPseYLGpNygVi34QpGNqpA",
+        "position": 187,
+        "publishedAt": "2026-06-03T06:11:08Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "Xqa4svyIwDw"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/Xqa4svyIwDw/default.jpg",
+            "width": 120
+          },
+          "fhd": {
+            "height": 1080,
+            "url": "https://i.ytimg.com/vi/Xqa4svyIwDw/fhddefault.jpg",
+            "width": 1920
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/Xqa4svyIwDw/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/Xqa4svyIwDw/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/Xqa4svyIwDw/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/Xqa4svyIwDw/sddefault.jpg",
+            "width": 640
+          }
+        },
+        "title": "Confronting My Biggest Hater",
+        "videoOwnerChannelId": "UCrPseYLGpNygVi34QpGNqpA",
+        "videoOwnerChannelTitle": "Ludwig"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "Z5EHZeJ98Z0",
+        "videoPublishedAt": "2026-06-02T07:35:06Z"
+      },
+      "etag": "84vlO94mzw8l0aFW7rAzu9iecz4",
+      "id": "VVVyUHNlWUxHcE55Z1ZpMzRRcEdOcXBBLlo1RUhaZUo5OFow",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCrPseYLGpNygVi34QpGNqpA",
+        "channelTitle": "Ludwig",
+        "description": "WATCH ME LIVE \u25ba https://www.twitch.tv/ludwig\nfollow me on twitter \u25ba https://www.twitter.com/ludwigahgren\nfollow me on tiktok \u25ba https://www.tiktok.com/@ludwig\nfollow me on instagram \u25ba https://www.instagram.com/ludwigahgren\njoin my subreddit \u25ba https://old.reddit.com/r/LudwigAhgren/\njoin my discord \u25ba https://discord.gg/ludwig\n\n\nedited by: https://twitter.com/\n\n#ludwig",
+        "playlistId": "UUrPseYLGpNygVi34QpGNqpA",
+        "position": 188,
+        "publishedAt": "2026-06-02T07:35:06Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "Z5EHZeJ98Z0"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/Z5EHZeJ98Z0/default.jpg",
+            "width": 120
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/Z5EHZeJ98Z0/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/Z5EHZeJ98Z0/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/Z5EHZeJ98Z0/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/Z5EHZeJ98Z0/sddefault.jpg",
+            "width": 640
+          }
+        },
+        "title": "I\u2019m glad we finally got to talk about it\u2026",
+        "videoOwnerChannelId": "UCrPseYLGpNygVi34QpGNqpA",
+        "videoOwnerChannelTitle": "Ludwig"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "hez_JWeDdGw",
+        "videoPublishedAt": "2026-06-02T05:33:21Z"
+      },
+      "etag": "hGHxNR8jl7QTqmxnXurAXU7Xohg",
+      "id": "VVVyUHNlWUxHcE55Z1ZpMzRRcEdOcXBBLmhlel9KV2VEZEd3",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCrPseYLGpNygVi34QpGNqpA",
+        "channelTitle": "Ludwig",
+        "description": "JOIN THE CHAT \u25ba https://www.twitch.tv/popout/ludwig/chat\n\nFOLLOW OFFBRAND BEFORE WE'RE ALL DEAD \u25ba https://offbrand.games\nBUY RIVALS 2 \u25ba https://rivals2.gg\nBUY AETHERMANCER ITS FIRE \u25ba https://aethermancer.gg\nBUY OUR WEIRD FROG GAME \u25ba https://frogtime.gg/\nSTRETCH EVERYTHING \u25ba https://stretchmancer.gg\nMAKING A GAME WITH NORTHERNLION \u25ba https://demonbluff.gg\nBE DOPE SWAG & CHILL, COME TO SECRET SAUCE! \u25ba https://opensauce.com\n\nDONATE FOR TTS HERE (PLEASE READ THE TOP OF THE PAGE PLEASE) \u25ba https://streamelements.com/ludwig/tip\nAI TTS GUIDE (ONLY WORKS WITH ABOVE LINbabyK) \u25ba https://tts.monster/ludwig\n\nWATCH ME LIVE \u25ba https://www.twitch.tv/ludwig\nfollow me on twitter \u25ba https://www.twitter.com/ludwigahgren\nfollow me on tiktok \u25ba https://www.tiktok.com/@ludwig\nfollow me on instagram \u25ba https://www.instagram.com/ludwigahgren\njoin my subreddit \u25ba https://old.reddit.com/r/LudwigAhgren/\njoin my discord \u25ba https://discord.gg/ludwig\n\n#ludwig #live #stream",
+        "playlistId": "UUrPseYLGpNygVi34QpGNqpA",
+        "position": 189,
+        "publishedAt": "2026-06-02T05:33:21Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "hez_JWeDdGw"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/hez_JWeDdGw/default.jpg",
+            "width": 120
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/hez_JWeDdGw/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/hez_JWeDdGw/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/hez_JWeDdGw/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/hez_JWeDdGw/sddefault.jpg",
+            "width": 640
+          }
+        },
+        "title": "EXPLORING THE DRAMA OF LEGOS",
+        "videoOwnerChannelId": "UCrPseYLGpNygVi34QpGNqpA",
+        "videoOwnerChannelTitle": "Ludwig"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "utLDF2cjkEU",
+        "videoPublishedAt": "2026-06-01T00:17:12Z"
+      },
+      "etag": "oHZJR8GBl_rPsPNmwiHi-HjkGlI",
+      "id": "VVVyUHNlWUxHcE55Z1ZpMzRRcEdOcXBBLnV0TERGMmNqa0VV",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCrPseYLGpNygVi34QpGNqpA",
+        "channelTitle": "Ludwig",
+        "description": "JOIN THE CHAT \u25ba https://www.twitch.tv/popout/ludwig/chat\n\nFOLLOW OFFBRAND BEFORE WE'RE ALL DEAD \u25ba https://offbrand.games\nBUY RIVALS 2 \u25ba https://rivals2.gg\nBUY AETHERMANCER ITS FIRE \u25ba https://aethermancer.gg\nBUY OUR WEIRD FROG GAME \u25ba https://frogtime.gg/\nSTRETCH EVERYTHING \u25ba https://stretchmancer.gg\nMAKING A GAME WITH NORTHERNLION \u25ba https://demonbluff.gg\nBE DOPE SWAG & CHILL, COME TO SECRET SAUCE! \u25ba https://opensauce.com\n\nDONATE FOR TTS HERE (PLEASE READ THE TOP OF THE PAGE PLEASE) \u25ba https://streamelements.com/ludwig/tip\nAI TTS GUIDE (ONLY WORKS WITH ABOVE LINbabyK) \u25ba https://tts.monster/ludwig\n\nWATCH ME LIVE \u25ba https://www.twitch.tv/ludwig\nfollow me on twitter \u25ba https://www.twitter.com/ludwigahgren\nfollow me on tiktok \u25ba https://www.tiktok.com/@ludwig\nfollow me on instagram \u25ba https://www.instagram.com/ludwigahgren\njoin my subreddit \u25ba https://old.reddit.com/r/LudwigAhgren/\njoin my discord \u25ba https://discord.gg/ludwig\n\n#ludwig #live #stream",
+        "playlistId": "UUrPseYLGpNygVi34QpGNqpA",
+        "position": 190,
+        "publishedAt": "2026-06-01T00:17:12Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "utLDF2cjkEU"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/utLDF2cjkEU/default.jpg",
+            "width": 120
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/utLDF2cjkEU/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/utLDF2cjkEU/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/utLDF2cjkEU/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/utLDF2cjkEU/sddefault.jpg",
+            "width": 640
+          }
+        },
+        "title": "REACT TIME",
+        "videoOwnerChannelId": "UCrPseYLGpNygVi34QpGNqpA",
+        "videoOwnerChannelTitle": "Ludwig"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "MCFNPlAiWCw",
+        "videoPublishedAt": "2026-05-31T08:14:39Z"
+      },
+      "etag": "lwK8xDArFOtXwPRAVKPA2cXrFLc",
+      "id": "VVVyUHNlWUxHcE55Z1ZpMzRRcEdOcXBBLk1DRk5QbEFpV0N3",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCrPseYLGpNygVi34QpGNqpA",
+        "channelTitle": "Ludwig",
+        "description": "WATCH ME LIVE \u25ba https://www.twitch.tv/ludwig\nfollow me on twitter \u25ba https://www.twitter.com/ludwigahgren\nfollow me on tiktok \u25ba https://www.tiktok.com/@ludwig\nfollow me on instagram \u25ba https://www.instagram.com/ludwigahgren\njoin my subreddit \u25ba https://old.reddit.com/r/LudwigAhgren/\njoin my discord \u25ba https://discord.gg/ludwig\n\n\nedited by: https://twitter.com/\n\n#ludwig",
+        "playlistId": "UUrPseYLGpNygVi34QpGNqpA",
+        "position": 191,
+        "publishedAt": "2026-05-31T08:14:39Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "MCFNPlAiWCw"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/MCFNPlAiWCw/default.jpg",
+            "width": 120
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/MCFNPlAiWCw/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/MCFNPlAiWCw/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/MCFNPlAiWCw/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/MCFNPlAiWCw/sddefault.jpg",
+            "width": 640
+          }
+        },
+        "title": "It\u2019s like he\u2019s got a devil on his shoulder",
+        "videoOwnerChannelId": "UCrPseYLGpNygVi34QpGNqpA",
+        "videoOwnerChannelTitle": "Ludwig"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "OcGoDrghi-c",
+        "videoPublishedAt": "2026-05-30T09:02:36Z"
+      },
+      "etag": "aALjYJ4HduwZu3NR1KFk1TkLts4",
+      "id": "VVVyUHNlWUxHcE55Z1ZpMzRRcEdOcXBBLk9jR29EcmdoaS1j",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCrPseYLGpNygVi34QpGNqpA",
+        "channelTitle": "Ludwig",
+        "description": "WATCH ME LIVE \u25ba https://www.twitch.tv/ludwig\nfollow me on twitter \u25ba https://www.twitter.com/ludwigahgren\nfollow me on tiktok \u25ba https://www.tiktok.com/@ludwig\nfollow me on instagram \u25ba https://www.instagram.com/ludwigahgren\njoin my subreddit \u25ba https://old.reddit.com/r/LudwigAhgren/\njoin my discord \u25ba https://discord.gg/ludwig\n\n\nedited by: https://twitter.com/\n\n#ludwig",
+        "playlistId": "UUrPseYLGpNygVi34QpGNqpA",
+        "position": 192,
+        "publishedAt": "2026-05-30T09:02:36Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "OcGoDrghi-c"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/OcGoDrghi-c/default.jpg",
+            "width": 120
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/OcGoDrghi-c/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/OcGoDrghi-c/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/OcGoDrghi-c/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/OcGoDrghi-c/sddefault.jpg",
+            "width": 640
+          }
+        },
+        "title": "It gets to a point\u2026",
+        "videoOwnerChannelId": "UCrPseYLGpNygVi34QpGNqpA",
+        "videoOwnerChannelTitle": "Ludwig"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "RqqIlNHliSA",
+        "videoPublishedAt": "2026-05-30T05:02:16Z"
+      },
+      "etag": "hu1bwn9JiLwmuG5VkUzNLIVvI5s",
+      "id": "VVVyUHNlWUxHcE55Z1ZpMzRRcEdOcXBBLlJxcUlsTkhsaVNB",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCrPseYLGpNygVi34QpGNqpA",
+        "channelTitle": "Ludwig",
+        "description": "WATCH ME LIVE \u25ba https://www.twitch.tv/ludwig\nfollow me on twitter \u25ba https://www.twitter.com/ludwigahgren\nfollow me on tiktok \u25ba https://www.tiktok.com/@ludwig\nfollow me on instagram \u25ba https://www.instagram.com/ludwigahgren\njoin my subreddit \u25ba https://old.reddit.com/r/LudwigAhgren/\njoin my discord \u25ba https://discord.gg/ludwig\n\n\nedited by: https://twitter.com/politesl\n\n#ludwig #supermonkeyball",
+        "playlistId": "UUrPseYLGpNygVi34QpGNqpA",
+        "position": 193,
+        "publishedAt": "2026-05-30T05:02:16Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "RqqIlNHliSA"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/RqqIlNHliSA/default.jpg",
+            "width": 120
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/RqqIlNHliSA/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/RqqIlNHliSA/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/RqqIlNHliSA/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/RqqIlNHliSA/sddefault.jpg",
+            "width": 640
+          }
+        },
+        "title": "GameCube's Hardest Game Almost Broke Me",
+        "videoOwnerChannelId": "UCrPseYLGpNygVi34QpGNqpA",
+        "videoOwnerChannelTitle": "Ludwig"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "schum5gzMB0",
+        "videoPublishedAt": "2026-05-29T05:11:50Z"
+      },
+      "etag": "STseroMv1iCcvzgv7m6qxJ1hp4Q",
+      "id": "VVVyUHNlWUxHcE55Z1ZpMzRRcEdOcXBBLnNjaHVtNWd6TUIw",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCrPseYLGpNygVi34QpGNqpA",
+        "channelTitle": "Ludwig",
+        "description": "JOIN THE CHAT \u25ba https://www.twitch.tv/popout/ludwig/chat\n\nFOLLOW OFFBRAND BEFORE WE'RE ALL DEAD \u25ba https://offbrand.games\nBUY RIVALS 2 \u25ba https://rivals2.gg\nBUY AETHERMANCER ITS FIRE \u25ba https://aethermancer.gg\nBUY OUR WEIRD FROG GAME \u25ba https://frogtime.gg/\nSTRETCH EVERYTHING \u25ba https://stretchmancer.gg\nMAKING A GAME WITH NORTHERNLION \u25ba https://demonbluff.gg\nBE DOPE SWAG & CHILL, COME TO SECRET SAUCE! \u25ba https://opensauce.com\n\nDONATE FOR TTS HERE (PLEASE READ THE TOP OF THE PAGE PLEASE) \u25ba https://streamelements.com/ludwig/tip\nAI TTS GUIDE (ONLY WORKS WITH ABOVE LINbabyK) \u25ba https://tts.monster/ludwig\n\nWATCH ME LIVE \u25ba https://www.twitch.tv/ludwig\nfollow me on twitter \u25ba https://www.twitter.com/ludwigahgren\nfollow me on tiktok \u25ba https://www.tiktok.com/@ludwig\nfollow me on instagram \u25ba https://www.instagram.com/ludwigahgren\njoin my subreddit \u25ba https://old.reddit.com/r/LudwigAhgren/\njoin my discord \u25ba https://discord.gg/ludwig\n\n#ludwig #live #stream",
+        "playlistId": "UUrPseYLGpNygVi34QpGNqpA",
+        "position": 194,
+        "publishedAt": "2026-05-29T05:11:50Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "schum5gzMB0"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/schum5gzMB0/default.jpg",
+            "width": 120
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/schum5gzMB0/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/schum5gzMB0/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/schum5gzMB0/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/schum5gzMB0/sddefault.jpg",
+            "width": 640
+          }
+        },
+        "title": "TODAY WE WIN CS2 \ud83d\udca5ATT ANNHILATOR CUP FINALE\ud83d\udca5  !Leaderboard !Giveaway",
+        "videoOwnerChannelId": "UCrPseYLGpNygVi34QpGNqpA",
+        "videoOwnerChannelTitle": "Ludwig"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "cBDBtM_9E0k",
+        "videoPublishedAt": "2026-05-28T21:49:57Z"
+      },
+      "etag": "dRa_AeHODepdmjLEKOPf28TGJMY",
+      "id": "VVVyUHNlWUxHcE55Z1ZpMzRRcEdOcXBBLmNCREJ0TV85RTBr",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCrPseYLGpNygVi34QpGNqpA",
+        "channelTitle": "Ludwig",
+        "description": "Finally speaking the truth @ATT #ATTCreator\n\nWATCH ME LIVE \u25ba https://www.twitch.tv/ludwig\nfollow me on twitter \u25ba https://www.twitter.com/ludwigahgren\nfollow me on tiktok \u25ba https://www.tiktok.com/@ludwig\nfollow me on instagram \u25ba https://www.instagram.com/ludwigahgren\njoin my subreddit \u25ba https://old.reddit.com/r/LudwigAhgren/\njoin my discord \u25ba https://discord.gg/ludwig\n\n\nedited by: https://twitter.com/\n\n#ludwig",
+        "playlistId": "UUrPseYLGpNygVi34QpGNqpA",
+        "position": 195,
+        "publishedAt": "2026-05-28T21:49:57Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "cBDBtM_9E0k"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/cBDBtM_9E0k/default.jpg",
+            "width": 120
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/cBDBtM_9E0k/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/cBDBtM_9E0k/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/cBDBtM_9E0k/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/cBDBtM_9E0k/sddefault.jpg",
+            "width": 640
+          }
+        },
+        "title": "Finally speaking the truth",
+        "videoOwnerChannelId": "UCrPseYLGpNygVi34QpGNqpA",
+        "videoOwnerChannelTitle": "Ludwig"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "Myq6UMno0e4",
+        "videoPublishedAt": "2026-05-28T05:09:26Z"
+      },
+      "etag": "FRy9EtSOlxMU41lZ3LqIA8i10I8",
+      "id": "VVVyUHNlWUxHcE55Z1ZpMzRRcEdOcXBBLk15cTZVTW5vMGU0",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCrPseYLGpNygVi34QpGNqpA",
+        "channelTitle": "Ludwig",
+        "description": "JOIN THE CHAT \u25ba https://www.twitch.tv/popout/ludwig/chat\n\nFOLLOW OFFBRAND BEFORE WE'RE ALL DEAD \u25ba https://offbrand.games\nBUY RIVALS 2 \u25ba https://rivals2.gg\nBUY AETHERMANCER ITS FIRE \u25ba https://aethermancer.gg\nBUY OUR WEIRD FROG GAME \u25ba https://frogtime.gg/\nSTRETCH EVERYTHING \u25ba https://stretchmancer.gg\nMAKING A GAME WITH NORTHERNLION \u25ba https://demonbluff.gg\nBE DOPE SWAG & CHILL, COME TO SECRET SAUCE! \u25ba https://opensauce.com\n\nDONATE FOR TTS HERE (PLEASE READ THE TOP OF THE PAGE PLEASE) \u25ba https://streamelements.com/ludwig/tip\nAI TTS GUIDE (ONLY WORKS WITH ABOVE LINbabyK) \u25ba https://tts.monster/ludwig\n\nWATCH ME LIVE \u25ba https://www.twitch.tv/ludwig\nfollow me on twitter \u25ba https://www.twitter.com/ludwigahgren\nfollow me on tiktok \u25ba https://www.tiktok.com/@ludwig\nfollow me on instagram \u25ba https://www.instagram.com/ludwigahgren\njoin my subreddit \u25ba https://old.reddit.com/r/LudwigAhgren/\njoin my discord \u25ba https://discord.gg/ludwig\n\n#ludwig #live #stream",
+        "playlistId": "UUrPseYLGpNygVi34QpGNqpA",
+        "position": 196,
+        "publishedAt": "2026-05-28T05:09:26Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "Myq6UMno0e4"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/Myq6UMno0e4/default.jpg",
+            "width": 120
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/Myq6UMno0e4/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/Myq6UMno0e4/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/Myq6UMno0e4/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/Myq6UMno0e4/sddefault.jpg",
+            "width": 640
+          }
+        },
+        "title": "\ud83d\ude08BRAND NEW GAME RELEASE\ud83d\ude08CS2 PRACTICE WITH TEAM AFTER\ud83d\ude08",
+        "videoOwnerChannelId": "UCrPseYLGpNygVi34QpGNqpA",
+        "videoOwnerChannelTitle": "Ludwig"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "YZUL-TOCx-A",
+        "videoPublishedAt": "2026-05-28T03:34:13Z"
+      },
+      "etag": "uEc0oLnDXhXrvNI63Y51SUSTlXg",
+      "id": "VVVyUHNlWUxHcE55Z1ZpMzRRcEdOcXBBLllaVUwtVE9DeC1B",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCrPseYLGpNygVi34QpGNqpA",
+        "channelTitle": "Ludwig",
+        "description": "I was humbled, but @AlienwareChannel  when it mattered #AlienwarePartner\n\nWATCH ME LIVE \u25ba https://www.twitch.tv/ludwig\nfollow me on twitter \u25ba https://www.twitter.com/ludwigahgren\nfollow me on tiktok \u25ba https://www.tiktok.com/@ludwig\nfollow me on instagram \u25ba https://www.instagram.com/ludwigahgren\njoin my subreddit \u25ba https://old.reddit.com/r/LudwigAhgren/\njoin my discord \u25ba https://discord.gg/ludwig\n\n\nedited by: https://twitter.com/\n\n#ludwig",
+        "playlistId": "UUrPseYLGpNygVi34QpGNqpA",
+        "position": 197,
+        "publishedAt": "2026-05-28T03:34:13Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "YZUL-TOCx-A"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/YZUL-TOCx-A/default.jpg",
+            "width": 120
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/YZUL-TOCx-A/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/YZUL-TOCx-A/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/YZUL-TOCx-A/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/YZUL-TOCx-A/sddefault.jpg",
+            "width": 640
+          }
+        },
+        "title": "I finally proved them wrong...",
+        "videoOwnerChannelId": "UCrPseYLGpNygVi34QpGNqpA",
+        "videoOwnerChannelTitle": "Ludwig"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "Eua_Sa0J83c",
+        "videoPublishedAt": "2026-05-27T23:44:50Z"
+      },
+      "etag": "z0WhR7C_-_c2VKNpoRNGSd6vxfY",
+      "id": "VVVyUHNlWUxHcE55Z1ZpMzRRcEdOcXBBLkV1YV9TYTBKODNj",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCrPseYLGpNygVi34QpGNqpA",
+        "channelTitle": "Ludwig",
+        "description": "I discovered a secret @ATT #ATTCreator\n\nWATCH ME LIVE \u25ba https://www.twitch.tv/ludwig\nfollow me on twitter \u25ba https://www.twitter.com/ludwigahgren\nfollow me on tiktok \u25ba https://www.tiktok.com/@ludwig\nfollow me on instagram \u25ba https://www.instagram.com/ludwigahgren\njoin my subreddit \u25ba https://old.reddit.com/r/LudwigAhgren/\njoin my discord \u25ba https://discord.gg/ludwig\n\n\nedited by: https://twitter.com/\n\n#ludwig",
+        "playlistId": "UUrPseYLGpNygVi34QpGNqpA",
+        "position": 198,
+        "publishedAt": "2026-05-27T23:44:50Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "Eua_Sa0J83c"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/Eua_Sa0J83c/default.jpg",
+            "width": 120
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/Eua_Sa0J83c/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/Eua_Sa0J83c/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/Eua_Sa0J83c/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/Eua_Sa0J83c/sddefault.jpg",
+            "width": 640
+          }
+        },
+        "title": "I discovered a secret",
+        "videoOwnerChannelId": "UCrPseYLGpNygVi34QpGNqpA",
+        "videoOwnerChannelTitle": "Ludwig"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "PiXh-XVevuI",
+        "videoPublishedAt": "2026-05-27T08:04:55Z"
+      },
+      "etag": "XIh63LlnZFKehssUBzJJtywUTkY",
+      "id": "VVVyUHNlWUxHcE55Z1ZpMzRRcEdOcXBBLlBpWGgtWFZldnVJ",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCrPseYLGpNygVi34QpGNqpA",
+        "channelTitle": "Ludwig",
+        "description": "WATCH ME LIVE \u25ba https://www.twitch.tv/ludwig\nfollow me on twitter \u25ba https://www.twitter.com/ludwigahgren\nfollow me on tiktok \u25ba https://www.tiktok.com/@ludwig\nfollow me on instagram \u25ba https://www.instagram.com/ludwigahgren\njoin my subreddit \u25ba https://old.reddit.com/r/LudwigAhgren/\njoin my discord \u25ba https://discord.gg/ludwig\n\n\nedited by: https://twitter.com/\n\n#ludwig",
+        "playlistId": "UUrPseYLGpNygVi34QpGNqpA",
+        "position": 199,
+        "publishedAt": "2026-05-27T08:04:55Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "PiXh-XVevuI"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/PiXh-XVevuI/default.jpg",
+            "width": 120
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/PiXh-XVevuI/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/PiXh-XVevuI/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/PiXh-XVevuI/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/PiXh-XVevuI/sddefault.jpg",
+            "width": 640
+          }
+        },
+        "title": "I guess that\u2019s my fault\u2026",
+        "videoOwnerChannelId": "UCrPseYLGpNygVi34QpGNqpA",
+        "videoOwnerChannelTitle": "Ludwig"
+      }
+    }
+  ],
+  "kind": "youtube#playlistItemListResponse",
+  "nextPageToken": "EAAaH1BUOkNNZ0JJaEJDTmpkRk4wVTJRekF4T1Rnd01URTA",
+  "pageInfo": {
+    "resultsPerPage": 50,
+    "totalResults": 3050
+  },
+  "prevPageToken": "EAEaH1BUOkNKWUJJaEJCTVRrNFJrUTVNVGN4UlRFM01UaEM"
+}

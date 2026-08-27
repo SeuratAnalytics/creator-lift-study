@@ -1,0 +1,2726 @@
+{
+  "etag": "G637EQOQSLdqzo_g0NzCX0FgToo",
+  "items": [
+    {
+      "contentDetails": {
+        "videoId": "v-_d2e7x4KA",
+        "videoPublishedAt": "2026-08-25T23:23:55Z"
+      },
+      "etag": "Gns8ivmY-RyhOktFiVjIVU-ysFA",
+      "id": "VVVCSnljc21kdXZZRUw4M1JfVTRKcmlRLnYtX2QyZTd4NEtB",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCBJycsmduvYEL83R_U4JriQ",
+        "channelTitle": "Marques Brownlee",
+        "description": "It can do flips, etc",
+        "playlistId": "UUBJycsmduvYEL83R_U4JriQ",
+        "position": 0,
+        "publishedAt": "2026-08-25T23:23:55Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "v-_d2e7x4KA"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/v-_d2e7x4KA/default.jpg",
+            "width": 120
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/v-_d2e7x4KA/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/v-_d2e7x4KA/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/v-_d2e7x4KA/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/v-_d2e7x4KA/sddefault.jpg",
+            "width": 640
+          }
+        },
+        "title": "The Wildest Camera Robot",
+        "videoOwnerChannelId": "UCBJycsmduvYEL83R_U4JriQ",
+        "videoOwnerChannelTitle": "Marques Brownlee"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "ngPkbaZliaU",
+        "videoPublishedAt": "2026-08-24T20:27:50Z"
+      },
+      "etag": "fUmAFpsVIOwNxMOI8ljcFzBCOjQ",
+      "id": "VVVCSnljc21kdXZZRUw4M1JfVTRKcmlRLm5nUGtiYVpsaWFV",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCBJycsmduvYEL83R_U4JriQ",
+        "channelTitle": "Marques Brownlee",
+        "description": "This TECNO 0mm \"borderless\" concept phone actually has some interesting quirks\n\nMKBHD Merch: http://shop.MKBHD.com\n\nPlaylist of MKBHD Intro music: https://goo.gl/B3AWV5\n\n~\nhttp://twitter.com/MKBHD\nhttp://instagram.com/MKBHD\nhttp://facebook.com/MKBHD",
+        "playlistId": "UUBJycsmduvYEL83R_U4JriQ",
+        "position": 1,
+        "publishedAt": "2026-08-24T20:27:50Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "ngPkbaZliaU"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/ngPkbaZliaU/default.jpg",
+            "width": 120
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/ngPkbaZliaU/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/ngPkbaZliaU/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/ngPkbaZliaU/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/ngPkbaZliaU/sddefault.jpg",
+            "width": 640
+          },
+          "uhd": {
+            "height": 2160,
+            "url": "https://i.ytimg.com/vi/ngPkbaZliaU/uhddefault.jpg",
+            "width": 3840
+          }
+        },
+        "title": "The Truth About the Bezelless Concept Phone",
+        "videoOwnerChannelId": "UCBJycsmduvYEL83R_U4JriQ",
+        "videoOwnerChannelTitle": "Marques Brownlee"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "mfmdXPT7nAM",
+        "videoPublishedAt": "2026-08-21T18:53:07Z"
+      },
+      "etag": "zSDC9KFBwcXoNA-ZUZkMiIwWRHg",
+      "id": "VVVCSnljc21kdXZZRUw4M1JfVTRKcmlRLm1mbWRYUFQ3bkFN",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCBJycsmduvYEL83R_U4JriQ",
+        "channelTitle": "Marques Brownlee",
+        "description": "I said yes to every review request I got for an entire month. I'm sorry? You're welcome?\n\nThanks Best Buy for sponsoring this video. You can find the tech upgrades you need to elevate your daily life at https://www.bestbuy.com/discover\n\nMKBHD Merch: http://shop.MKBHD.com\n\nDC Rainmaker Garmin CIRQA video: https://youtu.be/2K4x0CnuQug?si=9k68ymP8IUkciJUE\n\nPlaylist of MKBHD Intro music: https://goo.gl/B3AWV5\n\n~\nhttp://twitter.com/MKBHD\nhttp://instagram.com/MKBHD\nhttp://facebook.com/MKBHD\n\n0:00 Intro\n2:01 Xbook Laptop\n5:02 Garmin CIRQA\n6:51 Smart Toilet Seat\n8:29 The Busy Bar\n9:50 Beni Robot\n13:33 Fan Mouse\n15:02 Personal EKG\n16:33 Honor Robot Phone\n18:27 \"AI Powered\" Chair\n21:03 Skullcandy Headphones\n23:05 Gaming PC\n25:24 Sony \"True RGB\" TV\n28:19 What we learned",
+        "playlistId": "UUBJycsmduvYEL83R_U4JriQ",
+        "position": 2,
+        "publishedAt": "2026-08-21T18:53:07Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "mfmdXPT7nAM"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/mfmdXPT7nAM/default.jpg",
+            "width": 120
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/mfmdXPT7nAM/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/mfmdXPT7nAM/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/mfmdXPT7nAM/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/mfmdXPT7nAM/sddefault.jpg",
+            "width": 640
+          },
+          "uhd": {
+            "height": 2160,
+            "url": "https://i.ytimg.com/vi/mfmdXPT7nAM/uhddefault.jpg",
+            "width": 3840
+          }
+        },
+        "title": "I Said Yes to Every Email for a Month! (Again)",
+        "videoOwnerChannelId": "UCBJycsmduvYEL83R_U4JriQ",
+        "videoOwnerChannelTitle": "Marques Brownlee"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "o4SSoURPODY",
+        "videoPublishedAt": "2026-08-12T14:00:35Z"
+      },
+      "etag": "erFGPVz-LtD5o19rwZ9FvyTHc-4",
+      "id": "VVVCSnljc21kdXZZRUw4M1JfVTRKcmlRLm80U1NvVVJQT0RZ",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCBJycsmduvYEL83R_U4JriQ",
+        "channelTitle": "Marques Brownlee",
+        "description": "Every year, a new Pixel, and new hopes and dreams...\n\nProtect your new Pixel 11 or old Pixel 10 with dbrand at https://dbrand.com/shop/pixel11\n\nAffiliate Links:\nPixel 11 Pro: https://geni.us/iypnawz\nPixel 11 Pro XL: https://geni.us/Jfybl\nPixel 11 Pro Fold: https://geni.us/XaTcge\nPixel Watch 5: https://geni.us/2s9sEq\n\nMKBHD Merch: http://shop.MKBHD.com\n\nPlaylist of MKBHD Intro music: https://goo.gl/B3AWV5\n\n~\nhttp://twitter.com/MKBHD\nhttp://instagram.com/MKBHD\nhttp://facebook.com/MKBHD",
+        "playlistId": "UUBJycsmduvYEL83R_U4JriQ",
+        "position": 3,
+        "publishedAt": "2026-08-12T14:00:35Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "o4SSoURPODY"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/o4SSoURPODY/default.jpg",
+            "width": 120
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/o4SSoURPODY/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/o4SSoURPODY/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/o4SSoURPODY/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/o4SSoURPODY/sddefault.jpg",
+            "width": 640
+          },
+          "uhd": {
+            "height": 2160,
+            "url": "https://i.ytimg.com/vi/o4SSoURPODY/uhddefault.jpg",
+            "width": 3840
+          }
+        },
+        "title": "Google Pixel 11/Pro/Fold Impressions: It Is What It Is",
+        "videoOwnerChannelId": "UCBJycsmduvYEL83R_U4JriQ",
+        "videoOwnerChannelTitle": "Marques Brownlee"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "Z6z_feacXW8",
+        "videoPublishedAt": "2026-08-01T00:05:00Z"
+      },
+      "etag": "XaOd5X-eyqoCHOREQaWt7em1VeQ",
+      "id": "VVVCSnljc21kdXZZRUw4M1JfVTRKcmlRLlo2el9mZWFjWFc4",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCBJycsmduvYEL83R_U4JriQ",
+        "channelTitle": "Marques Brownlee",
+        "description": "This is a really easy phone to fall in love with. Beware.\n\nEnter to win $100,000 USD or 3 cars for free at https://ridge.com/MKBHD\n\n(Affiliate Link) Samsung Galaxy Z Fold 8: https://geni.us/GEv50B \n\nMKBHD Merch: http://shop.MKBHD.com\n\nPlaylist of MKBHD Intro music: https://goo.gl/B3AWV5\n\nPhone provided by Samsung for review.\n\n~\nhttp://twitter.com/MKBHD\nhttp://instagram.com/MKBHD\nhttp://facebook.com/MKBHD\n\nNO PURCHASE NECESSARY. Open only to legal residents of the promotion territory, who have reached the age of majority in their jurisdiction of residence. Void elsewhere & where prohibited by law. Enter by 9:00 a.m. USPT on 8 September 2026. 2 winners, prizes total ARV: up to approx. $380,000 USD / approximately $539,165 CAD / \u00a3284,170 / $547,515 AUD / \u20ac333,038.Skill-testing question required in CA. See Official Rules at https://ridge.com/pages/rules for complete eligibility, entry instructions, how to enter without ax purchase, entry limits, prize details, odds, and restrictions. Sponsor: The Ridge Wallet LLC.",
+        "playlistId": "UUBJycsmduvYEL83R_U4JriQ",
+        "position": 4,
+        "publishedAt": "2026-08-01T00:05:00Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "Z6z_feacXW8"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/Z6z_feacXW8/default.jpg",
+            "width": 120
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/Z6z_feacXW8/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/Z6z_feacXW8/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/Z6z_feacXW8/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/Z6z_feacXW8/sddefault.jpg",
+            "width": 640
+          },
+          "uhd": {
+            "height": 2160,
+            "url": "https://i.ytimg.com/vi/Z6z_feacXW8/uhddefault.jpg",
+            "width": 3840
+          }
+        },
+        "title": "Galaxy Z Fold 8 Review: Honeymoon's Over",
+        "videoOwnerChannelId": "UCBJycsmduvYEL83R_U4JriQ",
+        "videoOwnerChannelTitle": "Marques Brownlee"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "_xjxwl1zLMc",
+        "videoPublishedAt": "2026-07-27T15:38:21Z"
+      },
+      "etag": "6Jw1r_mO-WZS3eMWdG683uHh2DA",
+      "id": "VVVCSnljc21kdXZZRUw4M1JfVTRKcmlRLl94anh3bDF6TE1j",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCBJycsmduvYEL83R_U4JriQ",
+        "channelTitle": "Marques Brownlee",
+        "description": "The modular Macbook Pro for Linux users. Color me impressed.\n\nMKBHD Merch: http://shop.MKBHD.com\n\nFramework 13 Pro: https://geni.us/SVkxq\n\nPlaylist of MKBHD Intro music: https://goo.gl/B3AWV5\n\nLaptop provided by Framework for review.\n\n~\nhttp://twitter.com/MKBHD\nhttp://instagram.com/MKBHD\nhttp://facebook.com/MKBHD",
+        "playlistId": "UUBJycsmduvYEL83R_U4JriQ",
+        "position": 5,
+        "publishedAt": "2026-07-27T15:38:21Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "_xjxwl1zLMc"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/_xjxwl1zLMc/default.jpg",
+            "width": 120
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/_xjxwl1zLMc/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/_xjxwl1zLMc/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/_xjxwl1zLMc/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/_xjxwl1zLMc/sddefault.jpg",
+            "width": 640
+          },
+          "uhd": {
+            "height": 2160,
+            "url": "https://i.ytimg.com/vi/_xjxwl1zLMc/uhddefault.jpg",
+            "width": 3840
+          }
+        },
+        "title": "Framework 13 Pro: The Modular Laptop is Real!",
+        "videoOwnerChannelId": "UCBJycsmduvYEL83R_U4JriQ",
+        "videoOwnerChannelTitle": "Marques Brownlee"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "8Hx2yvWSgs0",
+        "videoPublishedAt": "2026-07-22T13:01:05Z"
+      },
+      "etag": "sFr3kvPCCUMzo8LnqbpkByJSZgw",
+      "id": "VVVCSnljc21kdXZZRUw4M1JfVTRKcmlRLjhIeDJ5dldTZ3Mw",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCBJycsmduvYEL83R_U4JriQ",
+        "channelTitle": "Marques Brownlee",
+        "description": "Samsung's wide fold is surprisingly nice to use. And everything is more expensive.\n\nProtect your next Samsung Flip or Fold with dbrand at https://dbrand.com/shop/fold8\n\nAffiliate Links:\nSamsung Galaxy Z Fold 8: https://geni.us/GEv50B\nSamsung Galaxy Z Fold 8 Ultra: https://geni.us/kWg2rl3\nSamsung Galaxy Z Flip 8: https://geni.us/2An1N\n\nMKBHD Merch: http://shop.MKBHD.com\n\nPlaylist of MKBHD Intro music: https://goo.gl/B3AWV5\n\n~\nhttp://twitter.com/MKBHD\nhttp://instagram.com/MKBHD\nhttp://facebook.com/MKBHD",
+        "playlistId": "UUBJycsmduvYEL83R_U4JriQ",
+        "position": 6,
+        "publishedAt": "2026-07-22T13:01:05Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "8Hx2yvWSgs0"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/8Hx2yvWSgs0/default.jpg",
+            "width": 120
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/8Hx2yvWSgs0/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/8Hx2yvWSgs0/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/8Hx2yvWSgs0/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/8Hx2yvWSgs0/sddefault.jpg",
+            "width": 640
+          },
+          "uhd": {
+            "height": 2160,
+            "url": "https://i.ytimg.com/vi/8Hx2yvWSgs0/uhddefault.jpg",
+            "width": 3840
+          }
+        },
+        "title": "Samsung Z Fold 8 (Wide) Impressions: Better Than I Thought!",
+        "videoOwnerChannelId": "UCBJycsmduvYEL83R_U4JriQ",
+        "videoOwnerChannelTitle": "Marques Brownlee"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "kUnR9dO4EnA",
+        "videoPublishedAt": "2026-07-20T20:39:08Z"
+      },
+      "etag": "VJtmWMJYT2SZ7sQslILgwlqAcGk",
+      "id": "VVVCSnljc21kdXZZRUw4M1JfVTRKcmlRLmtVblI5ZE80RW5B",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCBJycsmduvYEL83R_U4JriQ",
+        "channelTitle": "Marques Brownlee",
+        "description": "Keep zooming. Keep zooming.",
+        "playlistId": "UUBJycsmduvYEL83R_U4JriQ",
+        "position": 7,
+        "publishedAt": "2026-07-20T20:39:08Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "kUnR9dO4EnA"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/kUnR9dO4EnA/default.jpg",
+            "width": 120
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/kUnR9dO4EnA/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/kUnR9dO4EnA/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/kUnR9dO4EnA/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/kUnR9dO4EnA/sddefault.jpg",
+            "width": 640
+          }
+        },
+        "title": "This ZOOM is Insane!",
+        "videoOwnerChannelId": "UCBJycsmduvYEL83R_U4JriQ",
+        "videoOwnerChannelTitle": "Marques Brownlee"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "_oRgdlJUD18",
+        "videoPublishedAt": "2026-07-13T22:27:02Z"
+      },
+      "etag": "X5gWII2Z77HpegzgRqAmLm_T1Oc",
+      "id": "VVVCSnljc21kdXZZRUw4M1JfVTRKcmlRLl9vUmdkbEpVRDE4",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCBJycsmduvYEL83R_U4JriQ",
+        "channelTitle": "Marques Brownlee",
+        "description": "First look at iOS 27 - coming soon to an iPhone near you. It's about time.\n\nMKBHD Merch: http://shop.MKBHD.com\n\nPlaylist of MKBHD Intro music: https://goo.gl/B3AWV5\n\n~\nhttp://twitter.com/MKBHD\nhttp://instagram.com/MKBHD\nhttp://facebook.com/MKBHD",
+        "playlistId": "UUBJycsmduvYEL83R_U4JriQ",
+        "position": 8,
+        "publishedAt": "2026-07-13T22:27:02Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "_oRgdlJUD18"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/_oRgdlJUD18/default.jpg",
+            "width": 120
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/_oRgdlJUD18/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/_oRgdlJUD18/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/_oRgdlJUD18/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/_oRgdlJUD18/sddefault.jpg",
+            "width": 640
+          },
+          "uhd": {
+            "height": 2160,
+            "url": "https://i.ytimg.com/vi/_oRgdlJUD18/uhddefault.jpg",
+            "width": 3840
+          }
+        },
+        "title": "iOS 27 Hands-On: Top 5 New Features!",
+        "videoOwnerChannelId": "UCBJycsmduvYEL83R_U4JriQ",
+        "videoOwnerChannelTitle": "Marques Brownlee"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "eWKY0OnPByg",
+        "videoPublishedAt": "2026-07-08T19:44:58Z"
+      },
+      "etag": "qyQbB79NP5fFuFE1_7J9r4i1v0s",
+      "id": "VVVCSnljc21kdXZZRUw4M1JfVTRKcmlRLmVXS1kwT25QQnln",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCBJycsmduvYEL83R_U4JriQ",
+        "channelTitle": "Marques Brownlee",
+        "description": "Apple lost the AI race. Actually, Apple won the AI race. Wait.\n\nThat shirt: http://shop.MKBHD.com\n\nPlaylist of MKBHD Intro music: https://goo.gl/B3AWV5\n\n~\nhttp://twitter.com/MKBHD\nhttp://instagram.com/MKBHD\nhttp://facebook.com/MKBHD",
+        "playlistId": "UUBJycsmduvYEL83R_U4JriQ",
+        "position": 9,
+        "publishedAt": "2026-07-08T19:44:58Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "eWKY0OnPByg"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/eWKY0OnPByg/default.jpg",
+            "width": 120
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/eWKY0OnPByg/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/eWKY0OnPByg/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/eWKY0OnPByg/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/eWKY0OnPByg/sddefault.jpg",
+            "width": 640
+          },
+          "uhd": {
+            "height": 2160,
+            "url": "https://i.ytimg.com/vi/eWKY0OnPByg/uhddefault.jpg",
+            "width": 3840
+          }
+        },
+        "title": "Apple Lost the AI Race",
+        "videoOwnerChannelId": "UCBJycsmduvYEL83R_U4JriQ",
+        "videoOwnerChannelTitle": "Marques Brownlee"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "DUgPFNRmsCQ",
+        "videoPublishedAt": "2026-07-07T10:31:42Z"
+      },
+      "etag": "34zb3xMCBvGnXwiur4LxmrL5o9E",
+      "id": "VVVCSnljc21kdXZZRUw4M1JfVTRKcmlRLkRVZ1BGTlJtc0NR",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCBJycsmduvYEL83R_U4JriQ",
+        "channelTitle": "Marques Brownlee",
+        "description": "They won't tell us what the b stands for, but...\n\nMKBHD Merch: http://shop.MKBHD.com\n\nPlaylist of MKBHD Intro music: https://goo.gl/B3AWV5\n\nPhone provided by Nothing for review.\n\n~\nhttp://twitter.com/MKBHD\nhttp://instagram.com/MKBHD\nhttp://facebook.com/MKBHD",
+        "playlistId": "UUBJycsmduvYEL83R_U4JriQ",
+        "position": 10,
+        "publishedAt": "2026-07-07T10:31:42Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "DUgPFNRmsCQ"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/DUgPFNRmsCQ/default.jpg",
+            "width": 120
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/DUgPFNRmsCQ/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/DUgPFNRmsCQ/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/DUgPFNRmsCQ/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/DUgPFNRmsCQ/sddefault.jpg",
+            "width": 640
+          },
+          "uhd": {
+            "height": 2160,
+            "url": "https://i.ytimg.com/vi/DUgPFNRmsCQ/uhddefault.jpg",
+            "width": 3840
+          }
+        },
+        "title": "Nothing Phone 4b: They Can't Say It!",
+        "videoOwnerChannelId": "UCBJycsmduvYEL83R_U4JriQ",
+        "videoOwnerChannelTitle": "Marques Brownlee"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "7KRabLH7jcE",
+        "videoPublishedAt": "2026-07-02T20:42:45Z"
+      },
+      "etag": "Tot3j3ZwbIHd-VBzjww77riTl14",
+      "id": "VVVCSnljc21kdXZZRUw4M1JfVTRKcmlRLjdLUmFiTEg3amNF",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCBJycsmduvYEL83R_U4JriQ",
+        "channelTitle": "Marques Brownlee",
+        "description": "I may never see this car again. But it's incredible.\n\nFor car videos: http://youtube.com/Autofocus\n\nRimac Nevera: https://youtu.be/sF9xYtouZjY?si=ChdSpLzC6TcR4Wdz\n\nMKBHD Merch: http://shop.MKBHD.com\n\nPlaylist of MKBHD Intro music: https://goo.gl/B3AWV5\n\n~\nhttp://twitter.com/MKBHD\nhttp://instagram.com/MKBHD\nhttp://facebook.com/MKBHD",
+        "playlistId": "UUBJycsmduvYEL83R_U4JriQ",
+        "position": 11,
+        "publishedAt": "2026-07-02T20:42:45Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "7KRabLH7jcE"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/7KRabLH7jcE/default.jpg",
+            "width": 120
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/7KRabLH7jcE/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/7KRabLH7jcE/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/7KRabLH7jcE/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/7KRabLH7jcE/sddefault.jpg",
+            "width": 640
+          },
+          "uhd": {
+            "height": 2160,
+            "url": "https://i.ytimg.com/vi/7KRabLH7jcE/uhddefault.jpg",
+            "width": 3840
+          }
+        },
+        "title": "The Best Car I've Ever Driven: McLaren W1",
+        "videoOwnerChannelId": "UCBJycsmduvYEL83R_U4JriQ",
+        "videoOwnerChannelTitle": "Marques Brownlee"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "ZpF6IE0rdxA",
+        "videoPublishedAt": "2026-06-29T19:22:20Z"
+      },
+      "etag": "Sjl2STZDCZCxYz5RcE7uYu93QZM",
+      "id": "VVVCSnljc21kdXZZRUw4M1JfVTRKcmlRLlpwRjZJRTByZHhB",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCBJycsmduvYEL83R_U4JriQ",
+        "channelTitle": "Marques Brownlee",
+        "description": "Thanks Antigravity for sponsoring this video! Get 25% off the A1 at https://geni.us/lQlFcj for a limited time, and get 20% off accessories during Prime Day! Also, the first 25 people get a free flight battery and a double-lens replacement kit with their A1 purchase.\n\nMKBHD Merch: http://shop.MKBHD.com\n\nPlaylist of MKBHD Intro music: https://goo.gl/B3AWV5\n\n~\nhttp://twitter.com/MKBHD\nhttp://instagram.com/MKBHD\nhttp://facebook.com/MKBHD",
+        "playlistId": "UUBJycsmduvYEL83R_U4JriQ",
+        "position": 12,
+        "publishedAt": "2026-06-29T19:22:20Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "ZpF6IE0rdxA"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/ZpF6IE0rdxA/default.jpg",
+            "width": 120
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/ZpF6IE0rdxA/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/ZpF6IE0rdxA/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/ZpF6IE0rdxA/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/ZpF6IE0rdxA/sddefault.jpg",
+            "width": 640
+          },
+          "uhd": {
+            "height": 2160,
+            "url": "https://i.ytimg.com/vi/ZpF6IE0rdxA/uhddefault.jpg",
+            "width": 3840
+          }
+        },
+        "title": "Antigravity A1: A New Take on Drones!",
+        "videoOwnerChannelId": "UCBJycsmduvYEL83R_U4JriQ",
+        "videoOwnerChannelTitle": "Marques Brownlee"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "oYAnEH0JoqI",
+        "videoPublishedAt": "2026-06-25T15:32:20Z"
+      },
+      "etag": "FaqS6NIWnJbGs-V81LJ-DJYU_gQ",
+      "id": "VVVCSnljc21kdXZZRUw4M1JfVTRKcmlRLm9ZQW5FSDBKb3FJ",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCBJycsmduvYEL83R_U4JriQ",
+        "channelTitle": "Marques Brownlee",
+        "description": "New prices across the board for everything.",
+        "playlistId": "UUBJycsmduvYEL83R_U4JriQ",
+        "position": 13,
+        "publishedAt": "2026-06-25T15:32:20Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "oYAnEH0JoqI"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/oYAnEH0JoqI/default.jpg",
+            "width": 120
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/oYAnEH0JoqI/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/oYAnEH0JoqI/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/oYAnEH0JoqI/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/oYAnEH0JoqI/sddefault.jpg",
+            "width": 640
+          }
+        },
+        "title": "Apple's Big Price Hike",
+        "videoOwnerChannelId": "UCBJycsmduvYEL83R_U4JriQ",
+        "videoOwnerChannelTitle": "Marques Brownlee"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "QrT4S9i3agE",
+        "videoPublishedAt": "2026-06-24T21:06:51Z"
+      },
+      "etag": "8-jf4Lz2bGlcqMZnQxXxKD6swj4",
+      "id": "VVVCSnljc21kdXZZRUw4M1JfVTRKcmlRLlFyVDRTOWkzYWdF",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCBJycsmduvYEL83R_U4JriQ",
+        "channelTitle": "Marques Brownlee",
+        "description": "Android 17 Cinnamon bun. We're bringing the dessert names back.\n\nSave 60% off site-wide with dbrand at https://dbrand.com/summersale during their limited-time Summer Sale!\n\nThat shirt! http://shop.MKBHD.com\n\nPlaylist of MKBHD Intro music: https://goo.gl/B3AWV5\n\n~\nhttp://twitter.com/MKBHD\nhttp://instagram.com/MKBHD\nhttp://facebook.com/MKBHD",
+        "playlistId": "UUBJycsmduvYEL83R_U4JriQ",
+        "position": 14,
+        "publishedAt": "2026-06-24T21:06:51Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "QrT4S9i3agE"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/QrT4S9i3agE/default.jpg",
+            "width": 120
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/QrT4S9i3agE/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/QrT4S9i3agE/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/QrT4S9i3agE/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/QrT4S9i3agE/sddefault.jpg",
+            "width": 640
+          },
+          "uhd": {
+            "height": 2160,
+            "url": "https://i.ytimg.com/vi/QrT4S9i3agE/uhddefault.jpg",
+            "width": 3840
+          }
+        },
+        "title": "Top 5 Android 17 Features: I Swear It's New!",
+        "videoOwnerChannelId": "UCBJycsmduvYEL83R_U4JriQ",
+        "videoOwnerChannelTitle": "Marques Brownlee"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "WOzcFkld6_g",
+        "videoPublishedAt": "2026-06-16T18:17:15Z"
+      },
+      "etag": "XY1o1gF7K-J70XBmLJZ6030rF9Y",
+      "id": "VVVCSnljc21kdXZZRUw4M1JfVTRKcmlRLldPemNGa2xkNl9n",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCBJycsmduvYEL83R_U4JriQ",
+        "channelTitle": "Marques Brownlee",
+        "description": "From touchscreen Macbooks to holograms\n\nGet 40% the Chef iQ Mini Oven and more by using code MKBHD at https://chefiq.com/discount/MKBHD\n\nMagic screen: https://www.kickstarter.com/projects/intricuit/magic-screen-the-first-snap-on-touchscreen-for-your-macbook\n\nStudio hologram video: https://youtu.be/luq4Vsy38Ac?si=p6hkSmttytl8Vkmg\n\n(Affiliate Link) Dell UltraSharp 52 U5226KW: https://geni.us/Hxv9\n\nMKBHD Merch: http://shop.MKBHD.com\n\nPlaylist of MKBHD Intro music: https://goo.gl/B3AWV5\n\n~\nhttp://twitter.com/MKBHD\nhttp://instagram.com/MKBHD\nhttp://facebook.com/MKBHD",
+        "playlistId": "UUBJycsmduvYEL83R_U4JriQ",
+        "position": 15,
+        "publishedAt": "2026-06-16T18:17:15Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "WOzcFkld6_g"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/WOzcFkld6_g/default.jpg",
+            "width": 120
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/WOzcFkld6_g/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/WOzcFkld6_g/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/WOzcFkld6_g/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/WOzcFkld6_g/sddefault.jpg",
+            "width": 640
+          },
+          "uhd": {
+            "height": 2160,
+            "url": "https://i.ytimg.com/vi/WOzcFkld6_g/uhddefault.jpg",
+            "width": 3840
+          }
+        },
+        "title": "The Most Interesting Displays In The World!",
+        "videoOwnerChannelId": "UCBJycsmduvYEL83R_U4JriQ",
+        "videoOwnerChannelTitle": "Marques Brownlee"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "_gCXmKjDecU",
+        "videoPublishedAt": "2026-06-09T05:48:41Z"
+      },
+      "etag": "422PTbBzYkSz0WVmewl73mySjCg",
+      "id": "VVVCSnljc21kdXZZRUw4M1JfVTRKcmlRLl9nQ1htS2pEZWNV",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCBJycsmduvYEL83R_U4JriQ",
+        "channelTitle": "Marques Brownlee",
+        "description": "Everything you need to know about the new Siri AI and iOS 27\n\nGet up to 40% off at https://ridge.com/MKBHD for Father\u2019s Day! Ends June 21st!\n\nMKBHD Merch: http://shop.MKBHD.com\n\nPlaylist of MKBHD Intro music: https://goo.gl/B3AWV5\n\n~\nhttp://twitter.com/MKBHD\nhttp://instagram.com/MKBHD\nhttp://facebook.com/MKBHD",
+        "playlistId": "UUBJycsmduvYEL83R_U4JriQ",
+        "position": 16,
+        "publishedAt": "2026-06-09T05:48:41Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "_gCXmKjDecU"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/_gCXmKjDecU/default.jpg",
+            "width": 120
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/_gCXmKjDecU/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/_gCXmKjDecU/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/_gCXmKjDecU/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/_gCXmKjDecU/sddefault.jpg",
+            "width": 640
+          },
+          "uhd": {
+            "height": 2160,
+            "url": "https://i.ytimg.com/vi/_gCXmKjDecU/uhddefault.jpg",
+            "width": 3840
+          }
+        },
+        "title": "WWDC 2026 Impressions: Yeah, That's About Right",
+        "videoOwnerChannelId": "UCBJycsmduvYEL83R_U4JriQ",
+        "videoOwnerChannelTitle": "Marques Brownlee"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "n3V3LZh_r40",
+        "videoPublishedAt": "2026-06-04T19:41:28Z"
+      },
+      "etag": "JcO8DqXwNFgE_F34G_-35DNI4yk",
+      "id": "VVVCSnljc21kdXZZRUw4M1JfVTRKcmlRLm4zVjNMWmhfcjQw",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCBJycsmduvYEL83R_U4JriQ",
+        "channelTitle": "Marques Brownlee",
+        "description": "yet",
+        "playlistId": "UUBJycsmduvYEL83R_U4JriQ",
+        "position": 17,
+        "publishedAt": "2026-06-04T19:41:28Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "n3V3LZh_r40"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/n3V3LZh_r40/default.jpg",
+            "width": 120
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/n3V3LZh_r40/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/n3V3LZh_r40/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/n3V3LZh_r40/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/n3V3LZh_r40/sddefault.jpg",
+            "width": 640
+          }
+        },
+        "title": "Apple Products That DON'T Exist",
+        "videoOwnerChannelId": "UCBJycsmduvYEL83R_U4JriQ",
+        "videoOwnerChannelTitle": "Marques Brownlee"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "ImRy_PiXstI",
+        "videoPublishedAt": "2026-05-29T16:16:48Z"
+      },
+      "etag": "Ekf3m4zBwDk4KcOwnp2Evu7_Jt8",
+      "id": "VVVCSnljc21kdXZZRUw4M1JfVTRKcmlRLkltUnlfUGlYc3RJ",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCBJycsmduvYEL83R_U4JriQ",
+        "channelTitle": "Marques Brownlee",
+        "description": "You have $100 to spend in the tires",
+        "playlistId": "UUBJycsmduvYEL83R_U4JriQ",
+        "position": 18,
+        "publishedAt": "2026-05-29T16:16:48Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "ImRy_PiXstI"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/ImRy_PiXstI/default.jpg",
+            "width": 120
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/ImRy_PiXstI/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/ImRy_PiXstI/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/ImRy_PiXstI/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/ImRy_PiXstI/sddefault.jpg",
+            "width": 640
+          }
+        },
+        "title": "Lewis Hamilton Explains F1 Tire Strategy",
+        "videoOwnerChannelId": "UCBJycsmduvYEL83R_U4JriQ",
+        "videoOwnerChannelTitle": "Marques Brownlee"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "mk_wdHePbtQ",
+        "videoPublishedAt": "2026-05-28T21:02:37Z"
+      },
+      "etag": "LXaT3ipaacMnSPtf10d3Y4HTsXI",
+      "id": "VVVCSnljc21kdXZZRUw4M1JfVTRKcmlRLm1rX3dkSGVQYnRR",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCBJycsmduvYEL83R_U4JriQ",
+        "channelTitle": "Marques Brownlee",
+        "description": "Every camera, microphone and piece of gear behind an NBA NBC playoff broadcast in 2026\n\nThat shirt: http://shop.MKBHD.com\n\nDallas Taylor on all of the microphones: https://youtu.be/zBw-uEnzBtw?si=bB3PKaWEhg-TthT6\n\nPlaylist of MKBHD Intro music: https://goo.gl/B3AWV5\n~\nhttp://twitter.com/MKBHD\nhttp://instagram.com/MKBHD\nhttp://facebook.com/MKBHD",
+        "playlistId": "UUBJycsmduvYEL83R_U4JriQ",
+        "position": 19,
+        "publishedAt": "2026-05-28T21:02:37Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "mk_wdHePbtQ"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/mk_wdHePbtQ/default.jpg",
+            "width": 120
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/mk_wdHePbtQ/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/mk_wdHePbtQ/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/mk_wdHePbtQ/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/mk_wdHePbtQ/sddefault.jpg",
+            "width": 640
+          },
+          "uhd": {
+            "height": 2160,
+            "url": "https://i.ytimg.com/vi/mk_wdHePbtQ/uhddefault.jpg",
+            "width": 3840
+          }
+        },
+        "title": "The Hidden Tech Behind an NBA Broadcast!",
+        "videoOwnerChannelId": "UCBJycsmduvYEL83R_U4JriQ",
+        "videoOwnerChannelTitle": "Marques Brownlee"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "M4xlXvCAc2E",
+        "videoPublishedAt": "2026-05-28T18:21:57Z"
+      },
+      "etag": "ZcCV8iXC_uL41S0uowRlNVgk7N4",
+      "id": "VVVCSnljc21kdXZZRUw4M1JfVTRKcmlRLk00eGxYdkNBYzJF",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCBJycsmduvYEL83R_U4JriQ",
+        "channelTitle": "Marques Brownlee",
+        "description": "NBA Camera people are incredible",
+        "playlistId": "UUBJycsmduvYEL83R_U4JriQ",
+        "position": 20,
+        "publishedAt": "2026-05-28T18:21:57Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "M4xlXvCAc2E"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/M4xlXvCAc2E/default.jpg",
+            "width": 120
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/M4xlXvCAc2E/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/M4xlXvCAc2E/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/M4xlXvCAc2E/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/M4xlXvCAc2E/sddefault.jpg",
+            "width": 640
+          }
+        },
+        "title": "ELITE Camera Work",
+        "videoOwnerChannelId": "UCBJycsmduvYEL83R_U4JriQ",
+        "videoOwnerChannelTitle": "Marques Brownlee"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "9GSDvO0LFFE",
+        "videoPublishedAt": "2026-05-26T13:49:28Z"
+      },
+      "etag": "jUzUXRpcK5A5r2kSWBTsb68WZuY",
+      "id": "VVVCSnljc21kdXZZRUw4M1JfVTRKcmlRLjlHU0R2TzBMRkZF",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCBJycsmduvYEL83R_U4JriQ",
+        "channelTitle": "Marques Brownlee",
+        "description": "Is the Fitbit Air the true Whoop 5.0 killer?\n\nMKBHD Merch: http://shop.MKBHD.com\n\nAffiliate Links\nFitbit Air: https://geni.us/W24DGJY \nWhoop: https://geni.us/0vkguAL\n\nPlaylist of MKBHD Intro music: https://goo.gl/B3AWV5\n\nFitbit provided by Google for review.\n\n~\nhttp://twitter.com/MKBHD\nhttp://instagram.com/MKBHD\nhttp://facebook.com/MKBHD",
+        "playlistId": "UUBJycsmduvYEL83R_U4JriQ",
+        "position": 21,
+        "publishedAt": "2026-05-26T13:49:28Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "9GSDvO0LFFE"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/9GSDvO0LFFE/default.jpg",
+            "width": 120
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/9GSDvO0LFFE/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/9GSDvO0LFFE/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/9GSDvO0LFFE/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/9GSDvO0LFFE/sddefault.jpg",
+            "width": 640
+          },
+          "uhd": {
+            "height": 2160,
+            "url": "https://i.ytimg.com/vi/9GSDvO0LFFE/uhddefault.jpg",
+            "width": 3840
+          }
+        },
+        "title": "The Truth About the \"Whoop Killer\"",
+        "videoOwnerChannelId": "UCBJycsmduvYEL83R_U4JriQ",
+        "videoOwnerChannelTitle": "Marques Brownlee"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "OPOS0tre9eQ",
+        "videoPublishedAt": "2026-05-25T20:10:36Z"
+      },
+      "etag": "p6LSrJUU4Eow2N5yISCB-EoB5VQ",
+      "id": "VVVCSnljc21kdXZZRUw4M1JfVTRKcmlRLk9QT1MwdHJlOWVR",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCBJycsmduvYEL83R_U4JriQ",
+        "channelTitle": "Marques Brownlee",
+        "description": "Ferrari Luce",
+        "playlistId": "UUBJycsmduvYEL83R_U4JriQ",
+        "position": 22,
+        "publishedAt": "2026-05-25T20:10:36Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "OPOS0tre9eQ"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/OPOS0tre9eQ/default.jpg",
+            "width": 120
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/OPOS0tre9eQ/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/OPOS0tre9eQ/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/OPOS0tre9eQ/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/OPOS0tre9eQ/sddefault.jpg",
+            "width": 640
+          }
+        },
+        "title": "Ferrari's Electric Car Looks Like...",
+        "videoOwnerChannelId": "UCBJycsmduvYEL83R_U4JriQ",
+        "videoOwnerChannelTitle": "Marques Brownlee"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "VIE2Ri2DQJg",
+        "videoPublishedAt": "2026-05-15T16:25:11Z"
+      },
+      "etag": "YYNhcfiHNGtfd8QQTDPttFnalTw",
+      "id": "VVVCSnljc21kdXZZRUw4M1JfVTRKcmlRLlZJRTJSaTJEUUpn",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCBJycsmduvYEL83R_U4JriQ",
+        "channelTitle": "Marques Brownlee",
+        "description": "Everyone's talking about the Fitbit Air",
+        "playlistId": "UUBJycsmduvYEL83R_U4JriQ",
+        "position": 23,
+        "publishedAt": "2026-05-15T16:25:11Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "VIE2Ri2DQJg"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/VIE2Ri2DQJg/default.jpg",
+            "width": 120
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/VIE2Ri2DQJg/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/VIE2Ri2DQJg/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/VIE2Ri2DQJg/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/VIE2Ri2DQJg/sddefault.jpg",
+            "width": 640
+          }
+        },
+        "title": "Why Fitbit Air Could Be Huge",
+        "videoOwnerChannelId": "UCBJycsmduvYEL83R_U4JriQ",
+        "videoOwnerChannelTitle": "Marques Brownlee"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "eFeDpUVEy48",
+        "videoPublishedAt": "2026-05-13T20:53:07Z"
+      },
+      "etag": "KAQj-uOhMcyaNwKjI77_65eohBI",
+      "id": "VVVCSnljc21kdXZZRUw4M1JfVTRKcmlRLmVGZURwVVZFeTQ4",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCBJycsmduvYEL83R_U4JriQ",
+        "channelTitle": "Marques Brownlee",
+        "description": "Everything we know so far about Android 17, Gemini Intelligence and Googlebooks\n\nPhone camera processing: https://youtu.be/coX4duwUCpw\n\nMKBHD Merch: http://shop.MKBHD.com\n\nPlaylist of MKBHD Intro music: https://goo.gl/B3AWV5\n\n~\nhttp://twitter.com/MKBHD\nhttp://instagram.com/MKBHD\nhttp://facebook.com/MKBHD",
+        "playlistId": "UUBJycsmduvYEL83R_U4JriQ",
+        "position": 24,
+        "publishedAt": "2026-05-13T20:53:07Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "eFeDpUVEy48"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/eFeDpUVEy48/default.jpg",
+            "width": 120
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/eFeDpUVEy48/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/eFeDpUVEy48/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/eFeDpUVEy48/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/eFeDpUVEy48/sddefault.jpg",
+            "width": 640
+          },
+          "uhd": {
+            "height": 2160,
+            "url": "https://i.ytimg.com/vi/eFeDpUVEy48/uhddefault.jpg",
+            "width": 3840
+          }
+        },
+        "title": "\u201cThe Biggest Android Update Ever\u201d",
+        "videoOwnerChannelId": "UCBJycsmduvYEL83R_U4JriQ",
+        "videoOwnerChannelTitle": "Marques Brownlee"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "coX4duwUCpw",
+        "videoPublishedAt": "2026-05-11T20:14:03Z"
+      },
+      "etag": "LdGlIYuUVc3ZYtmuEJmSSNmDHAo",
+      "id": "VVVCSnljc21kdXZZRUw4M1JfVTRKcmlRLmNvWDRkdXdVQ3B3",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCBJycsmduvYEL83R_U4JriQ",
+        "channelTitle": "Marques Brownlee",
+        "description": "Newest camera doesn't necessarily equal the nicest photo\n\nMKBHD Merch: http://shop.MKBHD.com\n\nEvery iPhone in daylight: https://youtube.com/shorts/jru9Gsz3kJY\nEvery iPhone in low light: https://youtube.com/shorts/pvjivZ6C6CA\nEvery Samsung phone: https://youtube.com/shorts/as_NEJAP8ew\nEvery Google phone: https://youtube.com/shorts/s3DrGkDvgNw\n\nApps with alternate processing:\nHalide: https://halide.cam/\nMotionCam: https://www.motioncamapp.com/\n\nPlaylist of MKBHD Intro music: https://goo.gl/B3AWV5\n\n~\nhttp://twitter.com/MKBHD\nhttp://instagram.com/MKBHD\nhttp://facebook.com/MKBHD",
+        "playlistId": "UUBJycsmduvYEL83R_U4JriQ",
+        "position": 25,
+        "publishedAt": "2026-05-11T20:14:03Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "coX4duwUCpw"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/coX4duwUCpw/default.jpg",
+            "width": 120
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/coX4duwUCpw/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/coX4duwUCpw/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/coX4duwUCpw/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/coX4duwUCpw/sddefault.jpg",
+            "width": 640
+          },
+          "uhd": {
+            "height": 2160,
+            "url": "https://i.ytimg.com/vi/coX4duwUCpw/uhddefault.jpg",
+            "width": 3840
+          }
+        },
+        "title": "Why New Smartphone Cameras Feel Worse",
+        "videoOwnerChannelId": "UCBJycsmduvYEL83R_U4JriQ",
+        "videoOwnerChannelTitle": "Marques Brownlee"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "i9TvUGeTltE",
+        "videoPublishedAt": "2026-04-29T22:38:21Z"
+      },
+      "etag": "cxYGV7ZRhLt7heIVeptB3Irq3Ro",
+      "id": "VVVCSnljc21kdXZZRUw4M1JfVTRKcmlRLmk5VHZVR2VUbHRF",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCBJycsmduvYEL83R_U4JriQ",
+        "channelTitle": "Marques Brownlee",
+        "description": "Apple turnover\n\nQuinn\u2019s Apple video: https://youtu.be/e1E-yfcKdUw?si=79V91XbUcjSwmE61\n\nMKBHD Merch: http://shop.MKBHD.com\n\nPlaylist of MKBHD Intro music: https://goo.gl/B3AWV5\n\n~\nhttp://twitter.com/MKBHD\nhttp://instagram.com/MKBHD",
+        "playlistId": "UUBJycsmduvYEL83R_U4JriQ",
+        "position": 26,
+        "publishedAt": "2026-04-29T22:38:21Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "i9TvUGeTltE"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/i9TvUGeTltE/default.jpg",
+            "width": 120
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/i9TvUGeTltE/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/i9TvUGeTltE/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/i9TvUGeTltE/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/i9TvUGeTltE/sddefault.jpg",
+            "width": 640
+          }
+        },
+        "title": "My Take on The New Apple",
+        "videoOwnerChannelId": "UCBJycsmduvYEL83R_U4JriQ",
+        "videoOwnerChannelTitle": "Marques Brownlee"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "7YrdI7h2XoY",
+        "videoPublishedAt": "2026-04-24T20:41:58Z"
+      },
+      "etag": "Yoe9HZ16bmbSW7vXwuJu8gOETpg",
+      "id": "VVVCSnljc21kdXZZRUw4M1JfVTRKcmlRLjdZcmRJN2gyWG9Z",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCBJycsmduvYEL83R_U4JriQ",
+        "channelTitle": "Marques Brownlee",
+        "description": "Glass is glass. A bit of a rant/explainer/PSA\n\nFor more lies tech companies tell: https://youtu.be/JstGCPsj9wg?si=AUjR2F7aJNuAS85U\n\nMKBHD Merch: http://shop.MKBHD.com\n\nPlaylist of MKBHD Intro music: https://goo.gl/B3AWV5\n\n~\nhttp://twitter.com/MKBHD\nhttp://instagram.com/MKBHD\nhttp://facebook.com/MKBHD",
+        "playlistId": "UUBJycsmduvYEL83R_U4JriQ",
+        "position": 27,
+        "publishedAt": "2026-04-24T20:41:58Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "7YrdI7h2XoY"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/7YrdI7h2XoY/default.jpg",
+            "width": 120
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/7YrdI7h2XoY/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/7YrdI7h2XoY/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/7YrdI7h2XoY/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/7YrdI7h2XoY/sddefault.jpg",
+            "width": 640
+          },
+          "uhd": {
+            "height": 2160,
+            "url": "https://i.ytimg.com/vi/7YrdI7h2XoY/uhddefault.jpg",
+            "width": 3840
+          }
+        },
+        "title": "Glass is glass",
+        "videoOwnerChannelId": "UCBJycsmduvYEL83R_U4JriQ",
+        "videoOwnerChannelTitle": "Marques Brownlee"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "c347oYQO57A",
+        "videoPublishedAt": "2026-04-21T17:01:53Z"
+      },
+      "etag": "3xWCI-eQWwmKdwsdZ8JRhTdbIOc",
+      "id": "VVVCSnljc21kdXZZRUw4M1JfVTRKcmlRLmMzNDdvWVFPNTdB",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCBJycsmduvYEL83R_U4JriQ",
+        "channelTitle": "Marques Brownlee",
+        "description": "Peak slab phone in 2026 looks a lot like a camera attached to a phone\n\nAuto Focus shot on Oppo Find X9 Ultra: https://youtu.be/9s69aThM7rA?si=x8qW7F4MorY2qgRp\n\nMKBHD Merch: http://shop.MKBHD.com\n\nPlaylist of MKBHD Intro music: https://goo.gl/B3AWV5\nPhone provided by Oppo for review.\n\n~\nhttp://twitter.com/MKBHD\nhttp://instagram.com/MKBHD\nhttp://facebook.com/MKBHD",
+        "playlistId": "UUBJycsmduvYEL83R_U4JriQ",
+        "position": 28,
+        "publishedAt": "2026-04-21T17:01:53Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "c347oYQO57A"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/c347oYQO57A/default.jpg",
+            "width": 120
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/c347oYQO57A/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/c347oYQO57A/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/c347oYQO57A/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/c347oYQO57A/sddefault.jpg",
+            "width": 640
+          },
+          "uhd": {
+            "height": 2160,
+            "url": "https://i.ytimg.com/vi/c347oYQO57A/uhddefault.jpg",
+            "width": 3840
+          }
+        },
+        "title": "So This is Peak Smartphone",
+        "videoOwnerChannelId": "UCBJycsmduvYEL83R_U4JriQ",
+        "videoOwnerChannelTitle": "Marques Brownlee"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "5aS-8QCRdGE",
+        "videoPublishedAt": "2026-04-14T19:30:41Z"
+      },
+      "etag": "S5_B1uIfarbiiXVqu2AyZRWzIdI",
+      "id": "VVVCSnljc21kdXZZRUw4M1JfVTRKcmlRLjVhUy04UUNSZEdF",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCBJycsmduvYEL83R_U4JriQ",
+        "channelTitle": "Marques Brownlee",
+        "description": "This phone never came out. But they got really close to dropping a rollable phone\n\nJerryRigEverything teardown: https://youtu.be/vDMpANNGND4?si=ks0m5gQBYJkiiEVZ\n\nMKBHD Merch: http://shop.MKBHD.com\n\nPlaylist of MKBHD Intro music: https://goo.gl/B3AWV5\n\n~\nhttp://twitter.com/MKBHD\nhttp://instagram.com/MKBHD\nhttp://facebook.com/MKBHD",
+        "playlistId": "UUBJycsmduvYEL83R_U4JriQ",
+        "position": 29,
+        "publishedAt": "2026-04-14T19:30:41Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "5aS-8QCRdGE"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/5aS-8QCRdGE/default.jpg",
+            "width": 120
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/5aS-8QCRdGE/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/5aS-8QCRdGE/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/5aS-8QCRdGE/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/5aS-8QCRdGE/sddefault.jpg",
+            "width": 640
+          },
+          "uhd": {
+            "height": 2160,
+            "url": "https://i.ytimg.com/vi/5aS-8QCRdGE/uhddefault.jpg",
+            "width": 3840
+          }
+        },
+        "title": "The Unreleased Rollable Smartphone!",
+        "videoOwnerChannelId": "UCBJycsmduvYEL83R_U4JriQ",
+        "videoOwnerChannelTitle": "Marques Brownlee"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "s3DrGkDvgNw",
+        "videoPublishedAt": "2026-04-08T20:43:49Z"
+      },
+      "etag": "JSnCppIqLdTltqet0ER8juG5fg4",
+      "id": "VVVCSnljc21kdXZZRUw4M1JfVTRKcmlRLnMzRHJHa0R2Z053",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCBJycsmduvYEL83R_U4JriQ",
+        "channelTitle": "Marques Brownlee",
+        "description": "All Pixel and Nexus phones",
+        "playlistId": "UUBJycsmduvYEL83R_U4JriQ",
+        "position": 30,
+        "publishedAt": "2026-04-08T20:43:49Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "s3DrGkDvgNw"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/s3DrGkDvgNw/default.jpg",
+            "width": 120
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/s3DrGkDvgNw/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/s3DrGkDvgNw/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/s3DrGkDvgNw/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/s3DrGkDvgNw/sddefault.jpg",
+            "width": 640
+          }
+        },
+        "title": "Every Google Phone Ever. Same Picture!",
+        "videoOwnerChannelId": "UCBJycsmduvYEL83R_U4JriQ",
+        "videoOwnerChannelTitle": "Marques Brownlee"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "as_NEJAP8ew",
+        "videoPublishedAt": "2026-04-07T21:06:16Z"
+      },
+      "etag": "a4tEAWwapygEIpyQD-M06hO-IPs",
+      "id": "VVVCSnljc21kdXZZRUw4M1JfVTRKcmlRLmFzX05FSkFQOGV3",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCBJycsmduvYEL83R_U4JriQ",
+        "channelTitle": "Marques Brownlee",
+        "description": "Holy HDR",
+        "playlistId": "UUBJycsmduvYEL83R_U4JriQ",
+        "position": 31,
+        "publishedAt": "2026-04-07T21:06:16Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "as_NEJAP8ew"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/as_NEJAP8ew/default.jpg",
+            "width": 120
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/as_NEJAP8ew/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/as_NEJAP8ew/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/as_NEJAP8ew/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/as_NEJAP8ew/sddefault.jpg",
+            "width": 640
+          }
+        },
+        "title": "Every Samsung Phone. SAME Photo!",
+        "videoOwnerChannelId": "UCBJycsmduvYEL83R_U4JriQ",
+        "videoOwnerChannelTitle": "Marques Brownlee"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "Hc0aqOEU2w8",
+        "videoPublishedAt": "2026-04-01T14:10:50Z"
+      },
+      "etag": "NIkXa_GErX0ui-hcsgEwErh1Mn0",
+      "id": "VVVCSnljc21kdXZZRUw4M1JfVTRKcmlRLkhjMGFxT0VVMnc4",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCBJycsmduvYEL83R_U4JriQ",
+        "channelTitle": "Marques Brownlee",
+        "description": "It's called the Bluey phone by VTech. It really commits to the idea of a minimal phone.\n\n(Affiliate Link) VTech Bluey Ring Phone: https://geni.us/HpXH \n\nMKBHD Merch: http://shop.MKBHD.com\n\nPlaylist of MKBHD Intro music: https://goo.gl/B3AWV5\n\n~\nhttp://twitter.com/MKBHD\nhttp://instagram.com/MKBHD\nhttp://facebook.com/MKBHD",
+        "playlistId": "UUBJycsmduvYEL83R_U4JriQ",
+        "position": 32,
+        "publishedAt": "2026-04-01T14:10:50Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "Hc0aqOEU2w8"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/Hc0aqOEU2w8/default.jpg",
+            "width": 120
+          },
+          "fhd": {
+            "height": 1080,
+            "url": "https://i.ytimg.com/vi/Hc0aqOEU2w8/fhddefault.jpg",
+            "width": 1920
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/Hc0aqOEU2w8/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/Hc0aqOEU2w8/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/Hc0aqOEU2w8/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/Hc0aqOEU2w8/sddefault.jpg",
+            "width": 640
+          }
+        },
+        "title": "Bluey Phone Review",
+        "videoOwnerChannelId": "UCBJycsmduvYEL83R_U4JriQ",
+        "videoOwnerChannelTitle": "Marques Brownlee"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "eFUB_jL_XcM",
+        "videoPublishedAt": "2026-03-30T20:56:18Z"
+      },
+      "etag": "hORsJKZsMiyGBCVWRL9-dMhYMCI",
+      "id": "VVVCSnljc21kdXZZRUw4M1JfVTRKcmlRLmVGVUJfakxfWGNN",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCBJycsmduvYEL83R_U4JriQ",
+        "channelTitle": "Marques Brownlee",
+        "description": "Oppo Find N6 has done it. Now what?\n\nMKBHD Merch: http://shop.MKBHD.com\n\nPlaylist of MKBHD Intro music: https://goo.gl/B3AWV5\n\nPhone provided by Oppo for review.\n\n~\nhttp://twitter.com/MKBHD\nhttp://instagram.com/MKBHD\nhttp://facebook.com/MKBHD",
+        "playlistId": "UUBJycsmduvYEL83R_U4JriQ",
+        "position": 33,
+        "publishedAt": "2026-03-30T20:56:18Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "eFUB_jL_XcM"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/eFUB_jL_XcM/default.jpg",
+            "width": 120
+          },
+          "fhd": {
+            "height": 1080,
+            "url": "https://i.ytimg.com/vi/eFUB_jL_XcM/fhddefault.jpg",
+            "width": 1920
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/eFUB_jL_XcM/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/eFUB_jL_XcM/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/eFUB_jL_XcM/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/eFUB_jL_XcM/sddefault.jpg",
+            "width": 640
+          }
+        },
+        "title": "So This is Peak Foldable",
+        "videoOwnerChannelId": "UCBJycsmduvYEL83R_U4JriQ",
+        "videoOwnerChannelTitle": "Marques Brownlee"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "pvjivZ6C6CA",
+        "videoPublishedAt": "2026-03-30T16:42:18Z"
+      },
+      "etag": "swOHcxvSk1ulyF_Vx-wDF1zj9b8",
+      "id": "VVVCSnljc21kdXZZRUw4M1JfVTRKcmlRLnB2aml2WjZDNkNB",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCBJycsmduvYEL83R_U4JriQ",
+        "channelTitle": "Marques Brownlee",
+        "description": "Anything can handle broad daylight",
+        "playlistId": "UUBJycsmduvYEL83R_U4JriQ",
+        "position": 34,
+        "publishedAt": "2026-03-30T16:42:18Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "pvjivZ6C6CA"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/pvjivZ6C6CA/default.jpg",
+            "width": 120
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/pvjivZ6C6CA/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/pvjivZ6C6CA/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/pvjivZ6C6CA/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/pvjivZ6C6CA/sddefault.jpg",
+            "width": 640
+          }
+        },
+        "title": "Every iPhone Camera vs LOW Light",
+        "videoOwnerChannelId": "UCBJycsmduvYEL83R_U4JriQ",
+        "videoOwnerChannelTitle": "Marques Brownlee"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "jru9Gsz3kJY",
+        "videoPublishedAt": "2026-03-27T20:07:08Z"
+      },
+      "etag": "doYbx6KQyNGEeP_sdlD9NmHGs4U",
+      "id": "VVVCSnljc21kdXZZRUw4M1JfVTRKcmlRLmpydTlHc3oza0pZ",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCBJycsmduvYEL83R_U4JriQ",
+        "channelTitle": "Marques Brownlee",
+        "description": "iPhone 1 through 17 generation takes the same photo",
+        "playlistId": "UUBJycsmduvYEL83R_U4JriQ",
+        "position": 35,
+        "publishedAt": "2026-03-27T20:07:08Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "jru9Gsz3kJY"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/jru9Gsz3kJY/default.jpg",
+            "width": 120
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/jru9Gsz3kJY/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/jru9Gsz3kJY/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/jru9Gsz3kJY/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/jru9Gsz3kJY/sddefault.jpg",
+            "width": 640
+          }
+        },
+        "title": "Every iPhone Ever. SAME photo!",
+        "videoOwnerChannelId": "UCBJycsmduvYEL83R_U4JriQ",
+        "videoOwnerChannelTitle": "Marques Brownlee"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "eXa2ndhmatI",
+        "videoPublishedAt": "2026-03-25T18:25:28Z"
+      },
+      "etag": "yMS8NxotpL9zy0evQOzi_k2CBaA",
+      "id": "VVVCSnljc21kdXZZRUw4M1JfVTRKcmlRLmVYYTJuZGhtYXRJ",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCBJycsmduvYEL83R_U4JriQ",
+        "channelTitle": "Marques Brownlee",
+        "description": "There are really good Windows laptops - but how can they compete?\n\nMKBHD Color Picker Sticker Pack: https://geni.us/tAIya9\n\n(Affiliate Links)\nMacBook Neo: https://geni.us/AATWro\nMacBook Pro M5 16\u201d: https://geni.us/6RMSTm\nDell XPS 14: https://howl.link/suo5v5pd7a9ra\nAcer Aspire 16: https://geni.us/NSQ3Rg7\n\nPlaylist of MKBHD Intro music: https://goo.gl/B3AWV5\n\n~\nhttp://twitter.com/MKBHD\nhttp://instagram.com/MKBHD\nhttp://facebook.com/MKBHD",
+        "playlistId": "UUBJycsmduvYEL83R_U4JriQ",
+        "position": 36,
+        "publishedAt": "2026-03-25T18:25:28Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "eXa2ndhmatI"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/eXa2ndhmatI/default.jpg",
+            "width": 120
+          },
+          "fhd": {
+            "height": 1080,
+            "url": "https://i.ytimg.com/vi/eXa2ndhmatI/fhddefault.jpg",
+            "width": 1920
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/eXa2ndhmatI/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/eXa2ndhmatI/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/eXa2ndhmatI/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/eXa2ndhmatI/sddefault.jpg",
+            "width": 640
+          }
+        },
+        "title": "The Windows Laptop Problem",
+        "videoOwnerChannelId": "UCBJycsmduvYEL83R_U4JriQ",
+        "videoOwnerChannelTitle": "Marques Brownlee"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "D4QyStJWgCc",
+        "videoPublishedAt": "2026-03-19T13:01:11Z"
+      },
+      "etag": "BYJqTpNZHUe-lvmJfL03opRxaUY",
+      "id": "VVVCSnljc21kdXZZRUw4M1JfVTRKcmlRLkQ0UXlTdEpXZ0Nj",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCBJycsmduvYEL83R_U4JriQ",
+        "channelTitle": "Marques Brownlee",
+        "description": "Nothing isn't making a flagship phone this year. But these phones are their bread and butter.\n\nMKBHD Merch: http://shop.MKBHD.com\n\n(Affiliate Link) Nothing 4a Pro: https://geni.us/NKQo\n\nPlaylist of MKBHD Intro music: https://goo.gl/B3AWV5\n\nPhones provided by Nothing for review.\n\n~\nhttp://twitter.com/MKBHD\nhttp://instagram.com/MKBHD\nhttp://facebook.com/MKBHD",
+        "playlistId": "UUBJycsmduvYEL83R_U4JriQ",
+        "position": 37,
+        "publishedAt": "2026-03-19T13:01:11Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "D4QyStJWgCc"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/D4QyStJWgCc/default.jpg",
+            "width": 120
+          },
+          "fhd": {
+            "height": 1080,
+            "url": "https://i.ytimg.com/vi/D4QyStJWgCc/fhddefault.jpg",
+            "width": 1920
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/D4QyStJWgCc/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/D4QyStJWgCc/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/D4QyStJWgCc/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/D4QyStJWgCc/sddefault.jpg",
+            "width": 640
+          }
+        },
+        "title": "Nothing Phone 4A/Pro Review: I Have a Theory",
+        "videoOwnerChannelId": "UCBJycsmduvYEL83R_U4JriQ",
+        "videoOwnerChannelTitle": "Marques Brownlee"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "j2rszuZ-9PY",
+        "videoPublishedAt": "2026-03-14T20:55:28Z"
+      },
+      "etag": "ZKQVO126syFrvJ_XA8ooPy3kSSg",
+      "id": "VVVCSnljc21kdXZZRUw4M1JfVTRKcmlRLmoycnN6dVotOVBZ",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCBJycsmduvYEL83R_U4JriQ",
+        "channelTitle": "Marques Brownlee",
+        "description": "Everything I've had on my desk for years in 1 video.\n\nBudget version of the same setup: https://youtu.be/fMp3TPlEBQg?si=jF9Nd5sxVvsoEPeI\n\nMKBHD Merch: http://shop.MKBHD.com\n\nPlaylist of MKBHD Intro music: https://goo.gl/B3AWV5\n\nLinks (Affiliate):\nXDesk Air Pro: https://www.xdesk.com/air-pro\nHerman Miller Embody: https://geni.us/EYy2\nMac Pro: https://www.apple.com/mac-pro/\nPro Display XDR: https://www.apple.com/studio-display-xdr/\nGrovemade monitor shelf: https://grovemade.com/product/wood-desk-shelf/?initial=342\nApollo Twin Gen 2: https://amzn.to/4bFlYmZ\nYamaha HS8: https://amzn.to/4rC9NMD\nSennheiser HD650: https://amzn.to/4rvf2gM\nBelkin charging station: https://amzn.to/4luFXbq\nRainy 75 Lite keyboard: https://amzn.to/3N10KGU\nMX Master 4: https://amzn.to/46XKYTP\nArtisan mousepad: https://amzn.to/414YXUo\n\n~\nhttp://twitter.com/MKBHD\nhttp://instagram.com/MKBHD\nhttp://facebook.com/MKBHD",
+        "playlistId": "UUBJycsmduvYEL83R_U4JriQ",
+        "position": 38,
+        "publishedAt": "2026-03-14T20:55:28Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "j2rszuZ-9PY"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/j2rszuZ-9PY/default.jpg",
+            "width": 120
+          },
+          "fhd": {
+            "height": 1080,
+            "url": "https://i.ytimg.com/vi/j2rszuZ-9PY/fhddefault.jpg",
+            "width": 1920
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/j2rszuZ-9PY/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/j2rszuZ-9PY/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/j2rszuZ-9PY/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/j2rszuZ-9PY/sddefault.jpg",
+            "width": 640
+          }
+        },
+        "title": "Reviewing Everything on my Desk! (2026)",
+        "videoOwnerChannelId": "UCBJycsmduvYEL83R_U4JriQ",
+        "videoOwnerChannelTitle": "Marques Brownlee"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "iGeXGdYE7UE",
+        "videoPublishedAt": "2026-03-10T23:40:30Z"
+      },
+      "etag": "wGDXOj4Q4xxa_WZAj2UVXVk0jb4",
+      "id": "VVVCSnljc21kdXZZRUw4M1JfVTRKcmlRLmlHZVhHZFlFN1VF",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCBJycsmduvYEL83R_U4JriQ",
+        "channelTitle": "Marques Brownlee",
+        "description": "Macbook Neo is only $600 bucks, but it's incredibly capable and compelling at this price\n\nCheck out dbrand skins for your MacBook at https://dbrand.com/retro-macbooks\n\nThat shirt! http://shop.MKBHD.com\n\n(Affiliate Link) MacBook Neo: https://geni.us/JGI8B3f\n\nPodcast: http://youtube.com/Waveform\n\nPlaylist of MKBHD Intro music: https://goo.gl/B3AWV5\nMacBook Neo provided by Apple for review.\n\n~\nhttp://twitter.com/MKBHD\nhttp://instagram.com/MKBHD\nhttp://facebook.com/MKBHD",
+        "playlistId": "UUBJycsmduvYEL83R_U4JriQ",
+        "position": 39,
+        "publishedAt": "2026-03-10T23:40:30Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "iGeXGdYE7UE"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/iGeXGdYE7UE/default.jpg",
+            "width": 120
+          },
+          "fhd": {
+            "height": 1080,
+            "url": "https://i.ytimg.com/vi/iGeXGdYE7UE/fhddefault.jpg",
+            "width": 1920
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/iGeXGdYE7UE/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/iGeXGdYE7UE/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/iGeXGdYE7UE/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/iGeXGdYE7UE/sddefault.jpg",
+            "width": 640
+          }
+        },
+        "title": "Macbook Neo Review: Better than you Think!",
+        "videoOwnerChannelId": "UCBJycsmduvYEL83R_U4JriQ",
+        "videoOwnerChannelTitle": "Marques Brownlee"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "yWI33R4xyIc",
+        "videoPublishedAt": "2026-03-09T20:01:01Z"
+      },
+      "etag": "yF-vTJMv9O-rahqYax0u01N3s7Y",
+      "id": "VVVCSnljc21kdXZZRUw4M1JfVTRKcmlRLnlXSTMzUjR4eUlj",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCBJycsmduvYEL83R_U4JriQ",
+        "channelTitle": "Marques Brownlee",
+        "description": "The Studio Display XDR is really good. And really expensive.\n\nMKBHD Merch: http://shop.MKBHD.com\n\nApple Studio Display XDR: https://geni.us/eVYQk (Affiliate Link)\n\nPlaylist of MKBHD Intro music: https://goo.gl/B3AWV5\n\nDisplay provided by Apple for review.\n\n~\nhttp://twitter.com/MKBHD\nhttp://instagram.com/MKBHD\nhttp://facebook.com/MKBHD",
+        "playlistId": "UUBJycsmduvYEL83R_U4JriQ",
+        "position": 40,
+        "publishedAt": "2026-03-09T20:01:01Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "yWI33R4xyIc"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/yWI33R4xyIc/default.jpg",
+            "width": 120
+          },
+          "fhd": {
+            "height": 1080,
+            "url": "https://i.ytimg.com/vi/yWI33R4xyIc/fhddefault.jpg",
+            "width": 1920
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/yWI33R4xyIc/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/yWI33R4xyIc/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/yWI33R4xyIc/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/yWI33R4xyIc/sddefault.jpg",
+            "width": 640
+          }
+        },
+        "title": "Apple Studio Display XDR Review: We're All Pros Now!",
+        "videoOwnerChannelId": "UCBJycsmduvYEL83R_U4JriQ",
+        "videoOwnerChannelTitle": "Marques Brownlee"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "nfHRMqqO578",
+        "videoPublishedAt": "2026-03-06T20:14:58Z"
+      },
+      "etag": "-iw8zjdTTYAnB_ngfLPbpn8RzDU",
+      "id": "VVVCSnljc21kdXZZRUw4M1JfVTRKcmlRLm5mSFJNcXFPNTc4",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCBJycsmduvYEL83R_U4JriQ",
+        "channelTitle": "Marques Brownlee",
+        "description": "The price is the most \"ultra\" thing about the S26 Ultra\n\nMKBHD Merch: http://MKBHD.com\n\nSamsung Galaxy S26 Ultra: https://geni.us/6Bh61 (Affiliate Link)\n\nPlaylist of MKBHD Intro music: https://goo.gl/B3AWV5\n\nPhone provided by Samsung for review.\n\n~\nhttp://twitter.com/MKBHD\nhttp://instagram.com/MKBHD\nhttp://facebook.com/MKBHD",
+        "playlistId": "UUBJycsmduvYEL83R_U4JriQ",
+        "position": 41,
+        "publishedAt": "2026-03-06T20:14:58Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "nfHRMqqO578"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/nfHRMqqO578/default.jpg",
+            "width": 120
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/nfHRMqqO578/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/nfHRMqqO578/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/nfHRMqqO578/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/nfHRMqqO578/sddefault.jpg",
+            "width": 640
+          },
+          "uhd": {
+            "height": 2160,
+            "url": "https://i.ytimg.com/vi/nfHRMqqO578/uhddefault.jpg",
+            "width": 3840
+          }
+        },
+        "title": "Samsung Galaxy S26 Ultra Review: There's a Catch",
+        "videoOwnerChannelId": "UCBJycsmduvYEL83R_U4JriQ",
+        "videoOwnerChannelTitle": "Marques Brownlee"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "kBX5WH9b4M4",
+        "videoPublishedAt": "2026-03-04T22:26:34Z"
+      },
+      "etag": "sHqbLf7CSJGFaDcQYp87P4odEzk",
+      "id": "VVVCSnljc21kdXZZRUw4M1JfVTRKcmlRLmtCWDVXSDliNE00",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCBJycsmduvYEL83R_U4JriQ",
+        "channelTitle": "Marques Brownlee",
+        "description": "The new $599 Macbook is a good deal - and it's the computer Apple tried to make 10 years ago.\nSave up to 40% off during Ridge\u2019s anniversary sale at https://geni.us/RidgeMKBHD\nThat shirt: http://shop.MKBHD.com\n\nAffiliate Links:\nMacBook Neo: https://geni.us/JGI8B3f\nMacBook Pro M5: https://geni.us/TINvV0\n\nPlaylist of MKBHD Intro music: https://goo.gl/B3AWV5\n\n~\nhttp://twitter.com/MKBHD\nhttp://instagram.com/MKBHD\nhttp://facebook.com/MKBHD",
+        "playlistId": "UUBJycsmduvYEL83R_U4JriQ",
+        "position": 42,
+        "publishedAt": "2026-03-04T22:26:34Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "kBX5WH9b4M4"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/kBX5WH9b4M4/default.jpg",
+            "width": 120
+          },
+          "fhd": {
+            "height": 1080,
+            "url": "https://i.ytimg.com/vi/kBX5WH9b4M4/fhddefault.jpg",
+            "width": 1920
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/kBX5WH9b4M4/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/kBX5WH9b4M4/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/kBX5WH9b4M4/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/kBX5WH9b4M4/sddefault.jpg",
+            "width": 640
+          }
+        },
+        "title": "Macbook Neo Impressions: Reincarnated!",
+        "videoOwnerChannelId": "UCBJycsmduvYEL83R_U4JriQ",
+        "videoOwnerChannelTitle": "Marques Brownlee"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "wRaDbRjVrc4",
+        "videoPublishedAt": "2026-02-28T22:55:15Z"
+      },
+      "etag": "e5L4dSTo9RQdu_0oZpmyFEwchmA",
+      "id": "VVVCSnljc21kdXZZRUw4M1JfVTRKcmlRLndSYURiUmpWcmM0",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCBJycsmduvYEL83R_U4JriQ",
+        "channelTitle": "Marques Brownlee",
+        "description": "Galaxy Buds 4 Pro are sneaky winners!\n\nMKBHD Merch: http://shop.MKBHD.com\n\nAffiliate Link: Galaxy Buds 4 Pro - https://geni.us/Ek9oru\n\nPlaylist of MKBHD Intro music: https://goo.gl/B3AWV5\n\nEarbuds provided by Samsung for review.\n\n~\nhttp://twitter.com/MKBHD\nhttp://instagram.com/MKBHD\nhttp://facebook.com/MKBHD",
+        "playlistId": "UUBJycsmduvYEL83R_U4JriQ",
+        "position": 43,
+        "publishedAt": "2026-02-28T22:55:15Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "wRaDbRjVrc4"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/wRaDbRjVrc4/default.jpg",
+            "width": 120
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/wRaDbRjVrc4/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/wRaDbRjVrc4/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/wRaDbRjVrc4/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/wRaDbRjVrc4/sddefault.jpg",
+            "width": 640
+          },
+          "uhd": {
+            "height": 2160,
+            "url": "https://i.ytimg.com/vi/wRaDbRjVrc4/uhddefault.jpg",
+            "width": 3840
+          }
+        },
+        "title": "Samsung Galaxy Buds 4 Pro Review: Better than AirPods!",
+        "videoOwnerChannelId": "UCBJycsmduvYEL83R_U4JriQ",
+        "videoOwnerChannelTitle": "Marques Brownlee"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "eGKYiPA1wio",
+        "videoPublishedAt": "2026-02-26T17:00:39Z"
+      },
+      "etag": "t5ozWfNLuWybWF22HtGB1FFH3h0",
+      "id": "VVVCSnljc21kdXZZRUw4M1JfVTRKcmlRLmVHS1lpUEExd2lv",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCBJycsmduvYEL83R_U4JriQ",
+        "channelTitle": "Marques Brownlee",
+        "description": "S26 Ultra \"horizon lock\" is impressive",
+        "playlistId": "UUBJycsmduvYEL83R_U4JriQ",
+        "position": 44,
+        "publishedAt": "2026-02-26T17:00:39Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "eGKYiPA1wio"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/eGKYiPA1wio/default.jpg",
+            "width": 120
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/eGKYiPA1wio/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/eGKYiPA1wio/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/eGKYiPA1wio/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/eGKYiPA1wio/sddefault.jpg",
+            "width": 640
+          }
+        },
+        "title": "God Tier Stabilization",
+        "videoOwnerChannelId": "UCBJycsmduvYEL83R_U4JriQ",
+        "videoOwnerChannelTitle": "Marques Brownlee"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "McE6el9mn_I",
+        "videoPublishedAt": "2026-02-25T21:38:47Z"
+      },
+      "etag": "rPCE0h0CONP1vWK4YHjUxYwneDc",
+      "id": "VVVCSnljc21kdXZZRUw4M1JfVTRKcmlRLk1jRTZlbDltbl9J",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCBJycsmduvYEL83R_U4JriQ",
+        "channelTitle": "Marques Brownlee",
+        "description": "Galaxy S26 Ultra Privacy Display feature is legitimately sweet",
+        "playlistId": "UUBJycsmduvYEL83R_U4JriQ",
+        "position": 45,
+        "publishedAt": "2026-02-25T21:38:47Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "McE6el9mn_I"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/McE6el9mn_I/default.jpg",
+            "width": 120
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/McE6el9mn_I/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/McE6el9mn_I/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/McE6el9mn_I/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/McE6el9mn_I/sddefault.jpg",
+            "width": 640
+          }
+        },
+        "title": "Samsung's Secret Screen Feature",
+        "videoOwnerChannelId": "UCBJycsmduvYEL83R_U4JriQ",
+        "videoOwnerChannelTitle": "Marques Brownlee"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "FRI78tq9Eik",
+        "videoPublishedAt": "2026-02-25T18:00:45Z"
+      },
+      "etag": "xuWlfZWwl8d5VrIqMeOo4Tlpeag",
+      "id": "VVVCSnljc21kdXZZRUw4M1JfVTRKcmlRLkZSSTc4dHE5RWlr",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCBJycsmduvYEL83R_U4JriQ",
+        "channelTitle": "Marques Brownlee",
+        "description": "Galaxy S26 Ultra has one pretty sick privacy display feature\n\nProtect your Samsung S26 with dbrand at http://dbrand.com/shop/s26-ultra\n\nThat shirt: http://MKBHD.com\n\nAffiliate Links:\nSamsung Galaxy S26 Ultra: https://geni.us/6Bh61\nSamsung Galaxy S26: https://geni.us/TZA66\n\nPlaylist of MKBHD Intro music: https://goo.gl/B3AWV5\n\n~\nhttp://twitter.com/MKBHD\nhttp://instagram.com/MKBHD\nhttp://facebook.com/MKBHD",
+        "playlistId": "UUBJycsmduvYEL83R_U4JriQ",
+        "position": 46,
+        "publishedAt": "2026-02-25T18:00:45Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "FRI78tq9Eik"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/FRI78tq9Eik/default.jpg",
+            "width": 120
+          },
+          "fhd": {
+            "height": 1080,
+            "url": "https://i.ytimg.com/vi/FRI78tq9Eik/fhddefault.jpg",
+            "width": 1920
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/FRI78tq9Eik/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/FRI78tq9Eik/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/FRI78tq9Eik/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/FRI78tq9Eik/sddefault.jpg",
+            "width": 640
+          }
+        },
+        "title": "Samsung Galaxy S26/Ultra Impressions: 1 Crazy Display Feature!",
+        "videoOwnerChannelId": "UCBJycsmduvYEL83R_U4JriQ",
+        "videoOwnerChannelTitle": "Marques Brownlee"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "iCSg_ul3G2w",
+        "videoPublishedAt": "2026-02-18T15:00:48Z"
+      },
+      "etag": "hl9dOfzc1nkxRj0pOm-DlWJhshA",
+      "id": "VVVCSnljc21kdXZZRUw4M1JfVTRKcmlRLmlDU2dfdWwzRzJ3",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCBJycsmduvYEL83R_U4JriQ",
+        "channelTitle": "Marques Brownlee",
+        "description": "The biggest difference between the Pixel 10A and 9A might just be the name.\n\nMKBHD Merch: http://MKBHD.com\n\nAffiliate Link: Google Pixel 10a - https://geni.us/pC9h\n\nPlaylist of MKBHD Intro music: https://goo.gl/B3AWV5\n\n~\nhttp://twitter.com/MKBHD\nhttp://instagram.com/MKBHD\nhttp://facebook.com/MKBHD",
+        "playlistId": "UUBJycsmduvYEL83R_U4JriQ",
+        "position": 47,
+        "publishedAt": "2026-02-18T15:00:48Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "iCSg_ul3G2w"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/iCSg_ul3G2w/default.jpg",
+            "width": 120
+          },
+          "fhd": {
+            "height": 1080,
+            "url": "https://i.ytimg.com/vi/iCSg_ul3G2w/fhddefault.jpg",
+            "width": 1920
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/iCSg_ul3G2w/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/iCSg_ul3G2w/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/iCSg_ul3G2w/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/iCSg_ul3G2w/sddefault.jpg",
+            "width": 640
+          }
+        },
+        "title": "Google Pixel 10A Impressions: (Never) Seen This Before",
+        "videoOwnerChannelId": "UCBJycsmduvYEL83R_U4JriQ",
+        "videoOwnerChannelTitle": "Marques Brownlee"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "zPAY2VxfFBk",
+        "videoPublishedAt": "2026-02-06T21:03:37Z"
+      },
+      "etag": "eqRLgFUbawWFQkIJVR24ts5wAD4",
+      "id": "VVVCSnljc21kdXZZRUw4M1JfVTRKcmlRLnpQQVkyVnhmRkJr",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCBJycsmduvYEL83R_U4JriQ",
+        "channelTitle": "Marques Brownlee",
+        "description": "Silicon carbon batteries are kinda incredible, but for some reason aren't everywhere yet...\n\nMKBHD Merch: http://MKBHD.com\n\nPlaylist of MKBHD Intro music: https://goo.gl/B3AWV5\n\n~\nhttp://twitter.com/MKBHD\nhttp://instagram.com/MKBHD\nhttp://facebook.com/MKBHD",
+        "playlistId": "UUBJycsmduvYEL83R_U4JriQ",
+        "position": 48,
+        "publishedAt": "2026-02-06T21:03:37Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "zPAY2VxfFBk"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/zPAY2VxfFBk/default.jpg",
+            "width": 120
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/zPAY2VxfFBk/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/zPAY2VxfFBk/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/zPAY2VxfFBk/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/zPAY2VxfFBk/sddefault.jpg",
+            "width": 640
+          }
+        },
+        "title": "The Problem with these Smartphone Batteries",
+        "videoOwnerChannelId": "UCBJycsmduvYEL83R_U4JriQ",
+        "videoOwnerChannelTitle": "Marques Brownlee"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "Qr4anBkL2_A",
+        "videoPublishedAt": "2026-01-30T19:34:19Z"
+      },
+      "etag": "MJzy9Xt-8Yw5S_6ezFm605IVt_k",
+      "id": "VVVCSnljc21kdXZZRUw4M1JfVTRKcmlRLlFyNGFuQmtMMl9B",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCBJycsmduvYEL83R_U4JriQ",
+        "channelTitle": "Marques Brownlee",
+        "description": "But they sure tried to make it look like one",
+        "playlistId": "UUBJycsmduvYEL83R_U4JriQ",
+        "position": 49,
+        "publishedAt": "2026-01-30T19:34:19Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "Qr4anBkL2_A"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/Qr4anBkL2_A/default.jpg",
+            "width": 120
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/Qr4anBkL2_A/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/Qr4anBkL2_A/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/Qr4anBkL2_A/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/Qr4anBkL2_A/sddefault.jpg",
+            "width": 640
+          }
+        },
+        "title": "This is NOT an iPhone",
+        "videoOwnerChannelId": "UCBJycsmduvYEL83R_U4JriQ",
+        "videoOwnerChannelTitle": "Marques Brownlee"
+      }
+    }
+  ],
+  "kind": "youtube#playlistItemListResponse",
+  "nextPageToken": "EAAaHlBUOkNESWlFRUkxTVVSRFFqTXlNVUl4TTBVMk9ESQ",
+  "pageInfo": {
+    "resultsPerPage": 50,
+    "totalResults": 1841
+  }
+}

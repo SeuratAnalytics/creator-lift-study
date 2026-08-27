@@ -1,0 +1,2726 @@
+{
+  "etag": "BPbA5TIdMgxJPtdhDQx2s9yncow",
+  "items": [
+    {
+      "contentDetails": {
+        "videoId": "tklAv8hcG9s",
+        "videoPublishedAt": "2026-08-27T18:36:12Z"
+      },
+      "etag": "2B0L9GCvWeoh2GByer9lHFssDQ4",
+      "id": "VVVYdXFTQmxIQUU2WHcteWVKQTBUdW53LnRrbEF2OGhjRzlz",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCXuqSBlHAE6Xw-yeJA0Tunw",
+        "channelTitle": "Linus Tech Tips",
+        "description": "Brandon Lee, former cam op at Linus Media Group, shares a memorable story of Linus of how he almost broke a $7,000 Sony FSR700 Camera.",
+        "playlistId": "UUXuqSBlHAE6Xw-yeJA0Tunw",
+        "position": 0,
+        "publishedAt": "2026-08-27T18:36:12Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "tklAv8hcG9s"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/tklAv8hcG9s/default.jpg",
+            "width": 120
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/tklAv8hcG9s/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/tklAv8hcG9s/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/tklAv8hcG9s/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/tklAv8hcG9s/sddefault.jpg",
+            "width": 640
+          }
+        },
+        "title": "Former LTT employee Shares a Memorable Linus Story",
+        "videoOwnerChannelId": "UCXuqSBlHAE6Xw-yeJA0Tunw",
+        "videoOwnerChannelTitle": "Linus Tech Tips"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "oeqUHEp4sYM",
+        "videoPublishedAt": "2026-08-26T17:08:24Z"
+      },
+      "etag": "5ZMFa_uwg2Kbq-BousQXTkSs3BI",
+      "id": "VVVYdXFTQmxIQUU2WHcteWVKQTBUdW53Lm9lcVVIRXA0c1lN",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCXuqSBlHAE6Xw-yeJA0Tunw",
+        "channelTitle": "Linus Tech Tips",
+        "description": "Click this link https://boot.dev/?promo=LTT and use my code LTT to get 25% off your first payment for boot.dev!\n\nIs your smart TV watching you right back? With the massive amount of encrypted traffic flying off modern displays, hiding telemetry is child\u2019s play, and simply \u2018opting-out\u2019 feels pretty naive. So what can you do if you don\u2019t want to be watched?\n\nDiscuss on the forum: https://linustechtips.com/topic/1642180-i-stopped-my-smart-tv-from-spying/\n\nCheck out our Channel Partners:\nSecretlab - Grab a TITAN Evo ergonomic gaming chair:  https://lmg.gg/secretlabltt\nPIA - Get the VPN of our choice: https://www.piavpn.com/ltt\ndbrand - Buy a \"Circuit\" series skin for your device: https://dbrand.com/pcb\n\n\u25ba SHOP LTT PRODUCTS: https://lttstore.com\n\u25ba GET EXCLUSIVE CONTENT ON FLOATPLANE: https://lmg.gg/lttfloatplane\n\u25ba DIVE DEEPER ON THE LTT LABS WEBSITE: https://lmg.gg/labs\n\u25ba SPONSORS, AFFILIATES, AND PARTNERS: https://lmg.gg/partners\n\nPurchases made through some store links may provide some compensation to Linus Media Group. Affiliate links powered in part by https://affilimate.com/?aid=ghz1izbpb\n\nLinus Sebastian is an investor in Framework Computer, Inc and HexOS by Eshtek.\n\nCHAPTERS\n---------------------------------------------------\n0:00 Intro\n1:50 What is all this?\n2:50 ACR\n4:20 A whole lot of problems\n5:51 And it only gets worse\n8:00 But what about...?\n9:44 The surefire solution...for now...\n11:10 Credits",
+        "playlistId": "UUXuqSBlHAE6Xw-yeJA0Tunw",
+        "position": 1,
+        "publishedAt": "2026-08-26T17:08:24Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "oeqUHEp4sYM"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/oeqUHEp4sYM/default.jpg",
+            "width": 120
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/oeqUHEp4sYM/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/oeqUHEp4sYM/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/oeqUHEp4sYM/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/oeqUHEp4sYM/sddefault.jpg",
+            "width": 640
+          },
+          "uhd": {
+            "height": 2160,
+            "url": "https://i.ytimg.com/vi/oeqUHEp4sYM/uhddefault.jpg",
+            "width": 3840
+          }
+        },
+        "title": "How to Stop Smart TV Spying",
+        "videoOwnerChannelId": "UCXuqSBlHAE6Xw-yeJA0Tunw",
+        "videoOwnerChannelTitle": "Linus Tech Tips"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "H4BKUbtCmp0",
+        "videoPublishedAt": "2026-08-25T17:00:27Z"
+      },
+      "etag": "HfjM4bt7nKmi0J7DXvYrIJbdsVU",
+      "id": "VVVYdXFTQmxIQUU2WHcteWVKQTBUdW53Lkg0QktVYnRDbXAw",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCXuqSBlHAE6Xw-yeJA0Tunw",
+        "channelTitle": "Linus Tech Tips",
+        "description": "Thanks to AMD for being a great partner and sponsoring this series! Check out their latest offerings at https://lmg.gg/f6PMg\n\nGo to https://bit.ly/4gx31UP to enter the sweepstakes to win an AMD RYZEN\u2122 7 9800X3D CPU and a GIGABYTE Gaming OC RADEON\u2122 RX 9070 XT GPU!\n\nIt's that time again for another $5000 ULTIMATE AMD Upgrade! This time for our writer Jordan. What do you buy for the man that D.I.Y.s everything? More to D.I.Y.?  Furniture for a proper dining room instead of a workshop? Nah to the last one, he chose a new Linux PC instead... That we have to put together so strap in!\n\nDiscuss on the forum: https://linustechtips.com/topic/1642137-how-do-you-upgrade-a-lifelong-tech-amd-5000-ultimate-tech-upgrade/\n\nCheck out the stuff from Jordan's upgrade! \n\nPC Build: \n\nAMD RYZEN 7 9800X3D: https://geni.us/iGDDB\nGIGABYTE Radeon RX 9070 XT Gaming OC GPU: https://geni.us/2fj93y\nThermalright Aqua Elite 360 V6 ARGB Black CPU Liquid Cooler: https://geni.us/wO2gXS\nGIGABYTE B850 Eagle WIFI6E AMD AM5 ATX Motherboard: https://geni.us/yZ1ynM\nCrucial Pro DDR5 RAM 32GB Kit (2x16GB) 6400MHz CL38: https://geni.us/NyeAQoM\nSamsung SSD 990 EVO Plus 1TB Gen4 NVME M.2 SSD: https://geni.us/HUsBAI\nCORSAIR RM850e (2025) ATX 3.1 850W PSU: https://geni.us/7Uo5BN\n\nCanon EOS R50 V Mirrorless Camera: https://geni.us/LxmwOWH\nCanon Stereo Microphone DME1D: https://geni.us/1Dzszq\nSmallrig R50V Camera Cage: https://geni.us/AS8E9\nBusy Bee Tools 8\" Bench Top Jointer Planer Combo BBJP8: https://geni.us/JiFo\nJackery Solar Generator 1000 v2: https://prsm2.com/y_b17fqn_\n\nCheck out our Channel Partners:\nSecretlab - Grab a TITAN Evo ergonomic gaming chair:  https://lmg.gg/secretlabltt\nPIA - Get the VPN of our choice: https://www.piavpn.com/ltt\ndbrand - Buy a \"Circuit\" series skin for your device: https://dbrand.com/pcb\n\n\u25ba SHOP LTT PRODUCTS: https://lttstore.com\n\u25ba GET EXCLUSIVE CONTENT ON FLOATPLANE: https://lmg.gg/lttfloatplane\n\u25ba DIVE DEEPER ON THE LTT LABS WEBSITE: https://lmg.gg/labs\n\u25ba SPONSORS, AFFILIATES, AND PARTNERS: https://lmg.gg/partners\n\nPurchases made through some store links may provide some compensation to Linus Media Group. Affiliate links powered in part by https://affilimate.com/?aid=ghz1izbpb\n\nLinus Sebastian is an investor in Framework Computer, Inc and HexOS by Eshtek.\n\nCHAPTERS\n---------------------------------------------------\n0:00 Intro\n1:17 Sweepstakes\n1:57 An LTT Writer's habitat\n4:25 Let's checkout the upgrade\n6:18 Planer / Jointer\n9:29 I wanna start PC Building\n11:04 Our parts selection\n12:14 What about airflow?\n14:45 Reece Update\n16:11 Back to PC Building!\n17:58 Way to go Linus\n20:33 A cromulent PSU install\n22:05 ??? More on Floatplane\n22:45 Wrapping up the build\n25:38 Cyberpunk 2077\n26:11 Jordan's JDM whip\n28:03 Star Trek vs. Star Wars\n28:58 Conclusion\n29:47 Outro",
+        "playlistId": "UUXuqSBlHAE6Xw-yeJA0Tunw",
+        "position": 2,
+        "publishedAt": "2026-08-25T17:00:27Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "H4BKUbtCmp0"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/H4BKUbtCmp0/default.jpg",
+            "width": 120
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/H4BKUbtCmp0/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/H4BKUbtCmp0/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/H4BKUbtCmp0/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/H4BKUbtCmp0/sddefault.jpg",
+            "width": 640
+          },
+          "uhd": {
+            "height": 2160,
+            "url": "https://i.ytimg.com/vi/H4BKUbtCmp0/uhddefault.jpg",
+            "width": 3840
+          }
+        },
+        "title": "How do you upgrade a lifelong Tech??? - AMD $5000 Ultimate Tech Upgrade",
+        "videoOwnerChannelId": "UCXuqSBlHAE6Xw-yeJA0Tunw",
+        "videoOwnerChannelTitle": "Linus Tech Tips"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "ZWCAXHNOIcA",
+        "videoPublishedAt": "2026-08-24T17:08:01Z"
+      },
+      "etag": "Uh8vDKG4fZHw7rPulez46r4BiJI",
+      "id": "VVVYdXFTQmxIQUU2WHcteWVKQTBUdW53LlpXQ0FYSE5PSWNB",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCXuqSBlHAE6Xw-yeJA0Tunw",
+        "channelTitle": "Linus Tech Tips",
+        "description": "Thanks to Meter for sponsoring this video! Go to https://meter.com/ltt to book a demo now!\n\nCustom water cooling has always been expensive, but high-end AIOs are getting pretty pricey too. So we used Bykski parts to build a full CPU and GPU custom loop for less than some premium AIOs. The question is, is going custom actually worth the extra hassle?\n\nDiscuss on the forum: https://linustechtips.com/topic/1642120-custom-watercooling-for-less-than-an-aio/\n\nCheck out the Bykski Water Cooling Kit: https://geni.us/L3Vnx\n\nCheck out our Channel Partners:\nSecretlab - Grab a TITAN Evo ergonomic gaming chair:  https://lmg.gg/secretlabltt\nPIA - Get the VPN of our choice: https://www.piavpn.com/ltt\ndbrand - Buy a \"Circuit\" series skin for your device: https://dbrand.com/pcb\n\n\u25ba SHOP LTT PRODUCTS: https://lttstore.com\n\u25ba GET EXCLUSIVE CONTENT ON FLOATPLANE: https://lmg.gg/lttfloatplane\n\u25ba DIVE DEEPER ON THE LTT LABS WEBSITE: https://lmg.gg/labs\n\u25ba SPONSORS, AFFILIATES, AND PARTNERS: https://lmg.gg/partners\n\nPurchases made through some store links may provide some compensation to Linus Media Group. Affiliate links powered in part by https://affilimate.com/?aid=ghz1izbpb\n\nLinus Sebastian is an investor in Framework Computer, Inc and HexOS by Eshtek.\n\nCHAPTERS\n---------------------------------------------------\n0:00 Intro\n1:50 Bykski's Pre-Configured Kit\n3:04 I Have to Build the WHOLE Computer!?\n4:20 Disassembling the GPU\n6:04 Adding the GPU Waterblock\n9:55 CPU Waterblock\n10:52 Planning the Loop\n12:55 Drill, Baby Drill!\n15:05 Hardline Bends\n17:39 Double Bend Woes\n18:17 lol alcohol\n19:08 Dealing with a Leak\n20:25 The Result\n23:53 Outro\n\nCorrection: 3:30 We used a Ryzen 7, not a Ryzen 9",
+        "playlistId": "UUXuqSBlHAE6Xw-yeJA0Tunw",
+        "position": 3,
+        "publishedAt": "2026-08-24T17:08:01Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "ZWCAXHNOIcA"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/ZWCAXHNOIcA/default.jpg",
+            "width": 120
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/ZWCAXHNOIcA/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/ZWCAXHNOIcA/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/ZWCAXHNOIcA/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/ZWCAXHNOIcA/sddefault.jpg",
+            "width": 640
+          },
+          "uhd": {
+            "height": 2160,
+            "url": "https://i.ytimg.com/vi/ZWCAXHNOIcA/uhddefault.jpg",
+            "width": 3840
+          }
+        },
+        "title": "Your Next Budget PC Upgrade is...Custom Watercooling??",
+        "videoOwnerChannelId": "UCXuqSBlHAE6Xw-yeJA0Tunw",
+        "videoOwnerChannelTitle": "Linus Tech Tips"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "DXK-F0SjC_E",
+        "videoPublishedAt": "2026-08-22T17:00:02Z"
+      },
+      "etag": "oikwaajV7O3s9X7YAoBj_VFFVwE",
+      "id": "VVVYdXFTQmxIQUU2WHcteWVKQTBUdW53LkRYSy1GMFNqQ19F",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCXuqSBlHAE6Xw-yeJA0Tunw",
+        "channelTitle": "Linus Tech Tips",
+        "description": "Secure your business with ThreatLocker today using our link: https://www.threatlocker.com/ltt and learn more about how ThreatLocker can help your business safely integrate AI agenic tools here: https://www.threatlocker.com/blog/applying-threatlocker-to-agentic-ai-tools\n\nThe AM4 platform refuses to die, spanning four generations of Zen processors. That got me thinking\u2026 Could the best upgrade you could make right now drop straight into the board that kickstarted it all back in 2017? To find out, we paired the oldest AM4 motherboard we could find with the newest AM4 CPU.\n\nDiscuss on the forum: https://linustechtips.com/topic/1642050-i-put-the-newest-cpu-in-the-oldest-motherboard/\n\nBuy these parts today!\n  AMD Ryzen 7 5800X3D Processor: https://geni.us/2zxGa\n  ASUS TUF RTX 4070 Ti OC Edition: https://prsm2.com/KLvHfXvmc\n  ASUS Prime X370-Pro Motherboard: https://prsm2.com/DvdIwo790\n  ASUS ROG Strix X570-E Motherboard: https://prsm2.com/V55hzbdU2\n\nCheck out our Channel Partners:\nSecretlab - Grab a TITAN Evo ergonomic gaming chair:  https://lmg.gg/secretlabltt\nPIA - Get the VPN of our choice: https://www.piavpn.com/ltt\ndbrand - Buy a \"Circuit\" series skin for your device: https://dbrand.com/pcb\n\n\u25ba SHOP LTT PRODUCTS: https://lttstore.com\n\u25ba GET EXCLUSIVE CONTENT ON FLOATPLANE: https://lmg.gg/lttfloatplane\n\u25ba DIVE DEEPER ON THE LTT LABS WEBSITE: https://lmg.gg/labs\n\u25ba SPONSORS, AFFILIATES, AND PARTNERS: https://lmg.gg/partners\n\nPurchases made through some store links may provide some compensation to Linus Media Group. Affiliate links powered in part by https://affilimate.com/?aid=ghz1izbpb\n\nLinus Sebastian is an investor in Framework Computer, Inc and HexOS by Eshtek.\n\nCHAPTERS\n---------------------------------------------------\n0:00 Intro\n2:19 Sponsor\n2:41 Our test systems\n3:36 AM4 Quirks (or Features?)\n5:17 Let's get testing\n7:06 Cyberpunk 2077\n8:50 CS2\n10:22 Performance Takeaway\n11:07 So why is AM4 still kicking?\n12:29 ThreatLocker\n13:40 Outro",
+        "playlistId": "UUXuqSBlHAE6Xw-yeJA0Tunw",
+        "position": 4,
+        "publishedAt": "2026-08-22T17:00:02Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "DXK-F0SjC_E"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/DXK-F0SjC_E/default.jpg",
+            "width": 120
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/DXK-F0SjC_E/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/DXK-F0SjC_E/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/DXK-F0SjC_E/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/DXK-F0SjC_E/sddefault.jpg",
+            "width": 640
+          },
+          "uhd": {
+            "height": 2160,
+            "url": "https://i.ytimg.com/vi/DXK-F0SjC_E/uhddefault.jpg",
+            "width": 3840
+          }
+        },
+        "title": "I put the NEWEST CPU in the OLDEST Motherboard",
+        "videoOwnerChannelId": "UCXuqSBlHAE6Xw-yeJA0Tunw",
+        "videoOwnerChannelTitle": "Linus Tech Tips"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "04MFcE-ntxQ",
+        "videoPublishedAt": "2026-08-21T16:51:24Z"
+      },
+      "etag": "bmhaz2Cgjk5n-Tj1cS5O5f9UrFk",
+      "id": "VVVYdXFTQmxIQUU2WHcteWVKQTBUdW53LjA0TUZjRS1udHhR",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCXuqSBlHAE6Xw-yeJA0Tunw",
+        "channelTitle": "Linus Tech Tips",
+        "description": "Zip Tie Tuning, Sammit and Luke from the WAN Show all share embarrassing and funny stories of Linus!",
+        "playlistId": "UUXuqSBlHAE6Xw-yeJA0Tunw",
+        "position": 5,
+        "publishedAt": "2026-08-21T16:51:24Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "04MFcE-ntxQ"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/04MFcE-ntxQ/default.jpg",
+            "width": 120
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/04MFcE-ntxQ/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/04MFcE-ntxQ/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/04MFcE-ntxQ/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/04MFcE-ntxQ/sddefault.jpg",
+            "width": 640
+          }
+        },
+        "title": "Creators Share Embarrassing Stories of Linus",
+        "videoOwnerChannelId": "UCXuqSBlHAE6Xw-yeJA0Tunw",
+        "videoOwnerChannelTitle": "Linus Tech Tips"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "QfCW5bXvwII",
+        "videoPublishedAt": "2026-08-20T18:10:26Z"
+      },
+      "etag": "2eXQ0DZ85Y1i4dtmL8Eyikj8Df4",
+      "id": "VVVYdXFTQmxIQUU2WHcteWVKQTBUdW53LlFmQ1c1Ylh2d0lJ",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCXuqSBlHAE6Xw-yeJA0Tunw",
+        "channelTitle": "Linus Tech Tips",
+        "description": "We pranked Linus for his 40th birthday, and rebranding Linus Media Group isn't the only thing we did...",
+        "playlistId": "UUXuqSBlHAE6Xw-yeJA0Tunw",
+        "position": 6,
+        "publishedAt": "2026-08-20T18:10:26Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "QfCW5bXvwII"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/QfCW5bXvwII/default.jpg",
+            "width": 120
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/QfCW5bXvwII/hqdefault.jpg",
+            "width": 480
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/QfCW5bXvwII/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/QfCW5bXvwII/sddefault.jpg",
+            "width": 640
+          }
+        },
+        "title": "Pranking Linus for his 40th Birthday",
+        "videoOwnerChannelId": "UCXuqSBlHAE6Xw-yeJA0Tunw",
+        "videoOwnerChannelTitle": "Linus Tech Tips"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "36oL-7C_qR4",
+        "videoPublishedAt": "2026-08-20T16:54:26Z"
+      },
+      "etag": "KPzY0iumYMjZ9cKZd8pAqAVqcN8",
+      "id": "VVVYdXFTQmxIQUU2WHcteWVKQTBUdW53LjM2b0wtN0NfcVI0",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCXuqSBlHAE6Xw-yeJA0Tunw",
+        "channelTitle": "Linus Tech Tips",
+        "description": "Thanks to MSI for sponsoring this video! Check out their Intel Gamer Days deals at https://msi.gm/SA322D11\n\nPeople are clearly wanting to try Linux or at least a bit interested in trying Linux, but how do you try Linux without completely getting rid of the current Windows Install. Dual Booting allows you to have multiple operating systems installed on your computer for many different reasons. Today we look at Luke's setup with CachyOS and Windows to see how it works and why he does it.\n\nDiscuss on the forum: https://linustechtips.com/topic/1642012-there%E2%80%99s-no-excuse-not-to-try-linux/\n\nCheck out our Channel Partners:\nSecretlab - Grab a TITAN Evo ergonomic gaming chair:  https://lmg.gg/secretlabltt\nPIA - Get the VPN of our choice: https://www.piavpn.com/ltt\ndbrand - Buy a \"Circuit\" series skin for your device: https://dbrand.com/pcb\n\n\u25ba SHOP LTT PRODUCTS: https://lttstore.com\n\u25ba GET EXCLUSIVE CONTENT ON FLOATPLANE: https://lmg.gg/lttfloatplane\n\u25ba DIVE DEEPER ON THE LTT LABS WEBSITE: https://lmg.gg/labs\n\u25ba SPONSORS, AFFILIATES, AND PARTNERS: https://lmg.gg/partners\n\nPurchases made through some store links may provide some compensation to Linus Media Group. Affiliate links powered in part by https://affilimate.com/?aid=ghz1izbpb\n\nLinus Sebastian is an investor in Framework Computer, Inc and HexOS by Eshtek.\n\nCHAPTERS\n---------------------------------------------------\n0:00 Intro\n1:45 Who Is Luke?\n2:00 How Long has he Been Dual Booting\n2:21 Why Keep Windows?\n3:40 How is it Setup\n6:47 How To Switch\n10:25 Secure Boot?\n14:02 Funny Windows Issue...\n15:50 Rebooting to CachyOS\n17:45 Outro",
+        "playlistId": "UUXuqSBlHAE6Xw-yeJA0Tunw",
+        "position": 7,
+        "publishedAt": "2026-08-20T16:54:26Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "36oL-7C_qR4"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/36oL-7C_qR4/default.jpg",
+            "width": 120
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/36oL-7C_qR4/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/36oL-7C_qR4/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/36oL-7C_qR4/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/36oL-7C_qR4/sddefault.jpg",
+            "width": 640
+          },
+          "uhd": {
+            "height": 2160,
+            "url": "https://i.ytimg.com/vi/36oL-7C_qR4/uhddefault.jpg",
+            "width": 3840
+          }
+        },
+        "title": "There\u2019s NO Excuse Not To Try Linux!",
+        "videoOwnerChannelId": "UCXuqSBlHAE6Xw-yeJA0Tunw",
+        "videoOwnerChannelTitle": "Linus Tech Tips"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "AHP423JqiLc",
+        "videoPublishedAt": "2026-08-19T17:00:11Z"
+      },
+      "etag": "ZpbPIr1gSYHdkIvFBovb8amr7bE",
+      "id": "VVVYdXFTQmxIQUU2WHcteWVKQTBUdW53LkFIUDQyM0pxaUxj",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCXuqSBlHAE6Xw-yeJA0Tunw",
+        "channelTitle": "Linus Tech Tips",
+        "description": "Wherever today takes you, go comfortably with Vessi Weekend Chelsea\u2014made for exploring, rain or shine. One pair. Countless adventures.\n\n\u2728 Grab 15% off your first pair here: https://vessi.com/ltt\n\u2022 Free shipping \u2022 30\u2011day returns \u2022 1\u2011year warranty\n\nThe nostalgia cycle has sent Guitar Hero controller prices through the roof, but you don't need to break the bank to relive the glory days. From $5 keyboard setups to $500 custom builds, we\u2019re testing every budget option to find the best way to shred. \n\nDiscuss on the forum: https://linustechtips.com/topic/1641977-5-vs-500-guitar-hero-controller/\n\nHDE Controller Adapter for PlayStation 2 Controllers, Converter Cable for PC & PS3: https://geni.us/j56JWV\nRetroCultMods V3 Wii/USB Adapter With Tilt: https://geni.us/eCrrzfz\nUSB Breakaway Cable for Xbox 360: https://geni.us/4klkbvy\nRetroCultMods Solderless Revival Kit for Guitar Hero Controllers: https://geni.us/wGpXJv\nPDP Riffmaster Wireless Guitar Controller for Xbox Series X|S, Xbox One, PC: https://geni.us/Iy8luI\nNBCP Guitar Hero Controller for PC and PS3: https://geni.us/HkFER\nCRKD Gibson Les Paul Blueberry Burst Pro Edition Guitar Controller (Multi-platform): https://geni.us/99vge\nHammer-On Guitars: https://geni.us/XQuf\n\nCheck out our Channel Partners:\nSecretlab - Grab a TITAN Evo ergonomic gaming chair:  https://lmg.gg/secretlabltt\nPIA - Get the VPN of our choice: https://www.piavpn.com/ltt\ndbrand - Buy a \"Circuit\" series skin for your device: https://dbrand.com/pcb\n\n\u25ba SHOP LTT PRODUCTS: https://lttstore.com\n\u25ba GET EXCLUSIVE CONTENT ON FLOATPLANE: https://lmg.gg/lttfloatplane\n\u25ba DIVE DEEPER ON THE LTT LABS WEBSITE: https://lmg.gg/labs\n\u25ba SPONSORS, AFFILIATES, AND PARTNERS: https://lmg.gg/partners\n\nPurchases made through some store links may provide some compensation to Linus Media Group. Affiliate links powered in part by https://affilimate.com/?aid=ghz1izbpb\n\nLinus Sebastian is an investor in Framework Computer, Inc and HexOS by Eshtek.\n\nCHAPTERS\n---------------------------------------------------\n0:00 Guitar Hero?!? In 2026?!?\n0:45 $20 and $5 Options\n3:43 Sponsor Spot and Intro\n4:09 $50ish is Great Place to start\n7:03 $100 Nostalgia Take Over\n8:00 Our Choice of Rhythm Game\n9:11 $150 Gets you something NEW!\n16:01 $250-500 Axe of the GODS!\n21:50 What should you buy?\n22:16 A Sponsor Spot Worth Watching + Outro",
+        "playlistId": "UUXuqSBlHAE6Xw-yeJA0Tunw",
+        "position": 8,
+        "publishedAt": "2026-08-19T17:00:11Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "AHP423JqiLc"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/AHP423JqiLc/default.jpg",
+            "width": 120
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/AHP423JqiLc/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/AHP423JqiLc/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/AHP423JqiLc/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/AHP423JqiLc/sddefault.jpg",
+            "width": 640
+          },
+          "uhd": {
+            "height": 2160,
+            "url": "https://i.ytimg.com/vi/AHP423JqiLc/uhddefault.jpg",
+            "width": 3840
+          }
+        },
+        "title": "$5 vs $500 Guitar Hero Controller!",
+        "videoOwnerChannelId": "UCXuqSBlHAE6Xw-yeJA0Tunw",
+        "videoOwnerChannelTitle": "Linus Tech Tips"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "vzg5cv785j4",
+        "videoPublishedAt": "2026-08-18T22:39:01Z"
+      },
+      "etag": "1CoPWXD5oRxuxF3ymPehbMfOofM",
+      "id": "VVVYdXFTQmxIQUU2WHcteWVKQTBUdW53LnZ6ZzVjdjc4NWo0",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCXuqSBlHAE6Xw-yeJA0Tunw",
+        "channelTitle": "Linus Tech Tips",
+        "description": "What are the most cost effective ways to improve my gaming experience? There's more than one...\n\nlmg.gg/nexigo",
+        "playlistId": "UUXuqSBlHAE6Xw-yeJA0Tunw",
+        "position": 9,
+        "publishedAt": "2026-08-18T22:39:01Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "vzg5cv785j4"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/vzg5cv785j4/default.jpg",
+            "width": 120
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/vzg5cv785j4/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/vzg5cv785j4/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/vzg5cv785j4/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/vzg5cv785j4/sddefault.jpg",
+            "width": 640
+          }
+        },
+        "title": "What\u2019s the Most Cost Effective Tech Upgrades",
+        "videoOwnerChannelId": "UCXuqSBlHAE6Xw-yeJA0Tunw",
+        "videoOwnerChannelTitle": "Linus Tech Tips"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "MQeJYEN_lrg",
+        "videoPublishedAt": "2026-08-17T17:16:01Z"
+      },
+      "etag": "1MJg7sdrAUsJEOpg_IqpBLZZuzY",
+      "id": "VVVYdXFTQmxIQUU2WHcteWVKQTBUdW53Lk1RZUpZRU5fbHJn",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCXuqSBlHAE6Xw-yeJA0Tunw",
+        "channelTitle": "Linus Tech Tips",
+        "description": "Thanks to Hetzner for sponsoring this video! Use code ltt20 to get $20 off Hetzner products by using our link: https://htznr.li/LTT26\n\nWe traveled to Falkenstein, Germany, to tour one of Hetzner\u2019s data centers and see how their hands-on, DIY approach helps power their infrastructure at scale. From custom-built solutions to the servers themselves, we got a behind-the-scenes look at how Hetzner does things a little differently.\n\nDiscuss on the forum: https://linustechtips.com/topic/1641785-they-let-me-build-a-real-customer-server/\n\nCheck out our Channel Partners:\nSecretlab - Grab a TITAN Evo ergonomic gaming chair:  https://lmg.gg/secretlabltt\nPIA - Get the VPN of our choice: https://www.piavpn.com/ltt\ndbrand - Buy a \"Circuit\" series skin for your device: https://dbrand.com/pcb\n\n\u25ba SHOP LTT PRODUCTS: https://lttstore.com\n\u25ba GET EXCLUSIVE CONTENT ON FLOATPLANE: https://lmg.gg/lttfloatplane\n\u25ba DIVE DEEPER ON THE LTT LABS WEBSITE: https://lmg.gg/labs\n\u25ba SPONSORS, AFFILIATES, AND PARTNERS: https://lmg.gg/partners\n\nPurchases made through some store links may provide some compensation to Linus Media Group. Affiliate links powered in part by https://affilimate.com/?aid=ghz1izbpb\n\nLinus Sebastian is an investor in Framework Computer, Inc and HexOS by Eshtek.\n\nCHAPTERS\n---------------------------------------------------\n00:00 - Intro\n01:16 - Why Falkenstein? \n01:58 - Modular building & roof design \n03:25 - Custom \"Bare Metal\" solutions\n05:35 - Consumer hardware in the data center \n06:38 - Technician workstations & repairs \n07:05 - Networking & physical private networks \n07:49 - Exploring under the Cold Aisles\n08:42 - Power backup & cooling systems \n10:58 - Linus builds a server.. the German way!\n11:58 - 3D printed shrouds\n14:40 - Self tapping screws\n15:52 - Mistakes were made\n18:07 - Final assembly\n19:32 - R&D and testing racks \n20:38 - TOP secret experimental room\n21:13 - Final thoughts",
+        "playlistId": "UUXuqSBlHAE6Xw-yeJA0Tunw",
+        "position": 10,
+        "publishedAt": "2026-08-17T17:16:01Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "MQeJYEN_lrg"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/MQeJYEN_lrg/default.jpg",
+            "width": 120
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/MQeJYEN_lrg/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/MQeJYEN_lrg/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/MQeJYEN_lrg/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/MQeJYEN_lrg/sddefault.jpg",
+            "width": 640
+          },
+          "uhd": {
+            "height": 2160,
+            "url": "https://i.ytimg.com/vi/MQeJYEN_lrg/uhddefault.jpg",
+            "width": 3840
+          }
+        },
+        "title": "This DIY Datacenter is NUTS - Hetzner Tour",
+        "videoOwnerChannelId": "UCXuqSBlHAE6Xw-yeJA0Tunw",
+        "videoOwnerChannelTitle": "Linus Tech Tips"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "ea3EvwkW_28",
+        "videoPublishedAt": "2026-08-15T17:00:34Z"
+      },
+      "etag": "t82Tqb6CzliGUZyJ4Kn9QTocaFY",
+      "id": "VVVYdXFTQmxIQUU2WHcteWVKQTBUdW53LmVhM0V2d2tXXzI4",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCXuqSBlHAE6Xw-yeJA0Tunw",
+        "channelTitle": "Linus Tech Tips",
+        "description": "Thanks to UGREEN for sponsoring this video! Check out the Nexode Pro 160W Retractable Charger and more below!\n\nUGREEN Nexode Pro 160W Retractable Charger (AMZ, Up to 20%)  https://amzn.to/4aXNCeq\nUGREEN Nexode Pro 160W Retractable Charger (DTC, Up to 20%)  https://shop.us.ugreen.com/FZ9wXc\nUGREEN Nexode Display Charger Series (AMZ US, Up to 20%)  https://amzn.to/4wMuOag\n\nBefore NVIDIA became all about AI this and AI that, they had the hearts and minds of gamers all over the world captivated by the release of what could be considered the greatest GPU of all time. The 1080 was truly ahead of its time, dominating the market in just about every way. But does it still hold up 10 years later?\n\nCheck out the LABS article! https://www.lttlabs.com/articles/2026/07/15/gtx-1080s-revisiting-legends#gtx-in-an-rtx-world\n\nDiscuss on the forum: https://linustechtips.com/topic/1641848-legends-never-die/\n\nCheck out our Channel Partners:\nSecretlab - Grab a TITAN Evo ergonomic gaming chair:  https://lmg.gg/secretlabltt\nPIA - Get the VPN of our choice: https://www.piavpn.com/ltt\ndbrand - Buy a \"Circuit\" series skin for your device: https://dbrand.com/pcb\n\n\u25ba SHOP LTT PRODUCTS: https://lttstore.com\n\u25ba GET EXCLUSIVE CONTENT ON FLOATPLANE: https://lmg.gg/lttfloatplane\n\u25ba DIVE DEEPER ON THE LTT LABS WEBSITE: https://lmg.gg/labs\n\u25ba SPONSORS, AFFILIATES, AND PARTNERS: https://lmg.gg/partners\n\nPurchases made through some store links may provide some compensation to Linus Media Group. Affiliate links powered in part by https://affilimate.com/?aid=ghz1izbpb\n\nLinus Sebastian is an investor in Framework Computer, Inc and HexOS by Eshtek.\n\nCHAPTERS\n---------------------------------------------------\n0:00 Intro\n2:52 How Viable Are They Today?\n4:27 Raytracing Required Games\n4:50 Who Cares About Those\n5:16 NVIDIA Price Shock\n6:05 Compared to Newer Cards\n7:12 Let's Talk DLSS\n7:45 What About Other Applications?\n8:53 The Used Market\n11:01 Outro",
+        "playlistId": "UUXuqSBlHAE6Xw-yeJA0Tunw",
+        "position": 11,
+        "publishedAt": "2026-08-15T17:00:34Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "ea3EvwkW_28"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/ea3EvwkW_28/default.jpg",
+            "width": 120
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/ea3EvwkW_28/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/ea3EvwkW_28/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/ea3EvwkW_28/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/ea3EvwkW_28/sddefault.jpg",
+            "width": 640
+          },
+          "uhd": {
+            "height": 2160,
+            "url": "https://i.ytimg.com/vi/ea3EvwkW_28/uhddefault.jpg",
+            "width": 3840
+          }
+        },
+        "title": "Legends Never Die",
+        "videoOwnerChannelId": "UCXuqSBlHAE6Xw-yeJA0Tunw",
+        "videoOwnerChannelTitle": "Linus Tech Tips"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "J261Rg0LTDA",
+        "videoPublishedAt": "2026-08-13T08:19:30Z"
+      },
+      "etag": "eyrMprY4XNHv6UP9YiA3NCAFB_Y",
+      "id": "VVVYdXFTQmxIQUU2WHcteWVKQTBUdW53LkoyNjFSZzBMVERB",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCXuqSBlHAE6Xw-yeJA0Tunw",
+        "channelTitle": "Linus Tech Tips",
+        "description": "Start building your website today! Visit https://squarespace.syuh.net/LTT and use offer code LTT for 10% off\n \nAt their Made By Google 2026 event, the company announced their new Pixel 11, Pixel 11 Pro, and Pixel 11 Pro Fold phones- as well as new watches, buds, and an AirTag competitor, the Google Pixel Tag. Too bad they didn't announce cheaper RAM...\n\nCheck out the Google Pixel 11 Pro: https://geni.us/2YjDA\nCheck out the Google Pixel 11 Pro Fold: https://geni.us/bsyiIuu\nGoogle Pixel Watch 5: https://geni.us/xARWTy\nCheck out the Google Pixel Tag: https://geni.us/Dr5is\n\nDiscuss on the forum: https://linustechtips.com/topic/1641792-pro-phones-are-stupid/\n\nCheck out our Channel Partners:\nSecretlab - Grab a TITAN Evo ergonomic gaming chair:  https://lmg.gg/secretlabltt\nPIA - Get the VPN of our choice: https://www.piavpn.com/ltt\ndbrand - Buy a \"Circuit\" series skin for your device: https://dbrand.com/pcb\n\n\u25ba SHOP LTT PRODUCTS: https://lttstore.com\n\u25ba GET EXCLUSIVE CONTENT ON FLOATPLANE: https://lmg.gg/lttfloatplane\n\u25ba DIVE DEEPER ON THE LTT LABS WEBSITE: https://lmg.gg/labs\n\u25ba SPONSORS, AFFILIATES, AND PARTNERS: https://lmg.gg/partners\n\nPurchases made through some store links may provide some compensation to Linus Media Group. Affiliate links powered in part by https://affilimate.com/?aid=ghz1izbpb\n\nLinus Sebastian is an investor in Framework Computer, Inc and HexOS by Eshtek.\n\nCHAPTERS\n---------------------------------------------------\n0:00 Intro\n1:40 Pixel Tag\n2:13 The Phones\n6:02 Pixel Watch 5\n6:26 Software\n8:26 New camera things\n10:53 Outro",
+        "playlistId": "UUXuqSBlHAE6Xw-yeJA0Tunw",
+        "position": 12,
+        "publishedAt": "2026-08-13T08:19:30Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "J261Rg0LTDA"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/J261Rg0LTDA/default.jpg",
+            "width": 120
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/J261Rg0LTDA/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/J261Rg0LTDA/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/J261Rg0LTDA/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/J261Rg0LTDA/sddefault.jpg",
+            "width": 640
+          },
+          "uhd": {
+            "height": 2160,
+            "url": "https://i.ytimg.com/vi/J261Rg0LTDA/uhddefault.jpg",
+            "width": 3840
+          }
+        },
+        "title": "\"Pro\" phones are stupid - Pixel 11 Announcement",
+        "videoOwnerChannelId": "UCXuqSBlHAE6Xw-yeJA0Tunw",
+        "videoOwnerChannelTitle": "Linus Tech Tips"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "ofNcSiFpDUk",
+        "videoPublishedAt": "2026-08-11T18:08:30Z"
+      },
+      "etag": "6iAm7MYxldocO965ViQc7KpCsoo",
+      "id": "VVVYdXFTQmxIQUU2WHcteWVKQTBUdW53Lm9mTmNTaUZwRFVr",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCXuqSBlHAE6Xw-yeJA0Tunw",
+        "channelTitle": "Linus Tech Tips",
+        "description": "Can you determine if this tech question is true or false under pressure?",
+        "playlistId": "UUXuqSBlHAE6Xw-yeJA0Tunw",
+        "position": 13,
+        "publishedAt": "2026-08-11T18:08:30Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "ofNcSiFpDUk"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/ofNcSiFpDUk/default.jpg",
+            "width": 120
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/ofNcSiFpDUk/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/ofNcSiFpDUk/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/ofNcSiFpDUk/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/ofNcSiFpDUk/sddefault.jpg",
+            "width": 640
+          }
+        },
+        "title": "Tech Russian Roulette with True or False Questions!",
+        "videoOwnerChannelId": "UCXuqSBlHAE6Xw-yeJA0Tunw",
+        "videoOwnerChannelTitle": "Linus Tech Tips"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "rbQtX_thQtQ",
+        "videoPublishedAt": "2026-08-11T16:56:25Z"
+      },
+      "etag": "rJO6Kokf_twSXvZk7dRhjclphsQ",
+      "id": "VVVYdXFTQmxIQUU2WHcteWVKQTBUdW53LnJiUXRYX3RoUXRR",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCXuqSBlHAE6Xw-yeJA0Tunw",
+        "channelTitle": "Linus Tech Tips",
+        "description": "Get a free 15-day trial of Odoo\u2019s all-in-one business solution and see how it can make your life easier! Check it out at https://www.odoo.com/ltt\n\nLinus and Elijah are on a mission to buy a Printer. The problem? Neither of them have bought a printer in YEARS. What Printer should they buy? Do they want Ink Jet, Ink Tank, Laser? Well the Boys head to Staples to take a look\n\nDiscuss on the forum: https://linustechtips.com/topic/1641726-i-hate-printer-shopping/\n\nCheck out the printers from the video! \nLinus' Pick: Epson EcoTank ET-2900 Wireless All-in-One Color Supertank Printer: https://geni.us/t4MdxU\nElijah's Pick: Brother Wireless HL-L2465DW Compact Monochrome Multi-Function Laser Printer: https://prsm2.com/HrR-IqBPH\n\nCheck out our Channel Partners:\nSecretlab - Grab a TITAN Evo ergonomic gaming chair:  https://lmg.gg/secretlabltt\nPIA - Get the VPN of our choice: https://www.piavpn.com/ltt\ndbrand - Buy a \"Circuit\" series skin for your device: https://dbrand.com/pcb\n\n\u25ba SHOP LTT PRODUCTS: https://lttstore.com\n\u25ba GET EXCLUSIVE CONTENT ON FLOATPLANE: https://lmg.gg/lttfloatplane\n\u25ba DIVE DEEPER ON THE LTT LABS WEBSITE: https://lmg.gg/labs\n\u25ba SPONSORS, AFFILIATES, AND PARTNERS: https://lmg.gg/partners\n\nPurchases made through some store links may provide some compensation to Linus Media Group. Affiliate links powered in part by https://affilimate.com/?aid=ghz1izbpb\n\nLinus Sebastian is an investor in Framework Computer, Inc and HexOS by Eshtek.\n\nCHAPTERS\n---------------------------------------------------\n0:00 Intro\n1:47 Going Undercover\n2:08 The Hunt Begins\n3:06 EXPENSIVE Printers\n3:43 HP Printer\n4:02 Canon Printer\n5:38 Epson Printer\n6:53 Another Isle\n8:25 Bad Joke Elijah...\n8:51 Trying to Decide...\n10:37 MORE PRINTERS\n11:15 Toner and Ink Costs\n13:39 Choice Paralysis\n14:15 What did we Pick\n16:00 Comparing Prints\n19:29 Outro",
+        "playlistId": "UUXuqSBlHAE6Xw-yeJA0Tunw",
+        "position": 14,
+        "publishedAt": "2026-08-11T16:56:25Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "rbQtX_thQtQ"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/rbQtX_thQtQ/default.jpg",
+            "width": 120
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/rbQtX_thQtQ/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/rbQtX_thQtQ/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/rbQtX_thQtQ/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/rbQtX_thQtQ/sddefault.jpg",
+            "width": 640
+          },
+          "uhd": {
+            "height": 2160,
+            "url": "https://i.ytimg.com/vi/rbQtX_thQtQ/uhddefault.jpg",
+            "width": 3840
+          }
+        },
+        "title": "It Shouldn\u2019t be this Hard to Buy A Printer\u2026",
+        "videoOwnerChannelId": "UCXuqSBlHAE6Xw-yeJA0Tunw",
+        "videoOwnerChannelTitle": "Linus Tech Tips"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "NWoT1ZVd1Lo",
+        "videoPublishedAt": "2026-08-09T17:00:02Z"
+      },
+      "etag": "VEb3-QNz1LDNZ9sanTDvBaHazbE",
+      "id": "VVVYdXFTQmxIQUU2WHcteWVKQTBUdW53Lk5Xb1QxWlZkMUxv",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCXuqSBlHAE6Xw-yeJA0Tunw",
+        "channelTitle": "Linus Tech Tips",
+        "description": "Thanks to Meter for sponsoring this video! Go to https://meter.com/ltt to book a demo now!\n\nLinus, being the Tech Tip man that he is, often fixes tech issues for the people around him. But not today! When his daughter's Samsung Galaxy Note 10 battery started swelling, he saw it as the perfect opportunity to pass on his wisdom.\n\nDiscuss on the forum: https://linustechtips.com/topic/1641653-her-phone-died-so-im-making-her-fix-it/\n\nCheck out our Channel Partners:\nSecretlab - Grab a TITAN Evo ergonomic gaming chair:  https://lmg.gg/secretlabltt\nPIA - Get the VPN of our choice: https://www.piavpn.com/ltt\ndbrand - Buy a \"Circuit\" series skin for your device: https://dbrand.com/pcb\n\n\u25ba SHOP LTT PRODUCTS: https://lttstore.com\n\u25ba GET EXCLUSIVE CONTENT ON FLOATPLANE: https://lmg.gg/lttfloatplane\n\u25ba DIVE DEEPER ON THE LTT LABS WEBSITE: https://lmg.gg/labs\n\u25ba SPONSORS, AFFILIATES, AND PARTNERS: https://lmg.gg/partners\n\nPurchases made through some store links may provide some compensation to Linus Media Group. Affiliate links powered in part by https://affilimate.com/?aid=ghz1izbpb\n\nLinus Sebastian is an investor in Framework Computer, Inc and HexOS by Eshtek.\n\nCHAPTERS\n---------------------------------------------------\n0:00 Intro\n1:40 Sooo how do we fix this?\n3:57 Removing the adhesive\n5:52 This is not Arts and Crafts\n6:24 Removing the screws\n8:00 The guide was wrong all along\n9:00 Back to tearing down the phone\n11:06 What in the world is this cable\n12:24 We can rebuild\n13:01 Will it charge?\n14:40 Lil Linus has appeared\n14:50 The bad news\n15:04 The good news\n18:06 Outro",
+        "playlistId": "UUXuqSBlHAE6Xw-yeJA0Tunw",
+        "position": 15,
+        "publishedAt": "2026-08-09T17:00:02Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "NWoT1ZVd1Lo"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/NWoT1ZVd1Lo/default.jpg",
+            "width": 120
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/NWoT1ZVd1Lo/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/NWoT1ZVd1Lo/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/NWoT1ZVd1Lo/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/NWoT1ZVd1Lo/sddefault.jpg",
+            "width": 640
+          },
+          "uhd": {
+            "height": 2160,
+            "url": "https://i.ytimg.com/vi/NWoT1ZVd1Lo/uhddefault.jpg",
+            "width": 3840
+          }
+        },
+        "title": "Her phone died, so I'm making her fix it",
+        "videoOwnerChannelId": "UCXuqSBlHAE6Xw-yeJA0Tunw",
+        "videoOwnerChannelTitle": "Linus Tech Tips"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "XiSMWonFuQQ",
+        "videoPublishedAt": "2026-08-08T17:13:04Z"
+      },
+      "etag": "mO4c8sYlKmGTD_5u9wA1Ei_jeJQ",
+      "id": "VVVYdXFTQmxIQUU2WHcteWVKQTBUdW53LlhpU01Xb25GdVFR",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCXuqSBlHAE6Xw-yeJA0Tunw",
+        "channelTitle": "Linus Tech Tips",
+        "description": "Traditional carriers leave your calls, texts, and identity exposed. Cape protects them with built-in defenses against signaling attacks, daily IMSI rotation, and privacy-first mobile service.\n\nUse code LTT and get 33% off your first 6 months: https://cape.co/LTT\n\nApp Download Links:\nApple: https://lmg.gg/CapeIOS\nGoogle: https://lmg.gg/CapeAndroid\n\nCape is also now available on the Accrescent App Store: https://accrescent.app/\n\nHot take, Windows [insert version here] is the best and Windows [insert your favorite version of windows] sucks. Hot take, I KNOW... But where does Linus rank them all? Let's find out!\n\nDiscuss on the forum: https://linustechtips.com/topic/1641622-ranking-every-version-of-windows/\n\nCheck out our Channel Partners:\nSecretlab - Grab a TITAN Evo ergonomic gaming chair:  https://lmg.gg/secretlabltt\nPIA - Get the VPN of our choice: https://www.piavpn.com/ltt\ndbrand - Buy a \"Circuit\" series skin for your device: https://dbrand.com/pcb\n\n\u25ba SHOP LTT PRODUCTS: https://lttstore.com\n\u25ba GET EXCLUSIVE CONTENT ON FLOATPLANE: https://lmg.gg/lttfloatplane\n\u25ba DIVE DEEPER ON THE LTT LABS WEBSITE: https://lmg.gg/labs\n\u25ba SPONSORS, AFFILIATES, AND PARTNERS: https://lmg.gg/partners\n\nPurchases made through some store links may provide some compensation to Linus Media Group. Affiliate links powered in part by https://affilimate.com/?aid=ghz1izbpb\n\nLinus Sebastian is an investor in Framework Computer, Inc and HexOS by Eshtek.\n\nCHAPTERS\n---------------------------------------------------\n0:00 Intro\n1:10 Windows 1 & 2\n2:30 Windows 3\n4:37 Start Me Up!\n6:53 Windows 98\n9:14 I don't want to talk about it.\n11:05 Windows XP\n14:42 Windows Vista\n17:33 Windows 7\n18:47 What do you mean you don't have a touchscreen?\n20:26 Windows 8.1\n22:12 Windows 10\n25:43 Windows 11\n28:50 Credits\n\nCorrections:\n21:04 Linus misspeaks here he should have said 'Button' not 'Menu'\n24:34 Oops, OG Edge wasn't Chromium based, that came a little later!",
+        "playlistId": "UUXuqSBlHAE6Xw-yeJA0Tunw",
+        "position": 16,
+        "publishedAt": "2026-08-08T17:13:04Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "XiSMWonFuQQ"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/XiSMWonFuQQ/default.jpg",
+            "width": 120
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/XiSMWonFuQQ/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/XiSMWonFuQQ/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/XiSMWonFuQQ/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/XiSMWonFuQQ/sddefault.jpg",
+            "width": 640
+          },
+          "uhd": {
+            "height": 2160,
+            "url": "https://i.ytimg.com/vi/XiSMWonFuQQ/uhddefault.jpg",
+            "width": 3840
+          }
+        },
+        "title": "Rating Every Version of Windows",
+        "videoOwnerChannelId": "UCXuqSBlHAE6Xw-yeJA0Tunw",
+        "videoOwnerChannelTitle": "Linus Tech Tips"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "1Z5bbuLPwX4",
+        "videoPublishedAt": "2026-08-05T22:48:26Z"
+      },
+      "etag": "DPCyEt3S2Dd6FJR2_xWasm-IEUY",
+      "id": "VVVYdXFTQmxIQUU2WHcteWVKQTBUdW53LjFaNWJidUxQd1g0",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCXuqSBlHAE6Xw-yeJA0Tunw",
+        "channelTitle": "Linus Tech Tips",
+        "description": "We bought 14 YouTuber merch items to rank them in a tier list, check out the full video to see which YouTuber merch item we like the most!\n\nhttps://youtu.be/ijUCl9w95vg?si=NPmrOHGNCCp73al6",
+        "playlistId": "UUXuqSBlHAE6Xw-yeJA0Tunw",
+        "position": 17,
+        "publishedAt": "2026-08-05T22:48:26Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "1Z5bbuLPwX4"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/1Z5bbuLPwX4/default.jpg",
+            "width": 120
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/1Z5bbuLPwX4/hqdefault.jpg",
+            "width": 480
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/1Z5bbuLPwX4/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/1Z5bbuLPwX4/sddefault.jpg",
+            "width": 640
+          }
+        },
+        "title": "YouTuber Merch Tier List",
+        "videoOwnerChannelId": "UCXuqSBlHAE6Xw-yeJA0Tunw",
+        "videoOwnerChannelTitle": "Linus Tech Tips"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "ijUCl9w95vg",
+        "videoPublishedAt": "2026-08-05T17:07:36Z"
+      },
+      "etag": "TuxMhV8Hlr-ouRDqDZI1uQJet0Y",
+      "id": "VVVYdXFTQmxIQUU2WHcteWVKQTBUdW53LmlqVUNsOXc5NXZn",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCXuqSBlHAE6Xw-yeJA0Tunw",
+        "channelTitle": "Linus Tech Tips",
+        "description": "Don\u2019t miss NexiGo\u2019s limited-time Back-to-School deals! Save an additional 5% on your order with code LTTxNexiGo using our link: https://www.nexigo.com/pages/back-to-school-2026\n\nMaking quality products is hard, but these creators have resisted the temptation of cheap, generic merch to build truly unique items. We\u2019re diving into a collection of bespoke gear from your favorite science and tech YouTubers. What gets an A on our tier list, and which one do we think is worth buying?\n\nDiscuss on the forum: https://linustechtips.com/topic/1641517-ranking-youtuber-merch-tech-science-edition/\n\nCheck out the products and stores we featured today!\nYecht - https://yetch.studio\nHacksmith - https://hacksmith.store/\nSavage Industries - https://adamsavage.com/\nCombustion, Inc. - https://combustion.inc/\nSmarter Every Day - https://www.smartereveryday.com/store\nGood Store - https://good.store/\nKofi Yeboah - https://kondorblue.com/collections/tools-grip/products/kofi-capture-cup\nPotato Jet - https://www.smallrig.com/SmallRig-x-Potato-Jet-TRIBEX-SE-Hydraulic-Tripod-5305.html?sku=5305\nGiaco Whatever - https://placedatoms.com/products/kinetic-driver?srsltid=AfmBOorY-q68guJtO6_vsXLCFRvpMC-MNDrLM6yFzAgIqY6SNphpZ_TP\n\nCheck out our Channel Partners:\nSecretlab - Grab a TITAN Evo ergonomic gaming chair:  https://lmg.gg/secretlabltt\nPIA - Get the VPN of our choice: https://www.piavpn.com/ltt\ndbrand - Buy a \"Circuit\" series skin for your device: https://dbrand.com/pcb\n\n\u25ba SHOP LTT PRODUCTS: https://lttstore.com\n\u25ba GET EXCLUSIVE CONTENT ON FLOATPLANE: https://lmg.gg/lttfloatplane\n\u25ba DIVE DEEPER ON THE LTT LABS WEBSITE: https://lmg.gg/labs\n\u25ba SPONSORS, AFFILIATES, AND PARTNERS: https://lmg.gg/partners\n\nPurchases made through some store links may provide some compensation to Linus Media Group. Affiliate links powered in part by https://affilimate.com/?aid=ghz1izbpb\n\nLinus Sebastian is an investor in Framework Computer, Inc and HexOS by Eshtek.\n\nCHAPTERS\n---------------------------------------------------\n0:00 Intro\n0:44 Sponsor Spot \n0:56 Yecht \n3:40 Hacksmith\n7:27 Adam Savage\n10:05 Combustion, Inc. and Smarter Every Day\n15:20 Kofi Yeboah\n17:10 Potato Jet\n18:55 Giaco Whatever\n19:59 Final Tier List and Discussion\n21:09 Sponsor Spot and Outro",
+        "playlistId": "UUXuqSBlHAE6Xw-yeJA0Tunw",
+        "position": 18,
+        "publishedAt": "2026-08-05T17:07:36Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "ijUCl9w95vg"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/ijUCl9w95vg/default.jpg",
+            "width": 120
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/ijUCl9w95vg/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/ijUCl9w95vg/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/ijUCl9w95vg/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/ijUCl9w95vg/sddefault.jpg",
+            "width": 640
+          },
+          "uhd": {
+            "height": 2160,
+            "url": "https://i.ytimg.com/vi/ijUCl9w95vg/uhddefault.jpg",
+            "width": 3840
+          }
+        },
+        "title": "Youtuber Products Tier List",
+        "videoOwnerChannelId": "UCXuqSBlHAE6Xw-yeJA0Tunw",
+        "videoOwnerChannelTitle": "Linus Tech Tips"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "ElhkWZdPDEc",
+        "videoPublishedAt": "2026-08-04T21:10:13Z"
+      },
+      "etag": "PyCNp_aZ1zFVPK4coIdtjv7qGvg",
+      "id": "VVVYdXFTQmxIQUU2WHcteWVKQTBUdW53LkVsaGtXWmRQREVj",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCXuqSBlHAE6Xw-yeJA0Tunw",
+        "channelTitle": "Linus Tech Tips",
+        "description": "The first person to say hi to Linus in his disguise, wins our new color of the LTT Prismagic Transparent Screwdriver, The Nuclear Screwdriver!\n\nCheck out lttstore.com for a gift and to be notified when it releases!",
+        "playlistId": "UUXuqSBlHAE6Xw-yeJA0Tunw",
+        "position": 19,
+        "publishedAt": "2026-08-04T21:10:13Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "ElhkWZdPDEc"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/ElhkWZdPDEc/default.jpg",
+            "width": 120
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/ElhkWZdPDEc/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/ElhkWZdPDEc/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/ElhkWZdPDEc/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/ElhkWZdPDEc/sddefault.jpg",
+            "width": 640
+          }
+        },
+        "title": "First Person to Say Hi Wins NEW Screwdriver",
+        "videoOwnerChannelId": "UCXuqSBlHAE6Xw-yeJA0Tunw",
+        "videoOwnerChannelTitle": "Linus Tech Tips"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "1oIyk13JwQM",
+        "videoPublishedAt": "2026-08-03T17:00:12Z"
+      },
+      "etag": "z61nBDMAolk8dKW527k8nFuaOsA",
+      "id": "VVVYdXFTQmxIQUU2WHcteWVKQTBUdW53LjFvSXlrMTNKd1FN",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCXuqSBlHAE6Xw-yeJA0Tunw",
+        "channelTitle": "Linus Tech Tips",
+        "description": "Get 20% off DeleteMe US consumer plans when you go to http://joindeleteme.com/LTT20 and use promo code LTT20 at checkout.\nDeleteMe International Plans: https://international.joindeleteme.com/\n\nGames need more RAM, but prices are abysmal. Unfortunate, I know. But before you empty your wallet for an upgrade, what if the answer is switching to the penguin side? I ran two identical test benches in real-world workloads to find out if ditching Windows is the only memory upgrade you actually need.\n\nDiscuss on the forum: https://linustechtips.com/topic/1641382-does-linux-use-less-ram/\n\nCheck out our Channel Partners:\nSecretlab - Grab a TITAN Evo ergonomic gaming chair:  https://lmg.gg/secretlabltt\nPIA - Get the VPN of our choice: https://www.piavpn.com/ltt\ndbrand - Buy a \"Circuit\" series skin for your device: https://dbrand.com/pcb\n\n\u25ba SHOP LTT PRODUCTS: https://lttstore.com\n\u25ba GET EXCLUSIVE CONTENT ON FLOATPLANE: https://lmg.gg/lttfloatplane\n\u25ba DIVE DEEPER ON THE LTT LABS WEBSITE: https://lmg.gg/labs\n\u25ba SPONSORS, AFFILIATES, AND PARTNERS: https://lmg.gg/partners\n\nPurchases made through some store links may provide some compensation to Linus Media Group. Affiliate links powered in part by https://affilimate.com/?aid=ghz1izbpb\n\nLinus Sebastian is an investor in Framework Computer, Inc and HexOS by Eshtek.\n\nCHAPTERS\n---------------------------------------------------\n0:00 Intro\n1:29 Sponsor\n1:50 Our Test\n3:27 Browsing\n4:53 Discord\n5:27 Slay the Spire 2\n6:54 Baldur's Gate 3\n9:45 Expedition 33\n11:14 Conclusion\n12:37 DeleteMe\n13:33 Outro",
+        "playlistId": "UUXuqSBlHAE6Xw-yeJA0Tunw",
+        "position": 20,
+        "publishedAt": "2026-08-03T17:00:12Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "1oIyk13JwQM"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/1oIyk13JwQM/default.jpg",
+            "width": 120
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/1oIyk13JwQM/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/1oIyk13JwQM/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/1oIyk13JwQM/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/1oIyk13JwQM/sddefault.jpg",
+            "width": 640
+          },
+          "uhd": {
+            "height": 2160,
+            "url": "https://i.ytimg.com/vi/1oIyk13JwQM/uhddefault.jpg",
+            "width": 3840
+          }
+        },
+        "title": "Does Linux use less RAM?",
+        "videoOwnerChannelId": "UCXuqSBlHAE6Xw-yeJA0Tunw",
+        "videoOwnerChannelTitle": "Linus Tech Tips"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "t6MAZW-joCo",
+        "videoPublishedAt": "2026-08-02T17:00:04Z"
+      },
+      "etag": "XudhMGNieF7FijpP4TMH4av6sSw",
+      "id": "VVVYdXFTQmxIQUU2WHcteWVKQTBUdW53LnQ2TUFaVy1qb0Nv",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCXuqSBlHAE6Xw-yeJA0Tunw",
+        "channelTitle": "Linus Tech Tips",
+        "description": "Take your network to the next level with Omada\u2019s Fusion 2.5G Gateway. Learn more using our link: https://tplinksystemsinc.pxf.io/Fusion_2.5G_Linus\n\nWith OpenAI plugging internet access into ChatGPT\u2019s tail-end, I decided to re-evaluate just how fresh Sam Altman\u2019s tech tips really are! And if they\u2019re good enough to replace me\u2026 With that in mind, I\u2019ll be following ChatGibidi every step of the way from our parts list to assembly.\n\nDiscuss on the forum: https://linustechtips.com/topic/1641357-i-followed-chatgpt%E2%80%99s-pc-build-guide-2026/\n\nCheck out the parts from the build! \n---\nCPU: AMD Ryzen 5 9600X: https://geni.us/fx2vJq\nCooler: Thermalright Peerless Assassin 120 SE: https://geni.us/voRQ7\nMotherboard: MSI PRO B650M-A WiFi Micro-ATX: https://geni.us/0BXeAaC\nMemory: Patriot Viper Elite 5 32GB DDR5 CL6000: https://geni.us/7s6Pt\nSSD: Silicon Power 1TB UD90 NVMe 4.0 Gen4 PCIe M.2: https://geni.us/a2iK\nGPU: ASRock AMD Radeon RX 7700 XT Challenger: https://geni.us/tjZT5D\nPSU: MSI MAG A750GL PCIE5 80+ Gold: https://geni.us/9pvqXsF\n\n---\n\nCheck out our Channel Partners:\nSecretlab - Grab a TITAN Evo ergonomic gaming chair:  https://lmg.gg/secretlabltt\nPIA - Get the VPN of our choice: https://www.piavpn.com/ltt\ndbrand - Buy a \"Circuit\" series skin for your device: https://dbrand.com/pcb\n\n\u25ba SHOP LTT PRODUCTS: https://lttstore.com\n\u25ba GET EXCLUSIVE CONTENT ON FLOATPLANE: https://lmg.gg/lttfloatplane\n\u25ba DIVE DEEPER ON THE LTT LABS WEBSITE: https://lmg.gg/labs\n\u25ba SPONSORS, AFFILIATES, AND PARTNERS: https://lmg.gg/partners\n\nPurchases made through some store links may provide some compensation to Linus Media Group. Affiliate links powered in part by https://affilimate.com/?aid=ghz1izbpb\n\nLinus Sebastian is an investor in Framework Computer, Inc and HexOS by Eshtek.\n\nCHAPTERS\n---------------------------------------------------\n0:00 Intro\n1:34 Prompting our build\n3:56 Sponsor\n4:15 Let's start building!\n5:47 Installing the CPU\n8:15 Installing the SSD\n10:09 Do NOT try this at home\n10:15 Installing RAM\n10:48 Reviewing our parts\n12:17 The CPU Cooler\n19:40 Prepping the Case\n22:22 The PSU\n25:05 Installing the GPU\n28:02 Ridiculous.\n29:14 Final Cabling\n32:27 We're booted!\n32:53 In-game Performance\n33:56 Conclusion\n34:12 Omada\n34:58 Outro",
+        "playlistId": "UUXuqSBlHAE6Xw-yeJA0Tunw",
+        "position": 21,
+        "publishedAt": "2026-08-02T17:00:04Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "t6MAZW-joCo"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/t6MAZW-joCo/default.jpg",
+            "width": 120
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/t6MAZW-joCo/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/t6MAZW-joCo/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/t6MAZW-joCo/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/t6MAZW-joCo/sddefault.jpg",
+            "width": 640
+          },
+          "uhd": {
+            "height": 2160,
+            "url": "https://i.ytimg.com/vi/t6MAZW-joCo/uhddefault.jpg",
+            "width": 3840
+          }
+        },
+        "title": "I Followed ChatGPT\u2019s PC Build Guide (2026)",
+        "videoOwnerChannelId": "UCXuqSBlHAE6Xw-yeJA0Tunw",
+        "videoOwnerChannelTitle": "Linus Tech Tips"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "L0ViytO-560",
+        "videoPublishedAt": "2026-07-30T17:38:23Z"
+      },
+      "etag": "Pgrb_axB3MqPwwQhhT_6DE-swYk",
+      "id": "VVVYdXFTQmxIQUU2WHcteWVKQTBUdW53LkwwVml5dE8tNTYw",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCXuqSBlHAE6Xw-yeJA0Tunw",
+        "channelTitle": "Linus Tech Tips",
+        "description": "Check the link below to get ready for TurboCool with DREO! https://bit.ly/4g45t59\n- 18% exclusive discount code on DREO website: LTT18\n- Explore DREO deals on Amazon: https://bit.ly/4fnG9ry\n\nDREO, No.1 Tower Fan Brand in the U.S. 3 Years in a Row*\n*Source: Circana, LLC, Retail Tracking Service, Tower Fans, Dollars Adjusted, Jan 2023 \u2013 Dec 2025\n\nThe Tech House really needs some tools. It\u2019s time for Linus to sort out the garage, and outfit it with everything we\u2019ll need throughout the renovation.\n\nThe 1-Hour Workbench: https://www.youtube.com/watch?v=PMJ4Lob5Q4I\n\nDiscuss on the forum: https://linustechtips.com/topic/1641305-the-tech-house-needs-a-workshop%E2%80%A6/\n\nCheck out the products from the video: \nDeWalt 20V MAX XR Brushless 4-Tool Combo Kit with 2 4Ah Batteries: https://geni.us/aBGsH\nDeWalt 20V MAX Battery XR POWERPACK\u2122 4Ah: https://geni.us/LEYASK\nDeWalt DCB104 Multi-Battery Charger: https://geni.us/KT2dMan\nDeWalt DCN680B 20V MAX* XR\u00ae 18 GA Cordless Brad Nailer: https://geni.us/e4cI6v\nDeWalt Miter Saw, 12 Inch Double Bevel Sliding Compound: https://geni.us/TKtiwx\nDeWalt 20V MAX Orbital Sander: https://geni.us/jKKr3IY\nGenie Signature Series 3155D-TSV Smart Garage Door Opener: https://geni.us/G9VTmAJ\nNewAge Products Bold Series Red 9-Piece Cabinet Set: https://geni.us/FM32tyW\nFeatherlite HD 7' 3-Way Ladder: https://geni.us/exoL3\n\nCheck out our Channel Partners:\nSecretlab - Grab a TITAN Evo ergonomic gaming chair:  https://lmg.gg/secretlabltt\nPIA - Get the VPN of our choice: https://www.piavpn.com/ltt\ndbrand - Buy a \"Circuit\" series skin for your device: https://dbrand.com/pcb\n\n\u25ba SHOP LTT PRODUCTS: https://lttstore.com\n\u25ba GET EXCLUSIVE CONTENT ON FLOATPLANE: https://lmg.gg/lttfloatplane\n\u25ba DIVE DEEPER ON THE LTT LABS WEBSITE: https://lmg.gg/labs\n\u25ba SPONSORS, AFFILIATES, AND PARTNERS: https://lmg.gg/partners\n\nPurchases made through some store links may provide some compensation to Linus Media Group. Affiliate links powered in part by https://affilimate.com/?aid=ghz1izbpb\n\nLinus Sebastian is an investor in Framework Computer, Inc and HexOS by Eshtek.\n\nCHAPTERS\n---------------------------------------------------\n0:00 Intro\n1:16 Tool Time \n1:50 Garage Door Opener ARC Begins\n6:12 Workbench Buy or DIY Plan \n6:42 Tool Unboxing \n11:27 Workbench Build Starts \n13:27 Reece Needs Adult Supervision\n15:00 Workbench Done\n16:08 Upper Cabinet Installation\n16:26 Look What Reece Made (be nice!) \n18:41 Will the garage open?\n20:50 Finished Setup\n21:14 Outro",
+        "playlistId": "UUXuqSBlHAE6Xw-yeJA0Tunw",
+        "position": 22,
+        "publishedAt": "2026-07-30T17:38:23Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "L0ViytO-560"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/L0ViytO-560/default.jpg",
+            "width": 120
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/L0ViytO-560/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/L0ViytO-560/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/L0ViytO-560/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/L0ViytO-560/sddefault.jpg",
+            "width": 640
+          },
+          "uhd": {
+            "height": 2160,
+            "url": "https://i.ytimg.com/vi/L0ViytO-560/uhddefault.jpg",
+            "width": 3840
+          }
+        },
+        "title": "The Tech House Needs a Workshop\u2026",
+        "videoOwnerChannelId": "UCXuqSBlHAE6Xw-yeJA0Tunw",
+        "videoOwnerChannelTitle": "Linus Tech Tips"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "sd4v2N7HUyk",
+        "videoPublishedAt": "2026-07-29T18:45:04Z"
+      },
+      "etag": "vS9CTx1VxtSXZn1tBTUr-6kOsVM",
+      "id": "VVVYdXFTQmxIQUU2WHcteWVKQTBUdW53LnNkNHYyTjdIVXlr",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCXuqSBlHAE6Xw-yeJA0Tunw",
+        "channelTitle": "Linus Tech Tips",
+        "description": "Don't let the weather change the plan.\nStormburst is built for unpredictable days, wet trails, and whatever the forecast throws your way. Grab 15% off here: https://vessi.com/ltt\n\u2022 Free shipping \u2022 30\u2011day returns \u2022 1\u2011year warranty\n\nLinus is no stranger to 3D printers with toolchangers, but this is something totally different. By using induction heating, the Prusa INDX uses passive tools that make it smaller and more affordable than comparable systems.\n\nGo check out The Next Layer: https://youtu.be/-i3SdKnfhgc\n\nDiscuss on the forum: https://linustechtips.com/topic/1641277-this-obsoleted-every-3d-printer-i-own/\n\nCheck out our Channel Partners:\nSecretlab - Grab a TITAN Evo ergonomic gaming chair:  https://lmg.gg/secretlabltt\nPIA - Get the VPN of our choice: https://www.piavpn.com/ltt\ndbrand - Buy a \"Circuit\" series skin for your device: https://dbrand.com/pcb\n\n\u25ba SHOP LTT PRODUCTS: https://lttstore.com\n\u25ba GET EXCLUSIVE CONTENT ON FLOATPLANE: https://lmg.gg/lttfloatplane\n\u25ba DIVE DEEPER ON THE LTT LABS WEBSITE: https://lmg.gg/labs\n\u25ba SPONSORS, AFFILIATES, AND PARTNERS: https://lmg.gg/partners\n\nPurchases made through some store links may provide some compensation to Linus Media Group. Affiliate links powered in part by https://affilimate.com/?aid=ghz1izbpb\n\nLinus Sebastian is an investor in Framework Computer, Inc and HexOS by Eshtek.\n\nModels featured in this video:\nOtto the Calibration Butterfly - https://www.printables.com/model/1761475-otto-the-calibration-butterfly\nGoldfish for 8T-INDX and 4T-ColorMix - https://www.printables.com/model/1767883-goldfish-for-8t-indx-and-4t-colormix\nColorMix Chameleon - https://www.printables.com/model/1734124-colormix-chameleon\n8colors + 4 colors INDX Benchy - https://www.printables.com/model/1767912-8colors-4-colors-indx-benchy\nTree Frog & Poison Dart Frog for INDX - https://www.printables.com/model/1767911-tree-frog-poison-dart-frog-for-indx\nLow poly heart keychain - https://www.printables.com/model/550636-low-poly-heart-keychain\nKnurled Screwdriver handle - https://www.printables.com/model/266361-knurled-screwdriver-handle\nLego Technic compatible 64 tooth gear - https://www.printables.com/model/27084-lego-technic-compatible-64-tooth-gear\nCuraCrocClip - https://www.thingiverse.com/thing:5842529\n\nCHAPTERS\n---------------------------------------------------\n0:00 Intro\n1:57 The INDX Party Trick\n2:50 How does this work?\n3:51 Who the heck is Bondtech\n4:15 Tell me how I can use it, Mr. Tech Tips\n6:45 Colour printing is getting BETTER\n7:49 Colour mix is really cool\n9:02 But wait, there's more\n11:01 It still gets better\n13:01 Outro",
+        "playlistId": "UUXuqSBlHAE6Xw-yeJA0Tunw",
+        "position": 23,
+        "publishedAt": "2026-07-29T18:45:04Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "sd4v2N7HUyk"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/sd4v2N7HUyk/default.jpg",
+            "width": 120
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/sd4v2N7HUyk/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/sd4v2N7HUyk/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/sd4v2N7HUyk/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/sd4v2N7HUyk/sddefault.jpg",
+            "width": 640
+          },
+          "uhd": {
+            "height": 2160,
+            "url": "https://i.ytimg.com/vi/sd4v2N7HUyk/uhddefault.jpg",
+            "width": 3840
+          }
+        },
+        "title": "This Obsoleted Every 3D Printer I Own",
+        "videoOwnerChannelId": "UCXuqSBlHAE6Xw-yeJA0Tunw",
+        "videoOwnerChannelTitle": "Linus Tech Tips"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "JQb9eGeclQw",
+        "videoPublishedAt": "2026-07-27T15:00:11Z"
+      },
+      "etag": "NnEl7B8sApePaYQ_W5zfkD-Hg3Y",
+      "id": "VVVYdXFTQmxIQUU2WHcteWVKQTBUdW53LkpRYjllR2VjbFF3",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCXuqSBlHAE6Xw-yeJA0Tunw",
+        "channelTitle": "Linus Tech Tips",
+        "description": "Get AppControl today and see what's slowing down your system. Download for free at: https://www.appcontrol.com/\n\nSome people think my investment in Framework means I\u2019ll go easy on them, but I actually expect them to work twice as hard. With a CNC aluminum chassis, LPCAMM2 memory, larger battery, and a 120Hz HDR touchscreen, the Framework Pro 13 fixes almost every issue from past generations.\n\nDiscuss on the forum: https://linustechtips.com/topic/1641207-i-could-cry-over-the-framework-pro-13/\n\nCheck out our Channel Partners:\nSecretlab - Grab a TITAN Evo ergonomic gaming chair:  https://lmg.gg/secretlabltt\nPIA - Get the VPN of our choice: https://www.piavpn.com/ltt\ndbrand - Buy a \"Circuit\" series skin for your device: https://dbrand.com/pcb\n\n\u25ba SHOP LTT PRODUCTS: https://lttstore.com\n\u25ba GET EXCLUSIVE CONTENT ON FLOATPLANE: https://lmg.gg/lttfloatplane\n\u25ba DIVE DEEPER ON THE LTT LABS WEBSITE: https://lmg.gg/labs\n\u25ba SPONSORS, AFFILIATES, AND PARTNERS: https://lmg.gg/partners\n\nPurchases made through some store links may provide some compensation to Linus Media Group. Affiliate links powered in part by https://affilimate.com/?aid=ghz1izbpb\n\nLinus Sebastian is an investor in Framework Computer, Inc and HexOS by Eshtek.\n\nCHAPTERS\n---------------------------------------------------\n0:00 Intro\n2:20 What's new?\n2:55 The Expansion Modules\n3:42 Fan Noise is FIXED\n4:23 The Keyboard\n5:00 A True Workhorse\n5:55 The Screen\n6:57 This Battery is Magic\n8:20 It's kinda the best laptop ever\n9:22 Well, almost\n11:26 Outro",
+        "playlistId": "UUXuqSBlHAE6Xw-yeJA0Tunw",
+        "position": 24,
+        "publishedAt": "2026-07-27T15:00:11Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "JQb9eGeclQw"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/JQb9eGeclQw/default.jpg",
+            "width": 120
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/JQb9eGeclQw/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/JQb9eGeclQw/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/JQb9eGeclQw/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/JQb9eGeclQw/sddefault.jpg",
+            "width": 640
+          },
+          "uhd": {
+            "height": 2160,
+            "url": "https://i.ytimg.com/vi/JQb9eGeclQw/uhddefault.jpg",
+            "width": 3840
+          }
+        },
+        "title": "I Could Cry Over the Framework Pro 13",
+        "videoOwnerChannelId": "UCXuqSBlHAE6Xw-yeJA0Tunw",
+        "videoOwnerChannelTitle": "Linus Tech Tips"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "GJdyoJcZsuo",
+        "videoPublishedAt": "2026-07-26T16:57:56Z"
+      },
+      "etag": "nt-u5Qk0a1RdO-rO5-YxOmsdIC0",
+      "id": "VVVYdXFTQmxIQUU2WHcteWVKQTBUdW53LkdKZHlvSmNac3Vv",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCXuqSBlHAE6Xw-yeJA0Tunw",
+        "channelTitle": "Linus Tech Tips",
+        "description": "Thanks to Omada for sponsoring James\u2019s networking upgrade! \n\nCheck out the Omada Fusion 2.5G gateway using our link: https://tplinksystemsinc.pxf.io/Fusion_2.5G_Linus\n\nSave 10% on Omada gear using the links below:\n\n- Omada 7 Pro: https://tplinksystemsinc.pxf.io/Omada_7_Pro_Linus\n- Omada 7 Pro Wall: https://tplinksystemsinc.pxf.io/Omada_7_Pro_Wall_Linus\n- Omada PoE SG2210XMP-M2: https://tplinksystemsinc.pxf.io/SG2210XMP-M2_Linus\n\nAmazon (Use code 10LINUSTECH): \n- Fusion 2.5G: https://lmg.gg/fusion\n- Omada 7 Pro: https://lmg.gg/omada7pro\n- Omada 7 Pro Wall: https://lmg.gg/omada7prowall\n- Omada PoE SG2210XMP-M2: https://lmg.gg/omadapoe\n\n*All 500 units of the Fusion Gateway promotion have been claimed.\n\nSee what\u2019s next for the Omada Fusion lineup. More exciting Omada innovations are on the way! https://www.omadanetworks.com/us/business-networking/omada/fusion-gateway/\n\nA while back, we gave James\u2019 house a baller audio setup as part of his AMD $5,000 Upgrade. This time, Omada stepped in to give his home network a much-needed overhaul with faster speeds, better coverage, and the Omada Fusion 2.5G Gateway at the heart of it all.\n\nDiscuss on the forum: https://linustechtips.com/topic/1641108-his-wifi-embarrassed-me-we-need-to-fix-it-omada-fusion-25g-gateway/\n\n#omada #fusion\n\nCheck out our Channel Partners:\nSecretlab - Grab a TITAN Evo ergonomic gaming chair:  https://lmg.gg/secretlabltt\nPIA - Get the VPN of our choice: https://www.piavpn.com/ltt\ndbrand - Buy a \"Circuit\" series skin for your device: https://dbrand.com/pcb\n\n\u25ba SHOP LTT PRODUCTS: https://lttstore.com\n\u25ba GET EXCLUSIVE CONTENT ON FLOATPLANE: https://lmg.gg/lttfloatplane\n\u25ba DIVE DEEPER ON THE LTT LABS WEBSITE: https://lmg.gg/labs\n\u25ba SPONSORS, AFFILIATES, AND PARTNERS: https://lmg.gg/partners\n\nPurchases made through some store links may provide some compensation to Linus Media Group. Affiliate links powered in part by https://affilimate.com/?aid=ghz1izbpb\n\nLinus Sebastian is an investor in Framework Computer, Inc and HexOS by Eshtek.\n\nCHAPTERS\n---------------------------------------------------\n0:00 Intro\n0:40 James\u2019 WiFi exposed\n1:09 Omada to the rescue\n2:39 Snooping around\n4:18 Omada Fusion Gateway\n4:58 Telus\u2019 diaper genie\n5:29 What is all this stuff?\n6:43 Omada PoE Switch\n7:49 All the networking\n9:21 Here's the plan\n10:35 Let the wiring begin\n12:54 Ass Hurt Wiring Solutions\n14:13 Linus climbs into the attic\n15:20 Elijah pulls through\n16:40 Omada Outdoor AP\n17:39 Adopting the access point\n18:39 Backyard speed test\n19:13 Back inside\n20:24 Ceiling surgery\n21:27 The moment of truth\n21:44 Before vs After\n22:28 Free stuff!\n22:40 Outro",
+        "playlistId": "UUXuqSBlHAE6Xw-yeJA0Tunw",
+        "position": 25,
+        "publishedAt": "2026-07-26T16:57:56Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "GJdyoJcZsuo"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/GJdyoJcZsuo/default.jpg",
+            "width": 120
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/GJdyoJcZsuo/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/GJdyoJcZsuo/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/GJdyoJcZsuo/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/GJdyoJcZsuo/sddefault.jpg",
+            "width": 640
+          },
+          "uhd": {
+            "height": 2160,
+            "url": "https://i.ytimg.com/vi/GJdyoJcZsuo/uhddefault.jpg",
+            "width": 3840
+          }
+        },
+        "title": "He Thought His Internet was OK... IT'S NOT!",
+        "videoOwnerChannelId": "UCXuqSBlHAE6Xw-yeJA0Tunw",
+        "videoOwnerChannelTitle": "Linus Tech Tips"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "CjIwXfw8ffU",
+        "videoPublishedAt": "2026-07-24T17:00:10Z"
+      },
+      "etag": "MJvrLmFOlmMHxJx5e8RleM_dQQA",
+      "id": "VVVYdXFTQmxIQUU2WHcteWVKQTBUdW53LkNqSXdYZnc4ZmZV",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCXuqSBlHAE6Xw-yeJA0Tunw",
+        "channelTitle": "Linus Tech Tips",
+        "description": "Get a free 15-day trial of Odoo\u2019s all-in-one business solution and see how it can make your life easier! Check it out at https://www.odoo.com/ltt\n\nGET YOUR SOCKS!!! https://www.lttstore.com/products/forever-socks\n\n6 years ago, I said making a sock for me wasn't going to be easy. While I wasn't wrong, here's WHY a tech channel spent over half a decade to create The Forever* sock.\n\nDiscuss on the forum: https://linustechtips.com/topic/1641096-it-took-me-6-years-to-make-the-perfect-sock/\n\nCheck out our Channel Partners:\nSecretlab - Grab a TITAN Evo ergonomic gaming chair:  https://lmg.gg/secretlabltt\nPIA - Get the VPN of our choice: https://www.piavpn.com/ltt\ndbrand - Buy a \"Circuit\" series skin for your device: https://dbrand.com/pcb\n\n\u25ba SHOP LTT PRODUCTS: https://lttstore.com\n\u25ba GET EXCLUSIVE CONTENT ON FLOATPLANE: https://lmg.gg/lttfloatplane\n\u25ba DIVE DEEPER ON THE LTT LABS WEBSITE: https://lmg.gg/labs\n\u25ba SPONSORS, AFFILIATES, AND PARTNERS: https://lmg.gg/partners\n\nPurchases made through some store links may provide some compensation to Linus Media Group. Affiliate links powered in part by https://affilimate.com/?aid=ghz1izbpb\n\nLinus Sebastian is an investor in Framework Computer, Inc and HexOS by Eshtek.\n\nCHAPTERS\n---------------------------------------------------\n0:00 Intro\n1:20 WHY Socks?\n2:27 Sponsor\n2:48 The price\n5:32 Material Girl\n7:28 Composition & Feetures\n10:31 Oodoo\n11:27 Credits",
+        "playlistId": "UUXuqSBlHAE6Xw-yeJA0Tunw",
+        "position": 26,
+        "publishedAt": "2026-07-24T17:00:10Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "CjIwXfw8ffU"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/CjIwXfw8ffU/default.jpg",
+            "width": 120
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/CjIwXfw8ffU/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/CjIwXfw8ffU/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/CjIwXfw8ffU/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/CjIwXfw8ffU/sddefault.jpg",
+            "width": 640
+          },
+          "uhd": {
+            "height": 2160,
+            "url": "https://i.ytimg.com/vi/CjIwXfw8ffU/uhddefault.jpg",
+            "width": 3840
+          }
+        },
+        "title": "It Took Me 6 Years to Make This",
+        "videoOwnerChannelId": "UCXuqSBlHAE6Xw-yeJA0Tunw",
+        "videoOwnerChannelTitle": "Linus Tech Tips"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "YLSx6-pBXOM",
+        "videoPublishedAt": "2026-07-24T16:57:18Z"
+      },
+      "etag": "S7IhuN76POweSkPMpdkWt9dX2Ew",
+      "id": "VVVYdXFTQmxIQUU2WHcteWVKQTBUdW53LllMU3g2LXBCWE9N",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCXuqSBlHAE6Xw-yeJA0Tunw",
+        "channelTitle": "Linus Tech Tips",
+        "description": "After over 20 prototypes and 6 years of revisions, it's finally here, The Forever Sock.",
+        "playlistId": "UUXuqSBlHAE6Xw-yeJA0Tunw",
+        "position": 27,
+        "publishedAt": "2026-07-24T16:57:18Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "YLSx6-pBXOM"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/YLSx6-pBXOM/default.jpg",
+            "width": 120
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/YLSx6-pBXOM/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/YLSx6-pBXOM/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/YLSx6-pBXOM/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/YLSx6-pBXOM/sddefault.jpg",
+            "width": 640
+          }
+        },
+        "title": "This Took 6 Years to Make",
+        "videoOwnerChannelId": "UCXuqSBlHAE6Xw-yeJA0Tunw",
+        "videoOwnerChannelTitle": "Linus Tech Tips"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "Hfovjw7Ts_U",
+        "videoPublishedAt": "2026-07-23T18:43:38Z"
+      },
+      "etag": "LK12_s32ldIJgKiURafxvxDNirQ",
+      "id": "VVVYdXFTQmxIQUU2WHcteWVKQTBUdW53Lkhmb3ZqdzdUc19V",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCXuqSBlHAE6Xw-yeJA0Tunw",
+        "channelTitle": "Linus Tech Tips",
+        "description": "Thanks to Tello for sponsoring this video! Check out their plans at https://tello.com/?utm_source=partner&utm_medium=cpc&utm_campaign=LTT&src=partner&mdm=cpc&cmg=LTT\n\nIt's time to push the LTT TrueSpec cable to the limit! We went to Open Sauce 2026 and offered $1,000 if our cable failed to work with any of the most demanding creations we could find.\n\nTry LTT TrueSpec Cables: https://www.lttstore.com/collections/ltt-truespec-cables\nSentry Six: https://sentry-six.com/\nCRT VR: https://github.com/alanbog/CRT-VR-Headset\nNeobotics: https://neobotics.org/\n\nDiscuss on the forum: https://linustechtips.com/topic/1641072-if-my-cable-fails-i-give-you-1000-open-sauce-2026/\n\nCheck out our Channel Partners:\nSecretlab - Grab a TITAN Evo ergonomic gaming chair:  https://lmg.gg/secretlabltt\nPIA - Get the VPN of our choice: https://www.piavpn.com/ltt\ndbrand - Buy a \"Circuit\" series skin for your device: https://dbrand.com/pcb\n\n\u25ba SHOP LTT PRODUCTS: https://lttstore.com\n\u25ba GET EXCLUSIVE CONTENT ON FLOATPLANE: https://lmg.gg/lttfloatplane\n\u25ba DIVE DEEPER ON THE LTT LABS WEBSITE: https://lmg.gg/labs\n\u25ba SPONSORS, AFFILIATES, AND PARTNERS: https://lmg.gg/partners\n\nPurchases made through some store links may provide some compensation to Linus Media Group. Affiliate links powered in part by https://affilimate.com/?aid=ghz1izbpb\n\nLinus Sebastian is an investor in Framework Computer, Inc and HexOS by Eshtek.\n\nCHAPTERS\n---------------------------------------------------\n0:00 Intro\n1:07 Sentry Six\n2:36 What about *second* LTT Cable?\n4:46 DMS Probes Linus\n7:10 Why HRTF matters\n8:18 How Linus Hears the World\n9:10 CRT VR Headset\n11:43 Framework 240W Charger\n16:14 Neobotics Autonomous RC Car",
+        "playlistId": "UUXuqSBlHAE6Xw-yeJA0Tunw",
+        "position": 28,
+        "publishedAt": "2026-07-23T18:43:38Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "Hfovjw7Ts_U"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/Hfovjw7Ts_U/default.jpg",
+            "width": 120
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/Hfovjw7Ts_U/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/Hfovjw7Ts_U/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/Hfovjw7Ts_U/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/Hfovjw7Ts_U/sddefault.jpg",
+            "width": 640
+          },
+          "uhd": {
+            "height": 2160,
+            "url": "https://i.ytimg.com/vi/Hfovjw7Ts_U/uhddefault.jpg",
+            "width": 3840
+          }
+        },
+        "title": "If My Product Fails I Give Away $1,000 - Open Sauce 2026",
+        "videoOwnerChannelId": "UCXuqSBlHAE6Xw-yeJA0Tunw",
+        "videoOwnerChannelTitle": "Linus Tech Tips"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "-_zeSKjtMEg",
+        "videoPublishedAt": "2026-07-23T18:05:19Z"
+      },
+      "etag": "dgcad69u5JBK1TTOmJv6CTGwYbs",
+      "id": "VVVYdXFTQmxIQUU2WHcteWVKQTBUdW53Li1femVTS2p0TUVn",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCXuqSBlHAE6Xw-yeJA0Tunw",
+        "channelTitle": "Linus Tech Tips",
+        "description": "There's a couple ways to tell when you should change your thermal paste and while there's no downside to changing it early, there is definitely something you should avoid touching!\n\nlmg.gg/nexigo",
+        "playlistId": "UUXuqSBlHAE6Xw-yeJA0Tunw",
+        "position": 29,
+        "publishedAt": "2026-07-23T18:05:19Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "-_zeSKjtMEg"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/-_zeSKjtMEg/default.jpg",
+            "width": 120
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/-_zeSKjtMEg/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/-_zeSKjtMEg/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/-_zeSKjtMEg/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/-_zeSKjtMEg/sddefault.jpg",
+            "width": 640
+          }
+        },
+        "title": "When Should You Change Thermal Paste?",
+        "videoOwnerChannelId": "UCXuqSBlHAE6Xw-yeJA0Tunw",
+        "videoOwnerChannelTitle": "Linus Tech Tips"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "5fXAELrljqs",
+        "videoPublishedAt": "2026-07-22T18:18:57Z"
+      },
+      "etag": "Jwe1IcVI945PhLtR9Av8l4dQGCk",
+      "id": "VVVYdXFTQmxIQUU2WHcteWVKQTBUdW53LjVmWEFFTHJsanFz",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCXuqSBlHAE6Xw-yeJA0Tunw",
+        "channelTitle": "Linus Tech Tips",
+        "description": "UGREEN NAS on Official Store: https://nas.us.ugreen.com/KyGPUL\nUGREEN NAS DXP2800 GT: https://amzn.to/44q9taz\nUGREEN NAS Series: https://amzn.to/4wsnK2u\nThanks to UGREEN for sponsoring this video! Check out their NAS DXP2800 GT and more below:\n\nWhile the Steam Machine has been out for a while now, Linus has been using it DAILY for the last several weeks and has some extra thoughts on the desktop experience that is SteamOS. Sure the gaming performance is mid on the steam machine, but when you are just using it for work, Linus believes it might be one of the best small form factor computers around!\n\nBuy the Steam Machine! - https://store.steampowered.com/hardware/steammachine\n\nDiscuss on the forum: https://linustechtips.com/topic/1641038-the-steam-machine-is-the-only-pc-i-want-to-use-now/\n\nCheck out our Channel Partners:\nSecretlab - Grab a TITAN Evo ergonomic gaming chair:  https://lmg.gg/secretlabltt\nPIA - Get the VPN of our choice: https://www.piavpn.com/ltt\ndbrand - Buy a \"Circuit\" series skin for your device: https://dbrand.com/pcb\n\n\u25ba SHOP LTT PRODUCTS: https://lttstore.com\n\u25ba GET EXCLUSIVE CONTENT ON FLOATPLANE: https://lmg.gg/lttfloatplane\n\u25ba DIVE DEEPER ON THE LTT LABS WEBSITE: https://lmg.gg/labs\n\u25ba SPONSORS, AFFILIATES, AND PARTNERS: https://lmg.gg/partners\n\nPurchases made through some store links may provide some compensation to Linus Media Group. Affiliate links powered in part by https://affilimate.com/?aid=ghz1izbpb\n\nLinus Sebastian is an investor in Framework Computer, Inc and HexOS by Eshtek.\n\nCHAPTERS\n---------------------------------------------------\n0:00 Intro\n1:42 Quick Steam Machine Recap\n2:24 SteamOS\n3:20 The Desktop\n5:15 Some Issues\n6:40 File Issues\n9:27 Community Issues\n10:33 Printers work?!\n11:25 Linux is AMAZING Now\n12:40 Conclusion\n15:12 Outro",
+        "playlistId": "UUXuqSBlHAE6Xw-yeJA0Tunw",
+        "position": 30,
+        "publishedAt": "2026-07-22T18:18:57Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "5fXAELrljqs"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/5fXAELrljqs/default.jpg",
+            "width": 120
+          },
+          "fhd": {
+            "height": 1080,
+            "url": "https://i.ytimg.com/vi/5fXAELrljqs/fhddefault.jpg",
+            "width": 1920
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/5fXAELrljqs/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/5fXAELrljqs/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/5fXAELrljqs/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/5fXAELrljqs/sddefault.jpg",
+            "width": 640
+          }
+        },
+        "title": "Valve Accidentally Made the Best Desktop PC I\u2019ve Ever Used",
+        "videoOwnerChannelId": "UCXuqSBlHAE6Xw-yeJA0Tunw",
+        "videoOwnerChannelTitle": "Linus Tech Tips"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "Ute2wSwml4o",
+        "videoPublishedAt": "2026-07-21T01:01:05Z"
+      },
+      "etag": "T_cYk0L95-dc2cTRAh2Wp9MqkP4",
+      "id": "VVVYdXFTQmxIQUU2WHcteWVKQTBUdW53LlV0ZTJ3U3dtbDRv",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCXuqSBlHAE6Xw-yeJA0Tunw",
+        "channelTitle": "Linus Tech Tips",
+        "description": "This open source Wii remote could control your entire home! Definitely one of the coolest gadgets at Open Sauce 2026.",
+        "playlistId": "UUXuqSBlHAE6Xw-yeJA0Tunw",
+        "position": 31,
+        "publishedAt": "2026-07-21T01:01:05Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "Ute2wSwml4o"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/Ute2wSwml4o/default.jpg",
+            "width": 120
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/Ute2wSwml4o/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/Ute2wSwml4o/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/Ute2wSwml4o/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/Ute2wSwml4o/sddefault.jpg",
+            "width": 640
+          }
+        },
+        "title": "The Best Wii Remote EVER!",
+        "videoOwnerChannelId": "UCXuqSBlHAE6Xw-yeJA0Tunw",
+        "videoOwnerChannelTitle": "Linus Tech Tips"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "QAA7b1Av0jM",
+        "videoPublishedAt": "2026-07-20T17:40:16Z"
+      },
+      "etag": "1SLS3K9NeEvGto45bGi5LysMJaE",
+      "id": "VVVYdXFTQmxIQUU2WHcteWVKQTBUdW53LlFBQTdiMUF2MGpN",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCXuqSBlHAE6Xw-yeJA0Tunw",
+        "channelTitle": "Linus Tech Tips",
+        "description": "Thanks to AMD for being a great partner and sponsoring this series! Check out their latest offerings at https://lmg.gg/f6PMg\n\nGo to https://bit.ly/4vodOpL to enter the sweepstakes to win one of the two brand-new PowerColor Red Devil AMD Radeon\u2122 RX 9070 XT GPU, and an AMD LED light sign!\n\nWhat does an engineer buy with $5,000 of free money? If you guessed \u2018tools and caffeine\u2019 you\u2019re on the right track, but there\u2019s so much more to see in Robert\u2019s AMD Ultimate Tech Upgrade!\n\nDiscuss on the forum: https://linustechtips.com/topic/1640953-this-upgrade-is-dangerous-amd-5000-ultimate-tech-upgrade/\n\nTech and Tools:\n\nAMD Ryzen 5 7600X 6-Core, 12-Thread Unlocked Processor: https://geni.us/4Ppp4\neufy Robot Vacuum 3-in-1 E20: https://geni.us/nzjLr\nTIG225X AC/DC TIG Welder With Pulse: https://geni.us/GBc8Ok\nESAB Sentinel A60 Welding Helmet - Havoc: https://geni.us/41N2M\nTriumph Trident 660 (2021-2025) Custom Seat Trim: https://geni.us/v9GaVJ\nGovee Neon Rope Light 2: https://geni.us/FjI09\nGovee RGBIC Floor Lamp Basic: https://geni.us/grr9X\nOrtofon Replacement Stylus OM-5e: https://geni.us/aLpN\nKobo Libra 2 eReader: https://geni.us/l8UM\nJBL Go 4 Portable Bluetooth Speaker: https://geni.us/E3rM8ML\nJONSBO D32 PRO Micro-ATX PC Case: https://geni.us/CJxZ\nEPOMAKER Galaxy100 QMK/VIA Wireless Gaming Keyboard: https://geni.us/5TGKFd\nKeychron Treasure Hunter - Cherry Profile Dye-Sub PBT Full Keycap Set: https://geni.us/G9Men\nNoctua NH-L9a-AM5, Premium Low-Profile CPU Cooler: https://geni.us/FBjQLur\nASRock A620AI WiFi Mini-ITX Motherboard: https://geni.us/OT4L02\nPatriot Viper Venom DDR5 RAM 16GB (2X8GB) 6000MT/s CL36 Memory: https://geni.us/8fTgKv3\nFractal Design Terra Jade Mini ITX Gaming Case: https://geni.us/MMB7cj7\nCORSAIR SF750 (2024) Fully Modular SFX 80+ Platinum Power Supply: https://geni.us/JXHa\n\nCoffee and Kitchen:\n\nFlair 58 Plus 2 Espresso Machine: https://geni.us/DAYQd\nNormcore Pocket Coffee Scale V3: https://geni.us/pgVL5uc\nRogue Wave ORIGAMI - Latte Bowl: https://geni.us/NsIz\nCreating Comfort Handmade Stoneware Coffee Cup Concrete: https://geni.us/rZq4zY\nCreating Comfort Rust Stoneware Coffee Cup: https://geni.us/LfBGy4I\nCreating Comfort Handmade Porcelain Coffee Mug. Iceland: https://geni.us/rkjAsC\n\nCheck out our Channel Partners:\nSecretlab - Grab a TITAN Evo ergonomic gaming chair:  https://lmg.gg/secretlabltt\nPIA - Get the VPN of our choice: https://www.piavpn.com/ltt\ndbrand - Buy a \"Circuit\" series skin for your device: https://dbrand.com/pcb\n\n\u25ba SHOP LTT PRODUCTS: https://lttstore.com\n\u25ba GET EXCLUSIVE CONTENT ON FLOATPLANE: https://lmg.gg/lttfloatplane\n\u25ba DIVE DEEPER ON THE LTT LABS WEBSITE: https://lmg.gg/labs\n\u25ba SPONSORS, AFFILIATES, AND PARTNERS: https://lmg.gg/partners\n\nPurchases made through some store links may provide some compensation to Linus Media Group. Affiliate links powered in part by https://affilimate.com/?aid=ghz1izbpb\n\nLinus Sebastian is an investor in Framework Computer, Inc and HexOS by Eshtek.\n\nCHAPTERS\n---------------------------------------------------\n0:00 Intro\n2:04 What about SECOND...\n6:25 PC Builds\n9:00 Govee Lighting\n10:10 Back to the builds!\n14:15 Linus' First Coffee\n16:10 Motorbike upgrade\n20:08 This sucks.\n20:23 To the garage!",
+        "playlistId": "UUXuqSBlHAE6Xw-yeJA0Tunw",
+        "position": 32,
+        "publishedAt": "2026-07-20T17:40:16Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "QAA7b1Av0jM"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/QAA7b1Av0jM/default.jpg",
+            "width": 120
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/QAA7b1Av0jM/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/QAA7b1Av0jM/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/QAA7b1Av0jM/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/QAA7b1Av0jM/sddefault.jpg",
+            "width": 640
+          },
+          "uhd": {
+            "height": 2160,
+            "url": "https://i.ytimg.com/vi/QAA7b1Av0jM/uhddefault.jpg",
+            "width": 3840
+          }
+        },
+        "title": "This Upgrade is Dangerous - AMD $5,000 Ultimate Tech Upgrade",
+        "videoOwnerChannelId": "UCXuqSBlHAE6Xw-yeJA0Tunw",
+        "videoOwnerChannelTitle": "Linus Tech Tips"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "zIgmgMLZrrc",
+        "videoPublishedAt": "2026-07-19T17:00:34Z"
+      },
+      "etag": "cDuBkla2XuYP4HdpAO0YbrpNFUA",
+      "id": "VVVYdXFTQmxIQUU2WHcteWVKQTBUdW53LnpJZ21nTUxacnJj",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCXuqSBlHAE6Xw-yeJA0Tunw",
+        "channelTitle": "Linus Tech Tips",
+        "description": "Thanks for Seasonic for sponsoring this video! Make sure your builds are powered reliably with a Seasonic PSU. Check out the model used in this video, the FOCUS GX-850 80+ Gold, at https://lmg.gg/gx850\n\nPrices are high, and everyone is feeling the pinch, but it\u2019s STILL possible to build a 4k Gaming PC for UNDER $2000. Join us for another classic LTT Build Guide to see what we\u2019ve picked to maximize our bang for the buck, and how everything comes together for some REAL 4K gaming.\n\nhttps://www.lttlabs.com/products/power-supplies/seasonic-focus-gx-750-atx-3-2024\n\nDiscuss on the forum: https://linustechtips.com/topic/1640893-true-4k-gaming-pc-2026-classic-ltt-build-guide/\n\nCheck out the parts from the build! \n\nIntel Core Ultra 5 250KF Plus 4.2 GHz 18-Core Processor: https://geni.us/csO5dhm\nASRock B860M Pro-A Micro ATX LGA1851 Motherboard: https://geni.us/lsjYL\nCorsair Vengeance 32GB (2x16) DDR5-6000 CL36 Memory: https://geni.us/6cqAz     \nPatriot P300 1 TB M.2-2280 PCIe 3.0 X4 NVME Solid State Drive: https://geni.us/qVF5Zd\nThermalright Assassin X120 Refined SE: https://geni.us/2OC513\nAsus PRIME OC GeForce RTX 5070 Ti 16 GB Video Card: https://geni.us/tw6mC9L\nGamdias ATHENA M4M case: https://geni.us/jqKGdQ9\n\nCheck out our Channel Partners:\nSecretlab - Grab a TITAN Evo ergonomic gaming chair:  https://lmg.gg/secretlabltt\nPIA - Get the VPN of our choice: https://www.piavpn.com/ltt\ndbrand - Buy a \"Circuit\" series skin for your device: https://dbrand.com/pcb\n\n\u25ba SHOP LTT PRODUCTS: https://lttstore.com\n\u25ba GET EXCLUSIVE CONTENT ON FLOATPLANE: https://lmg.gg/lttfloatplane\n\u25ba DIVE DEEPER ON THE LTT LABS WEBSITE: https://lmg.gg/labs\n\u25ba SPONSORS, AFFILIATES, AND PARTNERS: https://lmg.gg/partners\n\nPurchases made through some store links may provide some compensation to Linus Media Group. Affiliate links powered in part by https://affilimate.com/?aid=ghz1izbpb\n\nLinus Sebastian is an investor in Framework Computer, Inc and HexOS by Eshtek.\n\nCHAPTERS\n---------------------------------------------------\n0:00 Intro\n0:33 CPU choice\n2:00 What motherboard?\n2:26 Safety first!\n2:44 Installing the CPU\n3:30 M.2 SSD choice and installation\n4:54 What RAM?\n5:49 Shahrad's law of RAM installation\n6:25 CPU cooler\n7:41 Applying the thermal paste\n8:11 PC case\n8:39 Linus Drop Tips\n9:04 Installing the motherboard in the case\n9:47 Case and front-panel cables\n11:35 Seasonic Focus GX-850 PSU\n13:34 GPU\n15:32 First boot\n16:44 Clair Obscur: Expedition 33\n17:10 Cyberpunk 2077\n18:05 Forza Horizon 5\n19:23 Tape to Tape\n19:38 Final thoughts",
+        "playlistId": "UUXuqSBlHAE6Xw-yeJA0Tunw",
+        "position": 33,
+        "publishedAt": "2026-07-19T17:00:34Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "zIgmgMLZrrc"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/zIgmgMLZrrc/default.jpg",
+            "width": 120
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/zIgmgMLZrrc/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/zIgmgMLZrrc/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/zIgmgMLZrrc/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/zIgmgMLZrrc/sddefault.jpg",
+            "width": 640
+          },
+          "uhd": {
+            "height": 2160,
+            "url": "https://i.ytimg.com/vi/zIgmgMLZrrc/uhddefault.jpg",
+            "width": 3840
+          }
+        },
+        "title": "True 4k Gaming PC (2026) - Classic LTT Build Guide",
+        "videoOwnerChannelId": "UCXuqSBlHAE6Xw-yeJA0Tunw",
+        "videoOwnerChannelTitle": "Linus Tech Tips"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "qZ7OjpjGVGs",
+        "videoPublishedAt": "2026-07-18T16:56:52Z"
+      },
+      "etag": "txkLH5ZT0FHo2-ld9eDm5FSQaS8",
+      "id": "VVVYdXFTQmxIQUU2WHcteWVKQTBUdW53LnFaN09qcGpHVkdz",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCXuqSBlHAE6Xw-yeJA0Tunw",
+        "channelTitle": "Linus Tech Tips",
+        "description": "Thanks Wispr Flow for sponsoring this video! Check them out at https://ref.wisprflow.ai/ltt and use code LTT for a free month of Wispr Flow Pro!\n\nWith Linux becoming more and more exciting in recent years, and after seeing how many people loved LTT's coverage of the 30 day Linux Challenge it's time to switch. More and more people are switching from Windows everyday but, what Distro is the correct one? With literally THOUSANDS to choose from, we narrowed it down to about 6 which we ran benchmarks and compared some gaming performance!\n\nDiscuss on the forum: https://linustechtips.com/topic/1640845-it%E2%80%99s-time-to-commit-to-linux%E2%80%A6but-which-one/\n\nLTTLabs Article: https://www.lttlabs.com/articles/2026/04/29/we-tried-popular-linux-gaming-distros\n\nCheck out our Channel Partners:\nSecretlab - Grab a TITAN Evo ergonomic gaming chair:  https://lmg.gg/secretlabltt\nPIA - Get the VPN of our choice: https://www.piavpn.com/ltt\ndbrand - Buy a \"Circuit\" series skin for your device: https://dbrand.com/pcb\n\n\u25ba SHOP LTT PRODUCTS: https://lttstore.com\n\u25ba GET EXCLUSIVE CONTENT ON FLOATPLANE: https://lmg.gg/lttfloatplane\n\u25ba DIVE DEEPER ON THE LTT LABS WEBSITE: https://lmg.gg/labs\n\u25ba SPONSORS, AFFILIATES, AND PARTNERS: https://lmg.gg/partners\n\nPurchases made through some store links may provide some compensation to Linus Media Group. Affiliate links powered in part by https://affilimate.com/?aid=ghz1izbpb\n\nLinus Sebastian is an investor in Framework Computer, Inc and HexOS by Eshtek.\n\nCHAPTERS\n---------------------------------------------------\n0:00 Intro\n0:50 Distributions\n2:35 Which Distros we Tried\n4:12 Kernel vs Mesa\n4:55 Our TestBench\n5:10 CyberPunk Benchmarks\n5:21 Black Myth Wukong\n5:45 Doom The Dark Ages\n5:52 Forza\n6:25 Keep Updating!\n6:35 Garuda Extended Tests\n7:20 Our Recommendation\n8:04 Check out the Labs Site!\n9:30 Outro",
+        "playlistId": "UUXuqSBlHAE6Xw-yeJA0Tunw",
+        "position": 34,
+        "publishedAt": "2026-07-18T16:56:52Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "qZ7OjpjGVGs"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/qZ7OjpjGVGs/default.jpg",
+            "width": 120
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/qZ7OjpjGVGs/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/qZ7OjpjGVGs/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/qZ7OjpjGVGs/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/qZ7OjpjGVGs/sddefault.jpg",
+            "width": 640
+          },
+          "uhd": {
+            "height": 2160,
+            "url": "https://i.ytimg.com/vi/qZ7OjpjGVGs/uhddefault.jpg",
+            "width": 3840
+          }
+        },
+        "title": "It\u2019s Time to Commit to Linux\u2026But which one?",
+        "videoOwnerChannelId": "UCXuqSBlHAE6Xw-yeJA0Tunw",
+        "videoOwnerChannelTitle": "Linus Tech Tips"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "nt4eQU7MG9c",
+        "videoPublishedAt": "2026-07-16T17:00:12Z"
+      },
+      "etag": "mNWQerpDM9-DkuRMLd8p_nUCIo8",
+      "id": "VVVYdXFTQmxIQUU2WHcteWVKQTBUdW53Lm50NGVRVTdNRzlj",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCXuqSBlHAE6Xw-yeJA0Tunw",
+        "channelTitle": "Linus Tech Tips",
+        "description": "Thanks to UGREEN for sponsoring this video! Check out their NAS DXP4800 GT and more below:\n\nUGREEN NAS on Official Store: https://nas.us.ugreen.com/TEMOEI\nUGREEN NAS DXP4800 GT: https://amzn.to/4vbEmeB\nUGREEN NAS Series: https://amzn.to/3S9TAlO\n\nWe\u2019re already planning the Tech House home theater room, but we never did get around to adding any sound treatment to Linus\u2019 personal movie room at his house! Today we\u2019re finally setting him up properly with some DIY acoustic panels made of rockwool (and some optional sonopan) on the walls and ceiling. We\u2019re using the mirror trick to determine where they should go, and testing the results using Room EQ Wizard. Featuring Dan and DMS!\n\nCheck out the stuff used in the video: \n\nTYPE 1704-A-002 2-Channel CCLD Signal Conditioner: https://geni.us/fzhyPrH\nGRAS 46BE 1/4\" CCP Free-field Standard Microphone Set: https://geni.us/QZCj\nE1DA Cosmos ADCiso Hi-Precision Analog To Digital Converter: https://geni.us/2OsAM3y\n\nDiscuss on the forum: https://linustechtips.com/topic/1640802-my-biggest-home-theater-upgrade-is-not-expensive/\n\nCheck out our Channel Partners:\nSecretlab - Grab a TITAN Evo ergonomic gaming chair:  https://lmg.gg/secretlabltt\nPIA - Get the VPN of our choice: https://www.piavpn.com/ltt\ndbrand - Buy a \"Circuit\" series skin for your device: https://dbrand.com/pcb\n\n\u25ba SHOP LTT PRODUCTS: https://lttstore.com\n\u25ba GET EXCLUSIVE CONTENT ON FLOATPLANE: https://lmg.gg/lttfloatplane\n\u25ba DIVE DEEPER ON THE LTT LABS WEBSITE: https://lmg.gg/labs\n\u25ba SPONSORS, AFFILIATES, AND PARTNERS: https://lmg.gg/partners\n\nPurchases made through some store links may provide some compensation to Linus Media Group. Affiliate links powered in part by https://affilimate.com/?aid=ghz1izbpb\n\nLinus Sebastian is an investor in Framework Computer, Inc and HexOS by Eshtek.\n\nCHAPTERS\n---------------------------------------------------\n0:00 Intro\n1:51 DMS Approves! Kinda...\n5:10 Time for some action\n6:47 Don't tease me like that\n6:56 Experiencing the room before treatment\n8:35 Calibration time\n11:27 What does the graph say\n12:58 The acoustic panels\n14:48 We need Yvonne approval\n15:50 Goodbye sconce\n16:05 More room treating\n17:23 what\n17:36 The treatment is done\n19:52 Listening time\n21:23 Calibrating with Dirac\n22:17 Listening after calibrating\n24:36 Outro",
+        "playlistId": "UUXuqSBlHAE6Xw-yeJA0Tunw",
+        "position": 35,
+        "publishedAt": "2026-07-16T17:00:12Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "nt4eQU7MG9c"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/nt4eQU7MG9c/default.jpg",
+            "width": 120
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/nt4eQU7MG9c/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/nt4eQU7MG9c/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/nt4eQU7MG9c/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/nt4eQU7MG9c/sddefault.jpg",
+            "width": 640
+          },
+          "uhd": {
+            "height": 2160,
+            "url": "https://i.ytimg.com/vi/nt4eQU7MG9c/uhddefault.jpg",
+            "width": 3840
+          }
+        },
+        "title": "My biggest Home Theater Upgrade is NOT Expensive",
+        "videoOwnerChannelId": "UCXuqSBlHAE6Xw-yeJA0Tunw",
+        "videoOwnerChannelTitle": "Linus Tech Tips"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "VRpP4_lKjEc",
+        "videoPublishedAt": "2026-07-15T16:00:38Z"
+      },
+      "etag": "ms8CxxgDMPsA3bWayJJeXvFkaO0",
+      "id": "VVVYdXFTQmxIQUU2WHcteWVKQTBUdW53LlZScFA0X2xLakVj",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCXuqSBlHAE6Xw-yeJA0Tunw",
+        "channelTitle": "Linus Tech Tips",
+        "description": "The best comparison to the Steam Machine isn't the PlayStation 5 or a PC, its actually something else...",
+        "playlistId": "UUXuqSBlHAE6Xw-yeJA0Tunw",
+        "position": 36,
+        "publishedAt": "2026-07-15T16:00:38Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "VRpP4_lKjEc"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/VRpP4_lKjEc/default.jpg",
+            "width": 120
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/VRpP4_lKjEc/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/VRpP4_lKjEc/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/VRpP4_lKjEc/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/VRpP4_lKjEc/sddefault.jpg",
+            "width": 640
+          }
+        },
+        "title": "Daily Driving the Steam Machine",
+        "videoOwnerChannelId": "UCXuqSBlHAE6Xw-yeJA0Tunw",
+        "videoOwnerChannelTitle": "Linus Tech Tips"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "aAOgZ6cjrio",
+        "videoPublishedAt": "2026-07-14T17:00:11Z"
+      },
+      "etag": "Y3seb-KvPsY1f8kUUWy858sxyX0",
+      "id": "VVVYdXFTQmxIQUU2WHcteWVKQTBUdW53LmFBT2daNmNqcmlv",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCXuqSBlHAE6Xw-yeJA0Tunw",
+        "channelTitle": "Linus Tech Tips",
+        "description": "Click this link https://boot.dev/?promo=LTT and use my code LTT to get 25% off your first payment for boot.dev.\n\nWe\u2019re unboxing an absolute BEHEMOTH - the 115\u201d Sony Bravia 9 mark II. Featuring groundbreaking True RGB technology, this $31,000 display aims for professional-grade monitor quality in your home theater or living room, if you somehow live in a house built for GIANTS. We\u2019re putting it to the test to see if it\u2019s truly the most colorful display we\u2019ve ever seen. \n\nDiscuss on the forum: https://linustechtips.com/topic/1640731-the-god-king-of-tvs-sony-truergb-115%E2%80%9D/\n\nCheck out the Sony BRAVIA 9 II True RGB TV: https://prsm2.com/g3yOM9zWq\n\nCheck out our Channel Partners:\nSecretlab - Grab a TITAN Evo ergonomic gaming chair:  https://lmg.gg/secretlabltt\nPIA - Get the VPN of our choice: https://www.piavpn.com/ltt\ndbrand - Buy a \"Circuit\" series skin for your device: https://dbrand.com/pcb\n\n\u25ba SHOP LTT PRODUCTS: https://lttstore.com\n\u25ba GET EXCLUSIVE CONTENT ON FLOATPLANE: https://lmg.gg/lttfloatplane\n\u25ba DIVE DEEPER ON THE LTT LABS WEBSITE: https://lmg.gg/labs\n\u25ba SPONSORS, AFFILIATES, AND PARTNERS: https://lmg.gg/partners\n\nPurchases made through some store links may provide some compensation to Linus Media Group. Affiliate links powered in part by https://affilimate.com/?aid=ghz1izbpb\n\nLinus Sebastian is an investor in Framework Computer, Inc and HexOS by Eshtek.\n\nCHAPTERS\n---------------------------------------------------\n0:00 Intro\n1:14 Sponsor Spot\n1:27 Unboxing this Monster\n6:24 Moving it\n7:38 What is TrueRGB\n9:14 Setting it up \n14:05 How does it look?\n21:14 Sponsor Spot and Outro",
+        "playlistId": "UUXuqSBlHAE6Xw-yeJA0Tunw",
+        "position": 37,
+        "publishedAt": "2026-07-14T17:00:11Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "aAOgZ6cjrio"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/aAOgZ6cjrio/default.jpg",
+            "width": 120
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/aAOgZ6cjrio/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/aAOgZ6cjrio/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/aAOgZ6cjrio/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/aAOgZ6cjrio/sddefault.jpg",
+            "width": 640
+          },
+          "uhd": {
+            "height": 2160,
+            "url": "https://i.ytimg.com/vi/aAOgZ6cjrio/uhddefault.jpg",
+            "width": 3840
+          }
+        },
+        "title": "The GOD-KING of TVs - Sony TrueRGB 115\u201d",
+        "videoOwnerChannelId": "UCXuqSBlHAE6Xw-yeJA0Tunw",
+        "videoOwnerChannelTitle": "Linus Tech Tips"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "s9igt2i91q0",
+        "videoPublishedAt": "2026-07-13T20:27:31Z"
+      },
+      "etag": "JkoZifBz0sIbyfC2qGiYuMY1VqA",
+      "id": "VVVYdXFTQmxIQUU2WHcteWVKQTBUdW53LnM5aWd0Mmk5MXEw",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCXuqSBlHAE6Xw-yeJA0Tunw",
+        "channelTitle": "Linus Tech Tips",
+        "description": "There's lots of good options for Snapdragon laptops in 2026. We went through just about all of them so you can find the best fit for you.\n\n#snapdragonxseries #sponsoredbysnapdragon",
+        "playlistId": "UUXuqSBlHAE6Xw-yeJA0Tunw",
+        "position": 38,
+        "publishedAt": "2026-07-13T20:27:31Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "s9igt2i91q0"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/s9igt2i91q0/default.jpg",
+            "width": 120
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/s9igt2i91q0/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/s9igt2i91q0/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/s9igt2i91q0/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/s9igt2i91q0/sddefault.jpg",
+            "width": 640
+          }
+        },
+        "title": "$1000 to $4000 Laptop - Snapdragon Edition",
+        "videoOwnerChannelId": "UCXuqSBlHAE6Xw-yeJA0Tunw",
+        "videoOwnerChannelTitle": "Linus Tech Tips"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "b2vI8IjSWxY",
+        "videoPublishedAt": "2026-07-12T17:00:18Z"
+      },
+      "etag": "xCSofW0L7d-RZUZLbfcUmMb9D-c",
+      "id": "VVVYdXFTQmxIQUU2WHcteWVKQTBUdW53LmIydkk4SWpTV3hZ",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCXuqSBlHAE6Xw-yeJA0Tunw",
+        "channelTitle": "Linus Tech Tips",
+        "description": "Play War Thunder for FREE on PC, PlayStation, Xbox, and mobile using the links below! New to the game, or returning after six months? You'll get a massive bonus pack on PC and consoles packed with vehicles, boosters, and more. Claim your bonus and start playing today!\n\nPC/Console: https://playwt.link/linustechtips\nMobile: https://wtm.game/linustechtips\n\nTo no ones surprise, Google Chrome knows how to eat. What IS actually surprising is HOW much it can eat. Since the last time we tried this experiment, we've seen OS upgrades, Hardware upgrades, and even testing upgrades. The only thing left to see is how many tabs you can open with 1.5 TB of RAM. Will it be OVER 9000?! Only one way to find out!\n\nDiscuss on the forum: https://linustechtips.com/topic/1640612-how-many-tabs-with-15-tb-of-ram/\n\nHow many tabs can YOU open?: https://github.com/MichaelJohniel/chrome-tab-tester\n\nCheck out our Channel Partners:\nSecretlab - Grab a TITAN Evo ergonomic gaming chair:  https://lmg.gg/secretlabltt\nPIA - Get the VPN of our choice: https://www.piavpn.com/ltt\ndbrand - Buy a \"Circuit\" series skin for your device: https://dbrand.com/pcb\n\n\u25ba SHOP LTT PRODUCTS: https://lttstore.com\n\u25ba GET EXCLUSIVE CONTENT ON FLOATPLANE: https://lmg.gg/lttfloatplane\n\u25ba DIVE DEEPER ON THE LTT LABS WEBSITE: https://lmg.gg/labs\n\u25ba SPONSORS, AFFILIATES, AND PARTNERS: https://lmg.gg/partners\n\nPurchases made through some store links may provide some compensation to Linus Media Group. Affiliate links powered in part by https://affilimate.com/?aid=ghz1izbpb\n\nLinus Sebastian is an investor in Framework Computer, Inc and HexOS by Eshtek.\n\nCHAPTERS\n---------------------------------------------------\n0:00 Intro\n1:30 Sponsor\n1:54 Our Tab opening machine\n7:00 Let the Chrome trials begin...\n9:55 1000 Tabs.\n13:50 A new challenger approaches (LINUX)\n15:19 Apple 'Thinks Different' with RAM\n16:38 Linux's \"Everything is a File\"\n18:23 More. Tabs. MORE. TABS.\n19:53 The grand takeaway\n20:34 Oh and ZRAM...\n21:15 War Thunder\n22:22 Credits",
+        "playlistId": "UUXuqSBlHAE6Xw-yeJA0Tunw",
+        "position": 39,
+        "publishedAt": "2026-07-12T17:00:18Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "b2vI8IjSWxY"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/b2vI8IjSWxY/default.jpg",
+            "width": 120
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/b2vI8IjSWxY/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/b2vI8IjSWxY/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/b2vI8IjSWxY/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/b2vI8IjSWxY/sddefault.jpg",
+            "width": 640
+          },
+          "uhd": {
+            "height": 2160,
+            "url": "https://i.ytimg.com/vi/b2vI8IjSWxY/uhddefault.jpg",
+            "width": 3840
+          }
+        },
+        "title": "How many Tabs with 1.5 TB of RAM? Windows VS. Linux",
+        "videoOwnerChannelId": "UCXuqSBlHAE6Xw-yeJA0Tunw",
+        "videoOwnerChannelTitle": "Linus Tech Tips"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "X6Cbt3Ro6u8",
+        "videoPublishedAt": "2026-07-11T17:00:03Z"
+      },
+      "etag": "kxJ7r0k3VRehKznkzUQohRbD5gU",
+      "id": "VVVYdXFTQmxIQUU2WHcteWVKQTBUdW53Llg2Q2J0M1JvNnU4",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCXuqSBlHAE6Xw-yeJA0Tunw",
+        "channelTitle": "Linus Tech Tips",
+        "description": "Start building your website today! Visit https://squarespace.syuh.net/LTT and use offer code LTT for 10% off\n\nFilm cameras are gaining popularity- but how do you keep the benefits of digital? You can pay a pro shop to digitize your film for you but that\u2019s expensive. What about a home solution? In these videos Linus and friend of the channel Brandon Lee try out to at-home digitization devices to find out what the tradeoffs are. \n\nBig thanks to Brandon Lee for helping. Check him out at: https://www.youtube.com/@UC-WpvHaSBQEAztK6n_CupOg \n\nDiscuss on the forum: https://linustechtips.com/topic/1640632-i-needed-some-professional-help/\n\nCheck out the HP Film Scanner: https://geni.us/d25hkL8\nCheck out the HP Touch Screen Film & Slide Scanner 700: https://geni.us/HRsOpF\nCheck out the Leica M6 Camera: https://geni.us/QEN5WE\nCheck out the Leica Summicron-M 35mm f/2 ASPH. Lens: https://geni.us/zdNm9oE\n\nCheck out our Channel Partners:\nSecretlab - Grab a TITAN Evo ergonomic gaming chair:  https://lmg.gg/secretlabltt\nPIA - Get the VPN of our choice: https://www.piavpn.com/ltt\ndbrand - Buy a \"Circuit\" series skin for your device: https://dbrand.com/pcb\n\n\u25ba SHOP LTT PRODUCTS: https://lttstore.com\n\u25ba GET EXCLUSIVE CONTENT ON FLOATPLANE: https://lmg.gg/lttfloatplane\n\u25ba DIVE DEEPER ON THE LTT LABS WEBSITE: https://lmg.gg/labs\n\u25ba SPONSORS, AFFILIATES, AND PARTNERS: https://lmg.gg/partners\n\nPurchases made through some store links may provide some compensation to Linus Media Group. Affiliate links powered in part by https://affilimate.com/?aid=ghz1izbpb\n\nLinus Sebastian is an investor in Framework Computer, Inc and HexOS by Eshtek.\n\nCHAPTERS\n---------------------------------------------------\n0:00 Intro\n1:48 Developing film is EXPENSIVE\n3:08 Scanner at home\n4:48 Why is film trendy?\n7:17 Finally, scanned photos\n8:10 Using the HP Scanner\n11:06 Comparing scanned photos\n13:00 Results from the professional lab\n14:08 Young Linus incoming\n15:35 Who is this for?\n17:53 Outro",
+        "playlistId": "UUXuqSBlHAE6Xw-yeJA0Tunw",
+        "position": 40,
+        "publishedAt": "2026-07-11T17:00:03Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "X6Cbt3Ro6u8"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/X6Cbt3Ro6u8/default.jpg",
+            "width": 120
+          },
+          "fhd": {
+            "height": 1080,
+            "url": "https://i.ytimg.com/vi/X6Cbt3Ro6u8/fhddefault.jpg",
+            "width": 1920
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/X6Cbt3Ro6u8/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/X6Cbt3Ro6u8/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/X6Cbt3Ro6u8/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/X6Cbt3Ro6u8/sddefault.jpg",
+            "width": 640
+          }
+        },
+        "title": "I Needed Some Professional Help - Film Scanning with Brandon Lee",
+        "videoOwnerChannelId": "UCXuqSBlHAE6Xw-yeJA0Tunw",
+        "videoOwnerChannelTitle": "Linus Tech Tips"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "Nd-8lUUmMjA",
+        "videoPublishedAt": "2026-07-09T21:30:38Z"
+      },
+      "etag": "QKM4ysSYYKi_FDeRQKbUiRRDrKg",
+      "id": "VVVYdXFTQmxIQUU2WHcteWVKQTBUdW53Lk5kLThsVVVtTWpB",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCXuqSBlHAE6Xw-yeJA0Tunw",
+        "channelTitle": "Linus Tech Tips",
+        "description": "There's been a lot of speculation around the Trump Mobile T1 phone, but are any of the rumors true? lets find out!",
+        "playlistId": "UUXuqSBlHAE6Xw-yeJA0Tunw",
+        "position": 41,
+        "publishedAt": "2026-07-09T21:30:38Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "Nd-8lUUmMjA"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/Nd-8lUUmMjA/default.jpg",
+            "width": 120
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/Nd-8lUUmMjA/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/Nd-8lUUmMjA/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/Nd-8lUUmMjA/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/Nd-8lUUmMjA/sddefault.jpg",
+            "width": 640
+          }
+        },
+        "title": "We Got The Trump Phone!",
+        "videoOwnerChannelId": "UCXuqSBlHAE6Xw-yeJA0Tunw",
+        "videoOwnerChannelTitle": "Linus Tech Tips"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "5xN7ndof4Xc",
+        "videoPublishedAt": "2026-07-09T17:00:26Z"
+      },
+      "etag": "Jas5h17Sles-r5KqO-pGRlKzPIw",
+      "id": "VVVYdXFTQmxIQUU2WHcteWVKQTBUdW53LjV4TjduZG9mNFhj",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCXuqSBlHAE6Xw-yeJA0Tunw",
+        "channelTitle": "Linus Tech Tips",
+        "description": "Secure your business with ThreatLocker today using our link: https://www.threatlocker.com/ltt and learn more about how ThreatLocker can help your business safely integrate AI agenic tools here: https://www.threatlocker.com/blog/applying-threatlocker-to-agentic-ai-tools\n\nWith over 10,000 units sold in a month, the Insignia 55\" 4K Fire TV is dominating Amazon. At just $200, is it truly a no-brainer deal, or are there hidden catches you should know about? We tested this budget display to see if it\u2019s worth your hard-earned money. \n\nDiscuss on the forum: https://linustechtips.com/topic/1640561-why-is-everyone-buying-this-200-tv/\n\nCheck out the TV on Amazon: https://geni.us/VjwZ\n\nCheck out our Channel Partners:\nSecretlab - Grab a TITAN Evo ergonomic gaming chair:  https://lmg.gg/secretlabltt\nPIA - Get the VPN of our choice: https://www.piavpn.com/ltt\ndbrand - Buy a \"Circuit\" series skin for your device: https://dbrand.com/pcb\n\n\u25ba SHOP LTT PRODUCTS: https://lttstore.com\n\u25ba GET EXCLUSIVE CONTENT ON FLOATPLANE: https://lmg.gg/lttfloatplane\n\u25ba DIVE DEEPER ON THE LTT LABS WEBSITE: https://lmg.gg/labs\n\u25ba SPONSORS, AFFILIATES, AND PARTNERS: https://lmg.gg/partners\n\nPurchases made through some store links may provide some compensation to Linus Media Group. Affiliate links powered in part by https://affilimate.com/?aid=ghz1izbpb\n\nLinus Sebastian is an investor in Framework Computer, Inc and HexOS by Eshtek.\n\nCHAPTERS\n---------------------------------------------------\n0:00 What is this TV?\n1:17 Sponsor Spot and Intro\n1:41 Unboxing the TV\n5:55 Setting up and Navigating the OS\n8:15 How does it look?\n12:15 Gaming\n12:42 Sponsor Spot and Outro",
+        "playlistId": "UUXuqSBlHAE6Xw-yeJA0Tunw",
+        "position": 42,
+        "publishedAt": "2026-07-09T17:00:26Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "5xN7ndof4Xc"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/5xN7ndof4Xc/default.jpg",
+            "width": 120
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/5xN7ndof4Xc/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/5xN7ndof4Xc/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/5xN7ndof4Xc/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/5xN7ndof4Xc/sddefault.jpg",
+            "width": 640
+          },
+          "uhd": {
+            "height": 2160,
+            "url": "https://i.ytimg.com/vi/5xN7ndof4Xc/uhddefault.jpg",
+            "width": 3840
+          }
+        },
+        "title": "Why Is Everyone Buying This $200 TV?",
+        "videoOwnerChannelId": "UCXuqSBlHAE6Xw-yeJA0Tunw",
+        "videoOwnerChannelTitle": "Linus Tech Tips"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "Z1zDUDvOezo",
+        "videoPublishedAt": "2026-07-08T16:54:02Z"
+      },
+      "etag": "lfGeU0YEYOplBRsdOGkW6MBcT4w",
+      "id": "VVVYdXFTQmxIQUU2WHcteWVKQTBUdW53LloxekRVRHZPZXpv",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCXuqSBlHAE6Xw-yeJA0Tunw",
+        "channelTitle": "Linus Tech Tips",
+        "description": "Thanks to Meter for sponsoring this video! Go to https://meter.com/ltt to book a demo now!\n\nRacing sims are the best way to experience a racing game. Whether its the sound or the motion experience you get. But OSHCut took this a step further and created a Racing Sim that THROWS the user around while staying to true to the experience that you really feel like your driving in a canyon. \n\nCheck out OSH Cut! https://www.oshcut.com/\nHuge Thank you to them for coming all the way to BC to show us the Sim Rig!\n\nDiscuss on the forum: https://linustechtips.com/topic/1640535-this-amazing-gaming-chair-makes-me-sick/\n\nCheck out our Channel Partners:\nSecretlab - Grab a TITAN Evo ergonomic gaming chair:  https://lmg.gg/secretlabltt\nPIA - Get the VPN of our choice: https://www.piavpn.com/ltt\ndbrand - Buy a \"Circuit\" series skin for your device: https://dbrand.com/pcb\n\n\u25ba SHOP LTT PRODUCTS: https://lttstore.com\n\u25ba GET EXCLUSIVE CONTENT ON FLOATPLANE: https://lmg.gg/lttfloatplane\n\u25ba DIVE DEEPER ON THE LTT LABS WEBSITE: https://lmg.gg/labs\n\u25ba SPONSORS, AFFILIATES, AND PARTNERS: https://lmg.gg/partners\n\nPurchases made through some store links may provide some compensation to Linus Media Group. Affiliate links powered in part by https://affilimate.com/?aid=ghz1izbpb\n\nLinus Sebastian is an investor in Framework Computer, Inc and HexOS by Eshtek.\n\nCHAPTERS\n---------------------------------------------------\n0:00 Intro\n1:45 The Machine\n4:43 Broken Belt\n7:24 Who is OSHCut\n8:40 Forza Time\n10:50 RC Car\n15:12 Outro",
+        "playlistId": "UUXuqSBlHAE6Xw-yeJA0Tunw",
+        "position": 43,
+        "publishedAt": "2026-07-08T16:54:02Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "Z1zDUDvOezo"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/Z1zDUDvOezo/default.jpg",
+            "width": 120
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/Z1zDUDvOezo/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/Z1zDUDvOezo/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/Z1zDUDvOezo/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/Z1zDUDvOezo/sddefault.jpg",
+            "width": 640
+          },
+          "uhd": {
+            "height": 2160,
+            "url": "https://i.ytimg.com/vi/Z1zDUDvOezo/uhddefault.jpg",
+            "width": 3840
+          }
+        },
+        "title": "I IMMEDIATELY Broke this Hyper-Realistic Gaming Sim",
+        "videoOwnerChannelId": "UCXuqSBlHAE6Xw-yeJA0Tunw",
+        "videoOwnerChannelTitle": "Linus Tech Tips"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "m0F9Ar35WrA",
+        "videoPublishedAt": "2026-07-06T17:45:47Z"
+      },
+      "etag": "5arJ9pK2gYqtlxHpAGmGeHxjCes",
+      "id": "VVVYdXFTQmxIQUU2WHcteWVKQTBUdW53Lm0wRjlBcjM1V3JB",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCXuqSBlHAE6Xw-yeJA0Tunw",
+        "channelTitle": "Linus Tech Tips",
+        "description": "How long can we last against a man-made wave?",
+        "playlistId": "UUXuqSBlHAE6Xw-yeJA0Tunw",
+        "position": 44,
+        "publishedAt": "2026-07-06T17:45:47Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "m0F9Ar35WrA"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/m0F9Ar35WrA/default.jpg",
+            "width": 120
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/m0F9Ar35WrA/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/m0F9Ar35WrA/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/m0F9Ar35WrA/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/m0F9Ar35WrA/sddefault.jpg",
+            "width": 640
+          }
+        },
+        "title": "Swimming Against Man-Made Waves",
+        "videoOwnerChannelId": "UCXuqSBlHAE6Xw-yeJA0Tunw",
+        "videoOwnerChannelTitle": "Linus Tech Tips"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "S82W3hWDvZA",
+        "videoPublishedAt": "2026-07-06T16:53:00Z"
+      },
+      "etag": "cIuginMB_kaS5hIpJaU-OhQ9uEg",
+      "id": "VVVYdXFTQmxIQUU2WHcteWVKQTBUdW53LlM4MlczaFdEdlpB",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCXuqSBlHAE6Xw-yeJA0Tunw",
+        "channelTitle": "Linus Tech Tips",
+        "description": "Get a 15% discount on Saily eSIM data plans! Download the Saily app and use code LTT at checkout. Or go to https://saily.com/ltt\n\nLinus Media Group has relied on SD cards for over a decade when it comes to their video production pipeline. And while there are many advantages to them, they are also a ticking time bomb and could fail at any moment! Which is Why Glenn, Linus, and Adam took control to upgrade the ingest stations and swap these out for a newer form factor!\n\nDiscuss on the forum: https://linustechtips.com/topic/1640470-my-sd-cards-are-a-ticking-time-bomb/\n\nCheck out the products mentioned in the video:\nThanks to Fs.com for the fiber transceivers and fiber patch panels!\nhttps://www.fs.com/ca/products/144193.html\nhttps://www.fs.com/ca/products/116102.html\nhttps://www.fs.com/ca/products/178413.html\n\nLexar 512GB Professional Gold: https://geni.us/1et77\nLexar Professional Workflow Docking Station: https://geni.us/I9SP3Tf\nLexar Professional Workflow Dual-Slot SD Card Reader: https://geni.us/UbmPj\nLexar Professional Workflow CFexpress Card Reader: https://geni.us/ApjTNgo\nVIVO Under Desk Keyboard Tray: https://geni.us/v6r0\n10-Port Powered USB 3.2 Hub: https://geni.us/hoU6z\n\nAlso the tentacle print: https://www.printables.com/model/1774366-tentacle-sync-track-e-charge-and-sync-dock \n\nCheck out our Channel Partners:\nSecretlab - Grab a TITAN Evo ergonomic gaming chair:  https://lmg.gg/secretlabltt\nPIA - Get the VPN of our choice: https://www.piavpn.com/ltt\ndbrand - Buy a \"Circuit\" series skin for your device: https://dbrand.com/pcb\n\n\u25ba SHOP LTT PRODUCTS: https://lttstore.com\n\u25ba GET EXCLUSIVE CONTENT ON FLOATPLANE: https://lmg.gg/lttfloatplane\n\u25ba DIVE DEEPER ON THE LTT LABS WEBSITE: https://lmg.gg/labs\n\u25ba SPONSORS, AFFILIATES, AND PARTNERS: https://lmg.gg/partners\n\nPurchases made through some store links may provide some compensation to Linus Media Group. Affiliate links powered in part by https://affilimate.com/?aid=ghz1izbpb\n\nLinus Sebastian is an investor in Framework Computer, Inc and HexOS by Eshtek.\n\nCHAPTERS\n---------------------------------------------------\n0:00 Intro\n2:40 The Current Setup\n5:35 The Plan\n6:12 Upgrading Computers\n8:24 Moving Things Around\n11:18 Setting Up The Computers\n14:30 New SD Card Readers\n16:52 Running Cables\n18:27 Speed Test\n19:16 Final Setup",
+        "playlistId": "UUXuqSBlHAE6Xw-yeJA0Tunw",
+        "position": 45,
+        "publishedAt": "2026-07-06T16:53:00Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "S82W3hWDvZA"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/S82W3hWDvZA/default.jpg",
+            "width": 120
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/S82W3hWDvZA/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/S82W3hWDvZA/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/S82W3hWDvZA/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/S82W3hWDvZA/sddefault.jpg",
+            "width": 640
+          },
+          "uhd": {
+            "height": 2160,
+            "url": "https://i.ytimg.com/vi/S82W3hWDvZA/uhddefault.jpg",
+            "width": 3840
+          }
+        },
+        "title": "I Hate These...",
+        "videoOwnerChannelId": "UCXuqSBlHAE6Xw-yeJA0Tunw",
+        "videoOwnerChannelTitle": "Linus Tech Tips"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "VEaI8OUcMvM",
+        "videoPublishedAt": "2026-07-04T16:58:46Z"
+      },
+      "etag": "aQYp7qaUqD284uL2rjpLsWJ8N9Y",
+      "id": "VVVYdXFTQmxIQUU2WHcteWVKQTBUdW53LlZFYUk4T1VjTXZN",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCXuqSBlHAE6Xw-yeJA0Tunw",
+        "channelTitle": "Linus Tech Tips",
+        "description": "Check out the Secretlab ATLAS chair using our link: https://secretlab.co/products/atlas?rfsn=7719229.149099&utm_source=refersion&utm_medium=affiliate&utm_campaign=7719229.149099&subid=ltt-pr1-26 \n\nMy 1000Hz monitor is on the way, but there\u2019s one thing we kinda need to address. A Gaming PC to push 1000 frames isn\u2019t so easy to come by\u2026 So with the help of our friend Splave, join us on this overclocking quest for gaming at 1000 fps!\n\nDiscuss on the forum: https://linustechtips.com/topic/1640378-the-1000-fps-gaming-pc/\n\n[ Splave's OC Must-haves ]\nCAUTION: OC Tool and TurboV CAN DAMAGE your components if you don't know what you're doing.\n\nROG OCPAK OC Tool - Swiss army knife of engineering-level control: \nhttps://dropbox.com/scl/fi/xhdm6httx7gvqq5p946gh/OCPak_1506.zip?rlkey=ma3088br4ftkllluobp2dndnx&st=qw88x39p&dl=0\nTurboV - Clock and volt control for ASUS motherboards (more n00b friendly): \nhttps://drive.google.com/file/d/1mJNhOqoGx-alzxAv_EdEYHUkeiSsW7SI/view?usp=sharing\nBENCHMATE 14.2 - Contains popular benchmarks + CPU-Z & HWINFO in one package:\nhttps://www.benchmate.org/en/downloads\nZENTIMINGS 1.39 - Memory timings / voltage readings in OS:\nhttps://zentimings.com/\nASUS GPU TWEAK III:\nhttps://www.asus.com/campaign/GPU-Tweak-III/us/index.php#download \nMSI Afterburner - Another option for GPU OC:\nhttps://www.msi.com/Landing/afterburner/graphics-cards\nUL 3DMark - Test GPU for stability and throttling:\nhttps://benchmarks.ul.com/3dmark?redirected=true#windows\nOCCT - Testing stability with decent benchmark features:\nhttps://www.ocbase.com/download\n\nCheck out our Channel Partners:\nSecretlab - Grab a TITAN Evo ergonomic gaming chair:  https://lmg.gg/secretlabltt\nPIA - Get the VPN of our choice: https://www.piavpn.com/ltt\ndbrand - Buy a \"Circuit\" series skin for your device: https://dbrand.com/pcb\n\n\u25ba SHOP LTT PRODUCTS: https://lttstore.com\n\u25ba GET EXCLUSIVE CONTENT ON FLOATPLANE: https://lmg.gg/lttfloatplane\n\u25ba DIVE DEEPER ON THE LTT LABS WEBSITE: https://lmg.gg/labs\n\u25ba SPONSORS, AFFILIATES, AND PARTNERS: https://lmg.gg/partners\n\nPurchases made through some store links may provide some compensation to Linus Media Group. Affiliate links powered in part by https://affilimate.com/?aid=ghz1izbpb\n\nLinus Sebastian is an investor in Framework Computer, Inc and HexOS by Eshtek.\n\nCHAPTERS\n---------------------------------------------------\n0:00 Intro\n1:29 Sponsor\n1:48 We're shooting for 1000 FPS!\n2:18 What is Overclocking?\n3:15 How do we cool this thing?\n7:05 Let's get Overclocking!\n9:55 What's up with these utilities?\n11:24 SCORE!!\n12:58 More Voltage!!\n14:32 How about other games?\n15:26 The 1000Hz Monitor\n16:15 Gaming at 1000Hz\n18:50 Secret Lab\n19:55 Credits",
+        "playlistId": "UUXuqSBlHAE6Xw-yeJA0Tunw",
+        "position": 46,
+        "publishedAt": "2026-07-04T16:58:46Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "VEaI8OUcMvM"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/VEaI8OUcMvM/default.jpg",
+            "width": 120
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/VEaI8OUcMvM/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/VEaI8OUcMvM/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/VEaI8OUcMvM/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/VEaI8OUcMvM/sddefault.jpg",
+            "width": 640
+          },
+          "uhd": {
+            "height": 2160,
+            "url": "https://i.ytimg.com/vi/VEaI8OUcMvM/uhddefault.jpg",
+            "width": 3840
+          }
+        },
+        "title": "The 1000 FPS Gaming PC",
+        "videoOwnerChannelId": "UCXuqSBlHAE6Xw-yeJA0Tunw",
+        "videoOwnerChannelTitle": "Linus Tech Tips"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "ryqF6ECSoBA",
+        "videoPublishedAt": "2026-07-03T20:45:14Z"
+      },
+      "etag": "9cTFR9NPz8NCbFD1yfQx7BFU2ac",
+      "id": "VVVYdXFTQmxIQUU2WHcteWVKQTBUdW53LnJ5cUY2RUNTb0JB",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCXuqSBlHAE6Xw-yeJA0Tunw",
+        "channelTitle": "Linus Tech Tips",
+        "description": "Sony has just announced theyre ending their physical disc sales, the most controversial statement yet. So what's next?",
+        "playlistId": "UUXuqSBlHAE6Xw-yeJA0Tunw",
+        "position": 47,
+        "publishedAt": "2026-07-03T20:45:14Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "ryqF6ECSoBA"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/ryqF6ECSoBA/default.jpg",
+            "width": 120
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/ryqF6ECSoBA/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/ryqF6ECSoBA/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/ryqF6ECSoBA/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/ryqF6ECSoBA/sddefault.jpg",
+            "width": 640
+          }
+        },
+        "title": "Sony Announces End of Physical Discs",
+        "videoOwnerChannelId": "UCXuqSBlHAE6Xw-yeJA0Tunw",
+        "videoOwnerChannelTitle": "Linus Tech Tips"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "AQZl-78pnEQ",
+        "videoPublishedAt": "2026-07-02T16:56:30Z"
+      },
+      "etag": "VBxHyHBUu4LRGzSXWKHNWR4m0us",
+      "id": "VVVYdXFTQmxIQUU2WHcteWVKQTBUdW53LkFRWmwtNzhwbkVR",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCXuqSBlHAE6Xw-yeJA0Tunw",
+        "channelTitle": "Linus Tech Tips",
+        "description": "Get 20% off DeleteMe US consumer plans when you go to http://joindeleteme.com/LTT20 and use promo code LTT20 at checkout.\nDeleteMe International Plans: https://international.joindeleteme.com/\n\nToday Elijah and Linus talk about the pros and cons of both Cat5e and Cat6a. With the walls of the tech house down we need to decide WHICH cable we are picking to install because once the drywall is back on it will be difficult to change. Comment down below which cable YOU would run!\n\nDiscuss on the forum: https://linustechtips.com/topic/1640259-what-wiring-do-we-use/\n\nCheck out the new Tech House companion website at https://lmg.gg/house where you\u2019ll find an interactive model of the house and links to the products and tools featured in each episode!\n\nCheck out Hamina Wireless and their Wi-Fi Network Design Tools: https://lmg.gg/2ErBF\n\nCheck out EcoFlow DELTA 3 Ultra: https://bit.ly/3QQIpOC (Use code 26EFOUTLT for 5% off eligible orders until July 29)\n\nCheck out the products in this video:\nUniFi Flex Mini 2.5G: https://geni.us/KMe6JQK\nUniFi Cloud Gateway Ultra: https://geni.us/BdTZfbn\nUniFi Switch Enterprise Campus 24 PoE: https://geni.us/tKA8V\nUniFi Access Point U7 Pro: https://geni.us/tKA8V\n\nCheck out our Channel Partners:\nSecretlab - Grab a TITAN Evo ergonomic gaming chair:  https://lmg.gg/secretlabltt\nPIA - Get the VPN of our choice: https://www.piavpn.com/ltt\ndbrand - Buy a \"Circuit\" series skin for your device: https://dbrand.com/pcb\n\n\u25ba SHOP LTT PRODUCTS: https://lttstore.com\n\u25ba GET EXCLUSIVE CONTENT ON FLOATPLANE: https://lmg.gg/lttfloatplane\n\u25ba DIVE DEEPER ON THE LTT LABS WEBSITE: https://lmg.gg/labs\n\u25ba SPONSORS, AFFILIATES, AND PARTNERS: https://lmg.gg/partners\n\nPurchases made through some store links may provide some compensation to Linus Media Group. Affiliate links powered in part by https://affilimate.com/?aid=ghz1izbpb\n\nLinus Sebastian is an investor in Framework Computer, Inc and HexOS by Eshtek.\n\nCHAPTERS\n---------------------------------------------------\n0:00 Intro\n2:39 Cat5e vs Cat6a\n4:00 Moving the Fiber First\n6:05 Boomer Humor\n6:25 Running the Fiber\n9:05 Powering the ONT\n10:12 Running Cat6a\n12:00 Outlast: The Linus Files\n12:17 Running Cables\n15:11 Install the Wireless\n18:03 HEY BRANDS!\n18:25 Running the Final Cables\n21:09 Testing our Runs\n22:35 So What Cable should we use?\n22:45 Outro",
+        "playlistId": "UUXuqSBlHAE6Xw-yeJA0Tunw",
+        "position": 48,
+        "publishedAt": "2026-07-02T16:56:30Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "AQZl-78pnEQ"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/AQZl-78pnEQ/default.jpg",
+            "width": 120
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/AQZl-78pnEQ/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/AQZl-78pnEQ/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/AQZl-78pnEQ/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/AQZl-78pnEQ/sddefault.jpg",
+            "width": 640
+          },
+          "uhd": {
+            "height": 2160,
+            "url": "https://i.ytimg.com/vi/AQZl-78pnEQ/uhddefault.jpg",
+            "width": 3840
+          }
+        },
+        "title": "Tech House Cabling Ended Up Being a HARD Choice",
+        "videoOwnerChannelId": "UCXuqSBlHAE6Xw-yeJA0Tunw",
+        "videoOwnerChannelTitle": "Linus Tech Tips"
+      }
+    },
+    {
+      "contentDetails": {
+        "videoId": "NLI-Z9Xt4Hg",
+        "videoPublishedAt": "2026-07-01T16:55:49Z"
+      },
+      "etag": "HbpTU84JU57rhVgDH9IV7jUg7Jw",
+      "id": "VVVYdXFTQmxIQUU2WHcteWVKQTBUdW53Lk5MSS1aOVh0NEhn",
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "channelId": "UCXuqSBlHAE6Xw-yeJA0Tunw",
+        "channelTitle": "Linus Tech Tips",
+        "description": "Thanks to @snapdragon for sponsoring this video! Learn more their X Series devices using our link: https://lmg.gg/Tkika\n\nSnapdragon laptops have come a long way, and major players like Qualcomm are putting a lot of work into making them even better. Linus takes a look at a variety of new Snapdragon X2 laptops to see how they stack up. \n\nDiscuss on the forum: https://linustechtips.com/topic/1640293-1000-vs-5000-laptop-snapdragon-edition/\n\nCheck out the laptops in the video:\n\nLenovo IdeaPad 5x 2-in-1: https://prsm2.com/77YCn9s25\nLenovo Yoga Slim 7x Gen 11: https://prsm2.com/Mxq2ux5s_\nASUS Zenbook A14: https://prsm2.com/2Hra4YUvz\nASUS Zenbook A16: https://prsm2.com/YXV25WNo9\nHP OmniBook Ultra 14: https://prsm2.com/_vVEnlhs9\nASUS ProArt PZ14: https://prsm2.com/nfqUrgccH\nHP EliteBook X G2q: https://prsm2.com/X-Lh-hgYE\n\nCheck out our Channel Partners:\nSecretlab - Grab a TITAN Evo ergonomic gaming chair:  https://lmg.gg/secretlabltt\nPIA - Get the VPN of our choice: https://www.piavpn.com/ltt\ndbrand - Buy a \"Circuit\" series skin for your device: https://dbrand.com/pcb\n\n\u25ba SHOP LTT PRODUCTS: https://lttstore.com\n\u25ba GET EXCLUSIVE CONTENT ON FLOATPLANE: https://lmg.gg/lttfloatplane\n\u25ba DIVE DEEPER ON THE LTT LABS WEBSITE: https://lmg.gg/labs\n\u25ba SPONSORS, AFFILIATES, AND PARTNERS: https://lmg.gg/partners\n\nPurchases made through some store links may provide some compensation to Linus Media Group. Affiliate links powered in part by https://affilimate.com/?aid=ghz1izbpb\n\nLinus Sebastian is an investor in Framework Computer, Inc and HexOS by Eshtek.\n\nCHAPTERS\n---------------------------------------------------\n0:00 Intro\n0:51 Lenovo IdeaPad 5x 2-in-1\n3:45 Lenovo Yoga Slim 7x Gen 11 \n6:20 ASUS Zenbook A14 and A16\n11:35 HP OmniBook Ultra 14\n13:30 ASUS ProArt PZ14\n15:00 HP EliteBook X G2q 14\n17:48 Thanks for watching :D\n\nCorrections:\n8:36 Typo - the Asus Zenbook A14 has an HDR peak brightness of 600 Nits.\n12:39 The previously mentioned Asus Zenbook A16 has a variable refresh rate display ranging from 30 to 120 Hz.",
+        "playlistId": "UUXuqSBlHAE6Xw-yeJA0Tunw",
+        "position": 49,
+        "publishedAt": "2026-07-01T16:55:49Z",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "NLI-Z9Xt4Hg"
+        },
+        "thumbnails": {
+          "default": {
+            "height": 90,
+            "url": "https://i.ytimg.com/vi/NLI-Z9Xt4Hg/default.jpg",
+            "width": 120
+          },
+          "high": {
+            "height": 360,
+            "url": "https://i.ytimg.com/vi/NLI-Z9Xt4Hg/hqdefault.jpg",
+            "width": 480
+          },
+          "maxres": {
+            "height": 720,
+            "url": "https://i.ytimg.com/vi/NLI-Z9Xt4Hg/maxresdefault.jpg",
+            "width": 1280
+          },
+          "medium": {
+            "height": 180,
+            "url": "https://i.ytimg.com/vi/NLI-Z9Xt4Hg/mqdefault.jpg",
+            "width": 320
+          },
+          "standard": {
+            "height": 480,
+            "url": "https://i.ytimg.com/vi/NLI-Z9Xt4Hg/sddefault.jpg",
+            "width": 640
+          },
+          "uhd": {
+            "height": 2160,
+            "url": "https://i.ytimg.com/vi/NLI-Z9Xt4Hg/uhddefault.jpg",
+            "width": 3840
+          }
+        },
+        "title": "$1000 vs $5000 Laptop - Snapdragon Edition",
+        "videoOwnerChannelId": "UCXuqSBlHAE6Xw-yeJA0Tunw",
+        "videoOwnerChannelTitle": "Linus Tech Tips"
+      }
+    }
+  ],
+  "kind": "youtube#playlistItemListResponse",
+  "nextPageToken": "EAAaHlBUOkNESWlFRVl6UkVJMlFVWkZSamcyT0RJek1VWQ",
+  "pageInfo": {
+    "resultsPerPage": 50,
+    "totalResults": 7288
+  }
+}

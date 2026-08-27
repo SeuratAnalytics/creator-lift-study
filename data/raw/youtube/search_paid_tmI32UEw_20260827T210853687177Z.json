@@ -1,0 +1,19 @@
+{
+  "etag": "nFmRLNMEGUoIeqx9Bw0ZfvUMfsg",
+  "items": [
+    {
+      "etag": "brQ0URvsx4DeJjzZB4w9vU2Pw7M",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "xMpdznue87g"
+      },
+      "kind": "youtube#searchResult"
+    }
+  ],
+  "kind": "youtube#searchListResponse",
+  "pageInfo": {
+    "resultsPerPage": 1,
+    "totalResults": 1
+  },
+  "regionCode": "US"
+}

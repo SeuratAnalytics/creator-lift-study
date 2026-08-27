@@ -1,0 +1,20 @@
+# Credentials. Never committed.
+#
+# Plan section 10 pushes this repository to a public remote before
+# registration and commits to not rewriting history after the anchor commit.
+# A credential committed here could not be removed afterwards, and would be
+# public and live rather than merely on disk.
+.env
+env-template.txt
+
+.DS_Store
+*.log
+
+__pycache__/
+*.pyc
+.venv/
+
+# Scratch state, not evidence.
+data/smoke_state*.json
+data/yt_probe_state.json
+data/yt_quota.json

@@ -1,0 +1,43 @@
+{
+  "etag": "9kge0sLkThl0zlwGOzkj1GCPjTo",
+  "items": [
+    {
+      "etag": "ej0lSMjJvBEYYEg91ABZGBpYTaU",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "U_tNTCQ7ou4"
+      },
+      "kind": "youtube#searchResult"
+    },
+    {
+      "etag": "6JLrpVdj4IGQt2FgAvW3BpN0H7o",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "jmurSU6Lf3s"
+      },
+      "kind": "youtube#searchResult"
+    },
+    {
+      "etag": "YOd8wtlCCAeL3mcQl83VgVw02bA",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "-7TfJ4r4_p8"
+      },
+      "kind": "youtube#searchResult"
+    },
+    {
+      "etag": "TmIyvlqIHCd25PJ0URyLxqSwUkE",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "h6yLyQQhz-k"
+      },
+      "kind": "youtube#searchResult"
+    }
+  ],
+  "kind": "youtube#searchListResponse",
+  "pageInfo": {
+    "resultsPerPage": 4,
+    "totalResults": 13
+  },
+  "regionCode": "US"
+}

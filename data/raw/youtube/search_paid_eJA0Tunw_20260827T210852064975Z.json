@@ -1,0 +1,35 @@
+{
+  "etag": "ZS11DFHWtNgSHXaqckeQTzeH70Q",
+  "items": [
+    {
+      "etag": "NO8azWhScCJTybdcpMLbw_f_jj8",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "UkPmiZpkQLA"
+      },
+      "kind": "youtube#searchResult"
+    },
+    {
+      "etag": "ANxb9bYLAnIKB-6B9b6_iDwxoF0",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "xnbxSCySgfQ"
+      },
+      "kind": "youtube#searchResult"
+    },
+    {
+      "etag": "2kJ_ypho0oCAONdStmoofuykE98",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "5c1sGzZnuiU"
+      },
+      "kind": "youtube#searchResult"
+    }
+  ],
+  "kind": "youtube#searchListResponse",
+  "pageInfo": {
+    "resultsPerPage": 3,
+    "totalResults": 5
+  },
+  "regionCode": "US"
+}

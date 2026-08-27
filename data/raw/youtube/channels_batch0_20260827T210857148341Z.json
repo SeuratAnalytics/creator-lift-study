@@ -1,0 +1,49 @@
+{
+  "etag": "r2nCa5yWmmWzbjnl9QFmnymRjPg",
+  "items": [
+    {
+      "contentDetails": {
+        "relatedPlaylists": {
+          "likes": "",
+          "uploads": "UUoOae5nYA7VqaXzerajD0lg"
+        }
+      },
+      "etag": "qwr3fG2dSIGVbatWNhmXi3JaDhw",
+      "id": "UCoOae5nYA7VqaXzerajD0lg",
+      "kind": "youtube#channel",
+      "snippet": {
+        "country": "GB",
+        "customUrl": "@aliabdaal",
+        "description": "I'm Ali - doctor turned entrepreneur, YouTuber, and author of the New York Times bestseller Feel-Good Productivity. \n\nOn this channel, we explore the skills that school didn't teach you - productivity, personal development, how to become financially free, how to build your own independent business. These are the skills I learned through trial-and-error while trying to build my own business alongside medical school at Cambridge University. After years of trying, learning and making mistakes, I ended up in a life I could never have imagined. On this YouTube channel, I try my best to share everything I've learned (and that I'm continuing to learn) along the way :) \n\nThe channel's been active since 2017, when I first started vlogging my life as a medical student and sharing study tips. Since then, I graduated, became a doctor, worked full-time in the UK's NHS (including during COVID), started a business, grew it to 7-figures, wrote a book, got married and had a baby girl :)\n",
+        "localized": {
+          "description": "I'm Ali - doctor turned entrepreneur, YouTuber, and author of the New York Times bestseller Feel-Good Productivity. \n\nOn this channel, we explore the skills that school didn't teach you - productivity, personal development, how to become financially free, how to build your own independent business. These are the skills I learned through trial-and-error while trying to build my own business alongside medical school at Cambridge University. After years of trying, learning and making mistakes, I ended up in a life I could never have imagined. On this YouTube channel, I try my best to share everything I've learned (and that I'm continuing to learn) along the way :) \n\nThe channel's been active since 2017, when I first started vlogging my life as a medical student and sharing study tips. Since then, I graduated, became a doctor, worked full-time in the UK's NHS (including during COVID), started a business, grew it to 7-figures, wrote a book, got married and had a baby girl :)\n",
+          "title": "Ali Abdaal"
+        },
+        "publishedAt": "2007-11-20T18:53:34Z",
+        "thumbnails": {
+          "default": {
+            "height": 88,
+            "url": "https://yt3.ggpht.com/ytc/AIdro_m2xx6mCZwsyjARnkwBKJxEv0FqGxGS2NwWNkjWH__Smw=s88-c-k-c0x00ffffff-no-rj",
+            "width": 88
+          },
+          "high": {
+            "height": 800,
+            "url": "https://yt3.ggpht.com/ytc/AIdro_m2xx6mCZwsyjARnkwBKJxEv0FqGxGS2NwWNkjWH__Smw=s800-c-k-c0x00ffffff-no-rj",
+            "width": 800
+          },
+          "medium": {
+            "height": 240,
+            "url": "https://yt3.ggpht.com/ytc/AIdro_m2xx6mCZwsyjARnkwBKJxEv0FqGxGS2NwWNkjWH__Smw=s240-c-k-c0x00ffffff-no-rj",
+            "width": 240
+          }
+        },
+        "title": "Ali Abdaal"
+      }
+    }
+  ],
+  "kind": "youtube#channelListResponse",
+  "pageInfo": {
+    "resultsPerPage": 50,
+    "totalResults": 1
+  }
+}
