@@ -37,7 +37,11 @@ from . import config
 
 # Plan 3.1: the top 150 US-based channels by subscriber count in EACH of six
 # categories, nine hundred in total.
-CATEGORIES = ("Technology", "Lifestyle", "Food", "Fitness", "Gaming", "Finance")
+# Plan 3.1 (v1.11): Fashion replaces Lifestyle, which had no counterpart in any
+# available taxonomy and was spread across several. The donor pool assembled for
+# Lifestyle is majority apparel, so Fashion is the category that pool serves.
+# Home & DIY is the pre-committed alternate if Fashion cannot supply 150.
+CATEGORIES = ("Technology", "Fashion", "Food", "Fitness", "Gaming", "Finance")
 PER_CATEGORY = 150
 EXPECTED_TOTAL = PER_CATEGORY * len(CATEGORIES)
 

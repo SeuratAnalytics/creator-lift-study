@@ -2,7 +2,7 @@
 
 **Companion to:** Pre-Analysis Plan v1.0, section 5.2
 **Status:** DRAFT. Must be frozen and published before any outcome data is retrieved.
-**Version:** 1.3
+**Version:** 1.4
 
 ---
 
@@ -91,12 +91,12 @@ Each category therefore declares its adjacent categories, and an event's tier A 
 |---|---|
 | Technology | Technology, Gaming |
 | Gaming | Gaming, Technology |
-| Food | Food, Fitness, Lifestyle |
+| Food | Food, Fitness, Fashion |
 | Fitness | Fitness, Food |
-| Lifestyle | Lifestyle, Food |
+| Fashion | Fashion, Food |
 | Finance | Finance only |
 
-Technology and Gaming share peripherals, audio, and privacy software, which are advertised through creators in near-identical form. Food, Fitness, and Lifestyle share the direct-to-consumer consumables and apparel overlap. Finance stands alone: fintech search demand is driven by rate cycles, tax season, and market events that have no counterpart in the other categories, and a finance brand is poorly served by donors drawn from consumer goods.
+Technology and Gaming share peripherals, audio, and privacy software, which are advertised through creators in near-identical form. Food, Fitness, and Fashion share the direct-to-consumer consumables and apparel overlap. Finance stands alone: fintech search demand is driven by rate cycles, tax season, and market events that have no counterpart in the other categories, and a finance brand is poorly served by donors drawn from consumer goods.
 
 Tier B category terms remain **own-category only.** They are the contaminated tier and widening them would compound the risk the tier B cap exists to contain.
 
@@ -122,7 +122,7 @@ Widening also directly mitigates the tier A pool-collapse risk described in sect
 
 **Tier A competitor pool:** NordVPN, ExpressVPN, Surfshark, Proton VPN, Private Internet Access, 1Password, Dashlane, Keeper Security, Incogni, Aura, DeleteMe, Anker, Soundcore, Raycon, Skullcandy, Setapp, Notion, Squarespace, Shopify
 
-### 6.2 Lifestyle
+### 6.2 Fashion
 
 **Tier B category terms:** travel backpack, mens shorts, minimalist wallet, subscription box, sunglasses
 

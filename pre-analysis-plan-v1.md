@@ -3,7 +3,7 @@
 ## Incremental branded-search demand from YouTube creator advertising: a multi-campaign study
 
 **Authors:** Matt Pereira, Laura Simon (Seurat Analytics)
-**Version:** 1.9, draft for registration
+**Version:** 1.11, draft for registration
 **Registry:** Open Science Framework (osf.io), public, time-locked
 **Status:** NOT YET REGISTERED. No outcome data has been retrieved.
 
@@ -51,11 +51,44 @@ We pre-commit to the following benchmark: the published short-run advertising el
 
 The universe is defined mechanically and without reference to any outcome.
 
-- **Channel set.** The top **150 US-based channels by subscriber count in each of** the six categories Technology, Lifestyle, Food, Fitness, Gaming, and Finance, per Social Blade's public rankings, captured on a single fixed date and archived as a static file alongside this plan. **Nine hundred channels.**
+- **Channel set.** The top **150 US-based channels by subscriber count in each of** six categories, captured on a single fixed date and archived as a static file alongside this plan. **Nine hundred channels.**
+
+  The categories are named in the source's own taxonomy and are used verbatim as `ai_category` filter values, so that the query is reissuable exactly as run:
+
+  | Study category | Source category |
+  |---|---|
+  | Technology | `Tech, AI & Software` |
+  | Fashion | `Fashion` |
+  | Food | `Food, Drink & Cooking` |
+  | Fitness | `Fitness` |
+  | Gaming | `Gaming` |
+  | Finance | `Finance & Cryptocurrency` |
+
+  **The source is ChannelCrawler's channel search API**, not Social Blade. An earlier draft named Social Blade, whose rankings are organised by YouTube's own video-category taxonomy: Gaming and Technology have counterparts there and Finance, Fitness, Food and Fashion do not, so no query against it could produce four of the six. This is a property of that taxonomy rather than of its coverage, and no mapping table resolves it.
+
+  **Fashion replaces Lifestyle**, which had no counterpart in any available taxonomy and was spread across several. The substitution is not arbitrary: a category exists to be served by a donor pool, and the pool assembled for Lifestyle in donor mapping section 6.2 is majority apparel. Fashion is the category that pool actually serves. Where Fashion cannot supply 150 US channels, Home & DIY is the pre-committed alternate, and the substitution is recorded.
+
+  **Query construction.** Country is filtered to the United States, results ordered by subscriber count descending, and the first 150 taken. Email enrichment is not requested: it is billed separately, and the study needs no contact data. The full request body for each category is published with the snapshot.
+
+  **Cost discipline.** The free `search:preview` endpoint returns exact result counts and costs without spending credits. Every category filter is validated through preview first, including confirmation that 150 US channels exist, before any paid search is issued. A paid search is run once per category.
 
   An earlier draft read "the top 500 US-based channels ... in the categories", which parses two ways. Ranking all six together and taking 500 would let YouTube's subscriber distribution set the sample composition: Gaming and Lifestyle channels are far larger than Finance ones, so a merged list would load the sample toward some categories and empty others, and reconnaissance found that the categories producing attributable events are not the ones with the largest channels. Per-category selection guarantees coverage in every category, which is what the distinct-brand floor in section 3.4 actually depends on, since that quantity saturates within a category rather than scaling with sample size.
 
   The count is 150 rather than 500 because the event build spends 100 quota units and one of 100 daily search calls per channel to obtain signal 1, so the two daily ceilings collide at roughly 95 channels per day. Nine hundred channels is about ten days of retrieval; three thousand would be over a month. Reconnaissance is not subject to this, costing roughly five units per channel, and **may be run over a wider frame than the universe**: the sponsor roster is a lookup table rather than a sample, so building it from more channels improves attribution without altering what is studied.
+
+- **Category assignment is enumerated from one source and corroborated from two others, all three published.**
+
+  Enumeration requires a source that can filter channels by category, country and subscriber range and return a ranked list. The YouTube API cannot do this: `channels.list` takes channel identifiers, so it can verify a frame but cannot build one. A commercial channel-search service supplies the enumeration, and its query parameters are published so the request can be reissued.
+
+  Relying on a vendor's classifier for the frame is acceptable where relying on a vendor's index for an outcome is not, and the difference is not one of degree. An outcome series must be re-retrievable, because the reader's check is to recompute the number. The frame is published in full: all rows of the snapshot are committed, hashed and frozen, so the reader is handed the sample frame itself and inspects it rather than reissuing a query. The vendor proposes candidates; the published record is what allows the proposal to be judged.
+
+  Two corroborating signals are recorded for every channel in the snapshot, and neither overrides the assignment:
+
+  **Topic classification.** `channels.list` `topicDetails` returns Wikipedia topic associations, at one quota unit per fifty channels. Prototyping found it classifies Technology, Food, Fitness and Gaming reliably and fails for Finance and Lifestyle: a pure personal-finance channel returned no financial topic, and the topic that looks like a Lifestyle signal fires across categories indiscriminately. The topics are recorded as returned, including where they are uninformative.
+
+  **Content vocabulary.** For every channel in the reconnaissance walk, the count of matches against a frozen per-category vocabulary is computed over the titles and descriptions already retrieved, and recorded per category. This costs no additional retrieval, and it covers precisely the two categories the topic signal fails, since a personal-finance channel's own uploads are dense with financial vocabulary whatever the topic classifier says.
+
+  **Neither signal excludes anything.** They are published beside the assignment so a reader can see which assignments are corroborated and which rest on the vendor alone. Where a category's assignments are systematically uncorroborated, that is reported as a limitation of that category rather than resolved by a rule invented after the fact. Finance is the category most exposed to this and is also the category drawing donors from itself alone under donor mapping section 5.2.
 
 - **If a category cannot supply 150.** Social Blade may not publish 150 ranked US channels in every one of the six categories; Finance and Fitness are the likely shortfalls. Where a category supplies fewer than 150, **all available ranked channels in that category are taken**, and the actual count is recorded in the snapshot and published. Where a category supplies fewer than **50**, the category is **excluded from the study entirely** and its exclusion is reported alongside the results.
 
@@ -333,6 +366,8 @@ Every unparsed response returned by the Trends endpoint is committed to the repo
 Raw YouTube responses are published as an attachment to the registration rather than committed, at an estimated 340 to 500 MB. They are frame provenance rather than outcome evidence: no model reads them, and the derived event dataset carries the per-video signal evidence in the form the exclusion rules act on. Both sets remain publicly checkable and only their location differs.
 
 Where a response is held outside the repository, the repository records its digest, so a reader can confirm the attachment matches what the analysis ran on.
+
+**The computational environment is pinned and published.** The estimator, the pooling models and the threshold procedure are specified in R, and a reader cannot reproduce a result they cannot run. A Dockerfile pinning the R version and every package version is committed, and the published instructions are to build that image and run inside it. The environment is part of what is reproducible, not an assumption about the reader's machine. Implementations are not substituted to suit whatever happens to be installed: the plan names these estimators, and changing them to fit an environment would change the analysis to fit the tooling.
 
 **The repository is under version control from before registration, and the registration anchors to it.** Recording SHA-256 digests of the plan, the mapping, and the snapshot fixes those three files at one instant. It says nothing about everything between instants, and it says nothing about the code, which is equally capable of being rewritten after the outcomes are seen. A reader handed only a final repository state cannot check the one thing this study asks to be believed on: that the specification preceded the outcomes.
 

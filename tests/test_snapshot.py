@@ -45,7 +45,7 @@ def _full(extra=None, drop=None):
 
 
 def test_assignment_rule_lowest_rank_wins():
-    assert resolve_assignment([("Technology", 40), ("Lifestyle", 3)]) == "Lifestyle"
+    assert resolve_assignment([("Technology", 40), ("Fashion", 3)]) == "Fashion"
 
 
 def test_assignment_rule_ties_break_alphabetically():
@@ -65,31 +65,31 @@ def test_loads_a_well_formed_snapshot():
 
 def test_dual_membership_yields_one_channel_assigned_by_rule():
     """A channel ranked in two categories appears once, in the better rank."""
-    dual = [_row("Technology", 5, "UCdual", "Lifestyle", name="Dual"),
-            _row("Lifestyle", 2, "UCdual", "Lifestyle", name="Dual")]
+    dual = [_row("Technology", 5, "UCdual", "Fashion", name="Dual"),
+            _row("Fashion", 2, "UCdual", "Fashion", name="Dual")]
     with tempfile.TemporaryDirectory() as d:
         p = Path(d) / "channels.csv"
         # drop one from each so per-category ranked counts stay at 150
         rows = [r for r in _full(drop=None)
                 if not (r["category"] == "Technology" and r["rank"] == 5)
-                and not (r["category"] == "Lifestyle" and r["rank"] == 2)]
+                and not (r["category"] == "Fashion" and r["rank"] == 2)]
         _write(rows + dual, p)
         snap = load_snapshot(p)
         ch = [c for c in snap.channels if c.channel_id == "UCdual"][0]
-        assert ch.category == "Lifestyle" and ch.rank == 2
-        assert ch.memberships == (("Lifestyle", 2), ("Technology", 5))
+        assert ch.category == "Fashion" and ch.rank == 2
+        assert ch.memberships == (("Fashion", 2), ("Technology", 5))
         assert sum(1 for c in snap.channels if c.channel_id == "UCdual") == 1
 
 
 def test_file_may_not_assert_an_assignment_the_rule_does_not_produce():
     """The whole point of recomputing: a hand-edited assignment is an error."""
     bad = [_row("Technology", 5, "UCdual", "Technology", name="Dual"),
-           _row("Lifestyle", 2, "UCdual", "Technology", name="Dual")]
+           _row("Fashion", 2, "UCdual", "Technology", name="Dual")]
     with tempfile.TemporaryDirectory() as d:
         p = Path(d) / "channels.csv"
         rows = [r for r in _full()
                 if not (r["category"] == "Technology" and r["rank"] == 5)
-                and not (r["category"] == "Lifestyle" and r["rank"] == 2)]
+                and not (r["category"] == "Fashion" and r["rank"] == 2)]
         _write(rows + bad, p)
         try:
             load_snapshot(p)
