@@ -1,0 +1,150 @@
+"""Offline tests for candidate construction and the pre-outcome exclusions."""
+import sys, tempfile, json
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+
+from src.events import (
+    build_candidates, apply_exclusions, summarise, load_word_list,
+    write_exclusion_log, WordListMissing, PRE_PERIOD_DAYS, OUTCOME_WINDOW_DAYS,
+)
+
+CATS = {"UCa": "Technology", "UCb": "Finance"}
+WORDS = {"public", "future", "article", "purple", "stash"}
+
+
+def _v(vid, desc, title="v", ch="UCa", pub="2026-04-10T00:00:00Z",
+       views=1000, paid=False):
+    return {"id": vid, "channel_id": ch, "published_at": pub, "title": title,
+            "description": desc, "view_count": views, "paid_flag": paid}
+
+
+def _run(videos):
+    ev = build_candidates(videos, CATS)
+    return apply_exclusions(ev, WORDS)
+
+
+def test_unsignalled_video_is_not_a_candidate():
+    assert build_candidates([_v("x", "just a video, no links")], CATS) == []
+
+
+def test_roster_brand_survives_every_pre_outcome_rule():
+    e = _run([_v("x", "#ad sponsored by https://nordvpn.com/creator")])
+    assert len(e) == 1 and e[0].included
+    assert e[0].brand == "NordVPN" and e[0].brand_source == "frozen roster"
+
+
+def test_multiple_sponsors_never_reach_3_3_at_all():
+    """Consequence of S3 requiring attribution: a multi-sponsor video fails S3,
+    so with only S2 it has one signal and is filtered at 3.2 as a non-candidate
+    rather than logged as a 3.3.1 exclusion."""
+    assert build_candidates(
+        [_v("x", "#ad https://nordvpn.com/a and https://olipop.com/b")], CATS) == []
+
+
+def test_multiple_roster_sponsors_excluded_by_3_3_1_when_s1_and_s2_carry_it():
+    """3.3.1 can only fire where the paid flag and a token supply two signals
+    without S3, which is the sole route by which such a video is a candidate."""
+    e = _run([_v("x", "#ad https://nordvpn.com/a and https://olipop.com/b",
+                 paid=True)])
+    assert e[0].excluded_by == "3.3.1 multiple sponsors"
+
+
+def test_unattributable_excluded_by_3_3_2a():
+    desc = "#ad https://aaa-thing.com/x https://bbb-thing.com/y https://ccc.com/z"
+    e = _run([_v("x", desc, paid=True)])
+    assert e[0].excluded_by == "3.3.2a non-attributable sponsor"
+
+
+def test_derived_term_in_word_list_excluded_by_3_3_3():
+    """A single unmapped domain attributes, then the frozen list screens it."""
+    e = _run([_v("x", "#ad https://purple.io/offer")])
+    assert e[0].brand_term == "purple"
+    assert e[0].excluded_by == "3.3.3 ambiguous brand term"
+
+
+def test_derived_term_not_in_word_list_survives():
+    e = _run([_v("x", "#ad https://dbrand.com/skins")])
+    assert e[0].included and e[0].brand_term == "dbrand"
+    assert e[0].brand_source == "domain label"
+
+
+def test_hidden_view_count_excluded_by_3_3_4():
+    e = _run([_v("x", "#ad https://dbrand.com/x", views=None)])
+    assert e[0].excluded_by == "3.3.4 insufficient reach data"
+
+
+def test_overlapping_events_both_excluded():
+    """Plan 3.3.2: choosing between them would be an analyst decision."""
+    e = _run([_v("x", "#ad https://nordvpn.com/a", pub="2026-04-10T00:00:00Z"),
+              _v("y", "#ad https://nordvpn.com/b", pub="2026-04-20T00:00:00Z")])
+    assert all(c.excluded_by == "3.3.2 overlapping events" for c in e)
+
+
+def test_same_brand_far_apart_both_survive():
+    """Spans must not touch: 90-day pre-period plus 14-day window."""
+    e = _run([_v("x", "#ad https://nordvpn.com/a", pub="2026-01-01T00:00:00Z"),
+              _v("y", "#ad https://nordvpn.com/b", pub="2026-06-01T00:00:00Z")])
+    assert all(c.included for c in e), [c.exclusion_detail for c in e]
+
+
+def test_window_arithmetic_matches_plan_5_1():
+    e = _run([_v("x", "#ad https://nordvpn.com/a", pub="2026-04-10T00:00:00Z")])[0]
+    lo, hi = e.pre_period()
+    assert (hi - lo).days == PRE_PERIOD_DAYS - 1
+    assert hi.isoformat() == "2026-04-09"
+    o_lo, o_hi = e.outcome_window()
+    assert o_lo.isoformat() == "2026-04-10"
+    assert (o_hi - o_lo).days == OUTCOME_WINDOW_DAYS - 1
+
+
+def test_first_rule_to_fire_is_the_one_logged():
+    """A video failing two rules records the earlier ground, not the later."""
+    e = _run([_v("x", "#ad https://purple.io/x", views=None)])
+    assert e[0].excluded_by == "3.3.3 ambiguous brand term"
+
+
+def test_exclusion_log_records_every_event_with_its_reason():
+    e = _run([_v("x", "#ad https://nordvpn.com/a"),
+              _v("y", "#ad https://purple.io/b", ch="UCb")])
+    with tempfile.TemporaryDirectory() as d:
+        p = Path(d) / "exclusions.jsonl"
+        write_exclusion_log(e, p)
+        rows = [json.loads(l) for l in p.read_text().splitlines()]
+    assert len(rows) == 2
+    assert {r["video_id"] for r in rows} == {"x", "y"}
+    excluded = [r for r in rows if not r["included"]][0]
+    assert excluded["excluded_by"] and excluded["signals"]["qualifies"]
+
+
+def test_summary_reports_concentration_without_capping():
+    vids = [_v(f"n{i}", "#ad https://nordvpn.com/a",
+               pub=f"2026-0{i}-01T00:00:00Z") for i in (1, 5)]
+    vids.append(_v("s1", "#ad https://surfshark.com/a", pub="2026-09-01T00:00:00Z"))
+    e = _run(vids)
+    s = summarise(e)
+    assert s["included"] == 3 and s["distinct_brands"] == 2
+    assert s["max_events_one_brand"] == 2
+    assert abs(s["share_largest_brand"] - 2 / 3) < 1e-9
+    assert s["meets_3_4_floors"] is False
+
+
+def test_missing_word_list_raises_rather_than_improvising():
+    with tempfile.TemporaryDirectory() as d:
+        try:
+            load_word_list(Path(d) / "nope.txt")
+        except WordListMissing as e:
+            assert "sample-definition choice" in str(e)
+            return
+        raise AssertionError("should have refused to run without the list")
+
+
+if __name__ == "__main__":
+    p = f = 0
+    for n, fn in sorted(globals().items()):
+        if n.startswith("test_") and callable(fn):
+            try:
+                fn(); print(f"  pass  {n}"); p += 1
+            except Exception as e:
+                print(f"  FAIL  {n}: {e}"); f += 1
+    print(f"\n{p} passed, {f} failed")
+    sys.exit(1 if f else 0)

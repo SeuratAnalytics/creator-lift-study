@@ -1,0 +1,19 @@
+# Template. Copy to .env and fill in with real values.
+#
+#   cp env-example.txt .env
+#
+# .env is gitignored, as is env-template.txt, which holds the working values
+# on the founder's machine. Neither is ever committed: plan section 10 pushes
+# this repository to a public remote before registration and forbids rewriting
+# history after the anchor commit, so a credential committed here could not be
+# removed afterwards and would be public and live rather than merely on disk.
+
+# From https://app.dataforseo.com/api-access
+# Either supply login and password separately:
+# DATAFORSEO_LOGIN=you@example.com
+# DATAFORSEO_PASSWORD=your-api-password
+# ...or paste the single base64 value the dashboard shows:
+DATAFORSEO_AUTH=base64-of-login:password
+
+# From Google Cloud Console, restricted to YouTube Data API v3
+YOUTUBE_API_KEY=your-youtube-api-key

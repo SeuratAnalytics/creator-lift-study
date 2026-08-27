@@ -1,0 +1,212 @@
+{
+  "file_count": 51,
+  "files": {
+    "youtube/channels_GrahamStephan_20260827T210855258524Z.json": {
+      "bytes": 299,
+      "sha256": "b6abf89b36a6b49ff1d347f7e9eb6cf569768b6e78506eb5d23dfe98cc07abb2"
+    },
+    "youtube/channels_JeffNippard_20260827T210854537200Z.json": {
+      "bytes": 299,
+      "sha256": "ad37c730348c22b3a695a2e2f7d817750dc2beb3d4227272bbd61d89e7fccd2c"
+    },
+    "youtube/channels_JoshuaWeissman_20260827T210853484412Z.json": {
+      "bytes": 299,
+      "sha256": "7c3a4aa714673cb0c31bf9a017750d5e8ca9fd3e3ef60c124cca1c114aba8e53"
+    },
+    "youtube/channels_LinusTechTips_20260827T210851884474Z.json": {
+      "bytes": 299,
+      "sha256": "c6c74a08ab65c4a285428da65bace03f1dc3e1e455d798bf5ca5538591cc0331"
+    },
+    "youtube/channels_Ludwig_20260827T210857845751Z.json": {
+      "bytes": 299,
+      "sha256": "ca80906d7d37b4249a9445ae375ec8763823a66243bcca0bb8f56c6aafd590b8"
+    },
+    "youtube/channels_aliabdaal_20260827T210856729782Z.json": {
+      "bytes": 299,
+      "sha256": "6af8b7d638a2c2918ecd0db95280dc3de2816c8868c981dc2728655cf216b1a1"
+    },
+    "youtube/channels_batch0_20260827T210334202195Z.json": {
+      "bytes": 3492,
+      "sha256": "7dfb9254ace93a72b67d5a1a5ce416b92c41aa973e314182435301de5a37690e"
+    },
+    "youtube/channels_batch0_20260827T210851290577Z.json": {
+      "bytes": 1734,
+      "sha256": "d15b02973e0e896be019584f25b725127f1c034d3fc5aa6bfd0fe39dd46b8673"
+    },
+    "youtube/channels_batch0_20260827T210852160206Z.json": {
+      "bytes": 1896,
+      "sha256": "a099325b0cd5a41f6c7665e5d32f221ecf43ec8db43839c4140728487157f4cc"
+    },
+    "youtube/channels_batch0_20260827T210853910632Z.json": {
+      "bytes": 2489,
+      "sha256": "be927afe624becbdb1227288c9a88314c2f088021fbad56be87c8ac25fa02408"
+    },
+    "youtube/channels_batch0_20260827T210854854436Z.json": {
+      "bytes": 2299,
+      "sha256": "1c137e8a146be657b45ad5472e69a42c7f6890df2b358712f57023601bce447b"
+    },
+    "youtube/channels_batch0_20260827T210855570203Z.json": {
+      "bytes": 2351,
+      "sha256": "28b47aa15ba9e4fa1019a0a3e8ccce74ddd8576bb2a356a69fc4a2eaaedd9225"
+    },
+    "youtube/channels_batch0_20260827T210857148341Z.json": {
+      "bytes": 3382,
+      "sha256": "78737cf060e0a0c094188b1f6e6da76d6ac98ead1edddf161ab4e44418210e7e"
+    },
+    "youtube/channels_batch0_20260827T210858205318Z.json": {
+      "bytes": 1486,
+      "sha256": "2a7a8290ed1270148fd0220dddf101b5d2eabfb02d2107a272814532f8b8abd7"
+    },
+    "youtube/channels_mkbhd_20260827T210850964496Z.json": {
+      "bytes": 299,
+      "sha256": "ef80aa7dfc21a4e5d71be3d404975698b9159216bf0caff35d3573b4c4a2993c"
+    },
+    "youtube/playlistItems_4QpGNqpA_20260827T210858629362Z.json": {
+      "bytes": 115915,
+      "sha256": "7dab41bfddeeb3d2345ea64f9c4c60a3f8543e81b9b55ea1a19df44bcdc48a48"
+    },
+    "youtube/playlistItems_4QpGNqpA_20260827T210858777238Z.json": {
+      "bytes": 111396,
+      "sha256": "b6511015f22f55b07e6747f9240bd88833a975232965e7c63e7d52b71fdbe772"
+    },
+    "youtube/playlistItems_4QpGNqpA_20260827T210858960977Z.json": {
+      "bytes": 113726,
+      "sha256": "60edac540f4e0e880952871b15a871de4858757026c81329098f59ec4bf59d25"
+    },
+    "youtube/playlistItems_4QpGNqpA_20260827T210859157197Z.json": {
+      "bytes": 116316,
+      "sha256": "8eef5ad07e387441d6d9f912ee3adb4990f6348301b8ad5681ca2880adfb7c70"
+    },
+    "youtube/playlistItems_4QpGNqpA_20260827T210859360278Z.json": {
+      "bytes": 118257,
+      "sha256": "f3c8bac750d8b62330d1d8b23378d581ac372c44911176cbaecb810b54f33928"
+    },
+    "youtube/playlistItems_4QpGNqpA_20260827T210859513086Z.json": {
+      "bytes": 115922,
+      "sha256": "3c73ad34b3cf7fafb48350d966f382001e57989a8260f3a518bafc21e1601b0a"
+    },
+    "youtube/playlistItems_4QpGNqpA_20260827T210859690952Z.json": {
+      "bytes": 114606,
+      "sha256": "98cc376104a1174de7cf665b131a086120b7bfeac665e783895abaef74aeaa53"
+    },
+    "youtube/playlistItems_5x5k-S1Q_20260827T210855165424Z.json": {
+      "bytes": 134972,
+      "sha256": "7b779be462c721a78e1b84f3ebda1667e3f58e57024e23da03254d7e0ba589b2"
+    },
+    "youtube/playlistItems_H8uQQuVA_20260827T210334684231Z.json": {
+      "bytes": 107954,
+      "sha256": "aa6174bb0d8bd9364054a83109ec9328dffd21ab6897c9791bae405f37f1425e"
+    },
+    "youtube/playlistItems_R_U4JriQ_20260827T210851570671Z.json": {
+      "bytes": 102868,
+      "sha256": "e58e264bb7d848fc109d2cbf08f60e6e5326fd14ac3e1c27c93471521e369e22"
+    },
+    "youtube/playlistItems_e5aPA0aQ_20260827T210855827504Z.json": {
+      "bytes": 178464,
+      "sha256": "5260d565682c8f549bb47e0435fbcf5b5eace2fc32e4220718a7fbcf9503f25a"
+    },
+    "youtube/playlistItems_e5aPA0aQ_20260827T210856114119Z.json": {
+      "bytes": 167631,
+      "sha256": "7de9d60d590c9462a615fd207b7741383b4c86a3d606e6a3c09a6d4902ea5597"
+    },
+    "youtube/playlistItems_e5aPA0aQ_20260827T210856354255Z.json": {
+      "bytes": 127997,
+      "sha256": "ee6ddd084ed805abe5dec9e8e52f0d59038fab43475c39031577cfeb22f156ac"
+    },
+    "youtube/playlistItems_eJA0Tunw_20260827T210852398981Z.json": {
+      "bytes": 163193,
+      "sha256": "05b5e78974762c2d89541e49661a36a0d4a306430dd1939cbb0ad943845f44ac"
+    },
+    "youtube/playlistItems_eJA0Tunw_20260827T210852585580Z.json": {
+      "bytes": 162321,
+      "sha256": "7af04ad082ddb237cbf6ea53a844ce86d92af94de8ccf3b286bd6d33e7613d89"
+    },
+    "youtube/playlistItems_eJA0Tunw_20260827T210852865172Z.json": {
+      "bytes": 189866,
+      "sha256": "d9d973a3fb42368f980383bbc608e920eeb70abe268424d66590ef54d0fb5df7"
+    },
+    "youtube/playlistItems_eJA0Tunw_20260827T210853058883Z.json": {
+      "bytes": 168125,
+      "sha256": "8eafd540161cc708a6e97925972396ca0a2b5e8e3ef10248c65d1015c2ad6fa7"
+    },
+    "youtube/playlistItems_erajD0lg_20260827T210857323625Z.json": {
+      "bytes": 119776,
+      "sha256": "c80d885423d1fc53c90b8165872708ab4fa94b02b23435cb244bdaa63bf72838"
+    },
+    "youtube/playlistItems_erajD0lg_20260827T210857582122Z.json": {
+      "bytes": 118970,
+      "sha256": "7fb9b5e75316d0fdd1547eee73217d32cf1c7aac97e1ad4574b8524e6979ff5c"
+    },
+    "youtube/playlistItems_tmI32UEw_20260827T210854239654Z.json": {
+      "bytes": 91890,
+      "sha256": "f3465f0bc94c05fde83cb5c28a1ca7094ab43d7c06a005b9eeb74994f96f2878"
+    },
+    "youtube/search_paid_4QpGNqpA_20260827T210858102749Z.json": {
+      "bytes": 927,
+      "sha256": "d4349a0cc2d7d7a40967711c87a72682a6c3c5df861ec393a618801bb88c360b"
+    },
+    "youtube/search_paid_5x5k-S1Q_20260827T210854735004Z.json": {
+      "bytes": 188,
+      "sha256": "e654d2e610386daa8df5e042e2c1b2652624aa9e81d2906c5fb04aca29f75574"
+    },
+    "youtube/search_paid_H8uQQuVA_20260827T210334094372Z.json": {
+      "bytes": 188,
+      "sha256": "e654d2e610386daa8df5e042e2c1b2652624aa9e81d2906c5fb04aca29f75574"
+    },
+    "youtube/search_paid_R_U4JriQ_20260827T210851179448Z.json": {
+      "bytes": 188,
+      "sha256": "e654d2e610386daa8df5e042e2c1b2652624aa9e81d2906c5fb04aca29f75574"
+    },
+    "youtube/search_paid_e5aPA0aQ_20260827T210855480838Z.json": {
+      "bytes": 1110,
+      "sha256": "d00b6ef9ba071295de2d9899991997f8f12d428029ae91e7a4a5626ff697eda0"
+    },
+    "youtube/search_paid_eJA0Tunw_20260827T210852064975Z.json": {
+      "bytes": 742,
+      "sha256": "1d2030c027b303b3782ac4a3c229786b8182f3e86bf1cd8549dea18db6701906"
+    },
+    "youtube/search_paid_erajD0lg_20260827T210857054872Z.json": {
+      "bytes": 1111,
+      "sha256": "3863a4f3bf4bab7519813189ca1852cf73d7a70254683846f742800adced4a96"
+    },
+    "youtube/search_paid_tmI32UEw_20260827T210853687177Z.json": {
+      "bytes": 374,
+      "sha256": "81b292aff6e62fd4441d4113882f9477afed70f0d8086353a1f81c666fadc1e3"
+    },
+    "youtube/videos_vid0_20260827T210334808762Z.json": {
+      "bytes": 34557,
+      "sha256": "d22b3b49465a20606f5e7341d385530e9a31a9dcffdb52b22d79a9b07031336a"
+    },
+    "youtube/videos_vid0_20260827T210851714004Z.json": {
+      "bytes": 17565,
+      "sha256": "aa13f76c119bb243dfe0f8859f6c0ceb36e6677b072945a8621cbba1aedac7d7"
+    },
+    "youtube/videos_vid0_20260827T210853262120Z.json": {
+      "bytes": 206709,
+      "sha256": "58c78ebefb860a8196872d64171e064ee5fe527a7d6524f9b3fc590ce9f3ea62"
+    },
+    "youtube/videos_vid0_20260827T210854433593Z.json": {
+      "bytes": 13144,
+      "sha256": "b1f3cb0973535d516e79a7a3e0d7f843cb9a1cd57a69d58ad80602e212153bbe"
+    },
+    "youtube/videos_vid0_20260827T210856572092Z.json": {
+      "bytes": 135747,
+      "sha256": "157c0bb0bc009f972eff5d76de3786320b69b24c1c741347307e7ee97e8d83f6"
+    },
+    "youtube/videos_vid0_20260827T210857761846Z.json": {
+      "bytes": 63865,
+      "sha256": "531d4373745edea2f629743c6a72ad265d60555281a003ca842f1483ecf7f129"
+    },
+    "youtube/videos_vid0_20260827T210859875795Z.json": {
+      "bytes": 167579,
+      "sha256": "b34d86a336270ca150409f48f41b811060074aa639f659a372f06f530fe5a3eb"
+    },
+    "youtube/videos_vid1_20260827T210900035846Z.json": {
+      "bytes": 38523,
+      "sha256": "163c2d688b18d71735e1abe5ec3e9d9a49f98387e974c088943e580c80106af1"
+    }
+  },
+  "generated_at": "2026-08-27T22:22:10Z",
+  "note": "Digests of raw retrieval responses published as an attachment to the registration rather than committed, per plan section 10. These files are NOT in version control. Until the attachment is made they exist only on the founder's machine under data/raw/; do not prune them.",
+  "total_bytes": 3343904
+}

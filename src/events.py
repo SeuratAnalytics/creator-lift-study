@@ -1,0 +1,251 @@
+"""Candidate event construction and the pre-outcome exclusions, plan 3.1-3.3.
+
+Scope. This stage builds candidate events from the channel set and applies
+every exclusion computable before an outcome series exists: 3.3.1 multiple
+sponsors, 3.3.2 overlapping events, 3.3.2a non-attributable sponsor, 3.3.3
+ambiguous brand term, 3.3.4 insufficient reach data. Exclusion 3.3.5 is
+evaluated on the retrieved pre-period and belongs to a later stage; it is
+represented here only as a status an event has not yet reached.
+
+Two properties this module exists to preserve.
+
+**Nothing is excluded for looking wrong.** Every rule below is a function of
+video metadata and the frozen lists. There is no path that inspects an outcome
+series, and no threshold that could be chosen after seeing which brands it
+removes.
+
+**Every exclusion is logged with its reason.** The exclusion log is a
+published artifact. An event that leaves the sample leaves a row saying which
+numbered rule removed it and on what evidence, so a reader can audit the rule
+rather than trust the count.
+
+Order matters and follows the plan. Attribution (3.3.2a) runs before the
+ambiguity screen (3.3.3), because the screen tests the brand term that
+attribution produced. Overlap (3.3.2) runs last of the brand-level rules,
+because it is defined over the set of events that survived attribution: two
+videos cannot be found to share a brand until each has one.
+"""
+
+from __future__ import annotations
+
+import json
+from dataclasses import dataclass, field, asdict
+from datetime import date, datetime, timedelta
+from pathlib import Path
+
+from . import sponsorship
+from .sponsorship import SignalEvidence
+
+# Plan 5.1 windows, restated here because the overlap rule in 3.3.2 is defined
+# over them and must not drift from the estimation stage.
+PRE_PERIOD_DAYS = 90
+OUTCOME_WINDOW_DAYS = 14
+
+
+class WordListMissing(RuntimeError):
+    pass
+
+
+@dataclass
+class CandidateEvent:
+    video_id: str
+    channel_id: str
+    channel_category: str
+    published_at: str
+    title: str
+    view_count: int | None
+    evidence: SignalEvidence
+    brand: str | None = None
+    brand_term: str | None = None
+    brand_source: str = ""
+    excluded_by: str | None = None      # e.g. "3.3.2 overlapping events"
+    exclusion_detail: str = ""
+
+    @property
+    def included(self) -> bool:
+        return self.excluded_by is None
+
+    def upload_date(self) -> date:
+        return datetime.fromisoformat(
+            self.published_at.replace("Z", "+00:00")).date()
+
+    def pre_period(self) -> tuple[date, date]:
+        d = self.upload_date()
+        return (d - timedelta(days=PRE_PERIOD_DAYS), d - timedelta(days=1))
+
+    def outcome_window(self) -> tuple[date, date]:
+        d = self.upload_date()
+        return (d, d + timedelta(days=OUTCOME_WINDOW_DAYS - 1))
+
+    def span(self) -> tuple[date, date]:
+        """Pre-period start through outcome window end. 3.3.2 tests overlap of
+        one event's outcome window against the other's window OR pre-period,
+        so the union is the interval that matters."""
+        return (self.pre_period()[0], self.outcome_window()[1])
+
+    def exclude(self, rule: str, detail: str = "") -> None:
+        # First rule to fire wins, so the log records the earliest ground for
+        # removal rather than the last one evaluated.
+        if self.excluded_by is None:
+            self.excluded_by, self.exclusion_detail = rule, detail
+
+    def log_row(self) -> dict:
+        return {
+            "video_id": self.video_id,
+            "channel_id": self.channel_id,
+            "channel_category": self.channel_category,
+            "published_at": self.published_at,
+            "brand": self.brand,
+            "brand_term": self.brand_term,
+            "brand_source": self.brand_source,
+            "included": self.included,
+            "excluded_by": self.excluded_by,
+            "exclusion_detail": self.exclusion_detail,
+            "signals": self.evidence.as_dict(),
+        }
+
+
+# ---------- 3.3.3 word list ----------
+
+def load_word_list(path: Path) -> set[str]:
+    """The frozen top-5,000 English words list published with the plan.
+
+    Plan 3.3.3 makes this the whole of the ambiguity screen, the entity
+    requirement having been withdrawn as unreproducible. There is no fallback:
+    running the screen against an absent or improvised list would let the
+    exclusion depend on whichever word list happened to be at hand.
+    """
+    if not path.exists():
+        raise WordListMissing(
+            f"no word list at {path}. Plan 3.3.3 screens brand terms against a "
+            "frozen top-5,000 English words list published with the plan. Its "
+            "source is a sample-definition choice and is not made here."
+        )
+    words = {w.strip().lower() for w in path.read_text().split() if w.strip()}
+    if not words:
+        raise WordListMissing(f"word list at {path} is empty")
+    return words
+
+
+# ---------- construction ----------
+
+def build_candidates(videos, channel_category, domain_index=None,
+                     blocklist=None) -> list[CandidateEvent]:
+    """Apply plan 3.2 to each video and keep those carrying two of three signals.
+
+    `videos` is an iterable of dicts with id, channel_id, published_at, title,
+    description, view_count, paid_flag. `channel_category` maps channel_id to
+    its assigned category from the snapshot.
+    """
+    out = []
+    for v in videos:
+        ev = sponsorship.detect(
+            v["title"], v.get("description", ""),
+            paid_flag=bool(v.get("paid_flag")),
+            domain_index=domain_index,
+        )
+        if not ev.qualifies:
+            continue
+        out.append(CandidateEvent(
+            video_id=v["id"],
+            channel_id=v["channel_id"],
+            channel_category=channel_category.get(v["channel_id"], ""),
+            published_at=v["published_at"],
+            title=v["title"],
+            view_count=v.get("view_count"),
+            evidence=ev,
+            brand=ev.s3_brand,
+            brand_term=getattr(ev, "s3_term", None),
+            brand_source=getattr(ev, "s3_source", ""),
+        ))
+    return out
+
+
+# ---------- exclusions ----------
+
+def apply_exclusions(events: list[CandidateEvent], word_list: set[str]
+                     ) -> list[CandidateEvent]:
+    """Apply 3.3.1, 3.3.2a, 3.3.3, 3.3.4 and 3.3.2, in the plan's order."""
+    for e in events:
+        ev = e.evidence
+
+        # 3.3.1 multiple sponsors: non-attributable, not resolved by choosing.
+        if "multiple roster sponsors" in ev.s3_reason:
+            e.exclude("3.3.1 multiple sponsors", ev.s3_reason)
+            continue
+
+        # 3.3.2a no sponsor link resolvable to a single brand.
+        if e.brand is None:
+            e.exclude("3.3.2a non-attributable sponsor", ev.s3_reason)
+            continue
+
+        # 3.3.3 ambiguous brand term, judged only against the frozen list.
+        term = (e.brand_term or "").strip().lower()
+        if term in word_list:
+            e.exclude("3.3.3 ambiguous brand term",
+                      f"{term!r} appears in the frozen top-5,000 English words list")
+            continue
+
+        # 3.3.4 reach uncomputable: hidden, private, deleted, or no count.
+        if e.view_count is None:
+            e.exclude("3.3.4 insufficient reach data",
+                      "viewCount hidden or video unavailable at measurement time")
+            continue
+
+    # 3.3.2 overlapping events. Defined over events that survived attribution,
+    # since two videos cannot be found to share a brand before each has one.
+    # BOTH events are excluded: choosing between them would be an analyst
+    # decision, which is the thing this plan exists to remove.
+    by_brand: dict[str, list[CandidateEvent]] = {}
+    for e in events:
+        if e.included and e.brand:
+            by_brand.setdefault(e.brand, []).append(e)
+
+    for brand, group in by_brand.items():
+        for i, a in enumerate(group):
+            for b in group[i + 1:]:
+                a_lo, a_hi = a.span()
+                b_lo, b_hi = b.span()
+                if a_lo <= b_hi and b_lo <= a_hi:
+                    detail = (f"{brand}: {a.video_id} and {b.video_id} have "
+                              f"overlapping windows; both excluded")
+                    a.exclude("3.3.2 overlapping events", detail)
+                    b.exclude("3.3.2 overlapping events", detail)
+    return events
+
+
+def write_exclusion_log(events: list[CandidateEvent], path: Path) -> None:
+    """The exclusion log is a published artifact, not a debug aid."""
+    path.parent.mkdir(parents=True, exist_ok=True)
+    with path.open("w") as fh:
+        for e in events:
+            fh.write(json.dumps(e.log_row(), sort_keys=True) + "\n")
+
+
+def summarise(events: list[CandidateEvent]) -> dict:
+    """Counts for plan 3.4, including the concentration it requires reported."""
+    kept = [e for e in events if e.included]
+    by_rule: dict[str, int] = {}
+    for e in events:
+        if e.excluded_by:
+            by_rule[e.excluded_by] = by_rule.get(e.excluded_by, 0) + 1
+    brands: dict[str, int] = {}
+    creators: dict[str, int] = {}
+    for e in kept:
+        brands[e.brand] = brands.get(e.brand, 0) + 1
+        creators[e.channel_id] = creators.get(e.channel_id, 0) + 1
+    top_brand = max(brands.values()) if brands else 0
+    return {
+        "candidates": len(events),
+        "included": len(kept),
+        "excluded_by_rule": by_rule,
+        "distinct_brands": len(brands),
+        "distinct_creators": len(creators),
+        # Plan 3.4: concentration is reported, never capped. Capping events per
+        # brand would be sample manipulation.
+        "max_events_one_brand": top_brand,
+        "share_largest_brand": (top_brand / len(kept)) if kept else 0.0,
+        "meets_3_4_floors": (
+            len(kept) >= 40 and len(brands) >= 20 and len(creators) >= 20
+        ),
+    }

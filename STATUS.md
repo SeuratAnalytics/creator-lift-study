@@ -47,22 +47,54 @@ instruction; it is not in the GOVERNANCE §5 lists either way.
 
 ## Done
 
-- Trends smoke test, two runs. Endpoint verified as real Google Trends.
-  Volume floor re-run one-keyword-per-request: 17/17 clear. Cache probe
-  passed: three separate submissions of an identical request differ on 77% of
-  days, mean absolute difference ~2 index points, three-pull CV 1.17% against
-  a 15% bound. $0.0675 spent, balance $0.9190.
-- YouTube probe, two runs, 7 channels, 160 videos. Paid-promotion search
-  filter **accepted and functional** for API-key requests; 18 flagged videos
-  across 6 of 7 channels. Signal 1 is available. 843 of 10,000 units used,
-  8 of 100 search calls.
-- Post-corrections re-score on the same cached corpus: S3 fire rate 55.6% →
-  26.9%, qualifying 21.2% → 12.5%, brand-resolved 6 → 12, distinct brands 5 → 5.
-- `src/snapshot.py` and `tests/test_snapshot.py`: schema validation,
-  assignment-rule recomputation, capture-date and channel_id checks,
-  per-category completeness, SHA-256 freeze and verification.
-- **43 tests passing**: 22 sponsorship, 12 snapshot, 9 offline retrieval.
-  GOVERNANCE §6 records 26; that line is stale.
+- Trends smoke test, two runs. Endpoint verified. Volume floor one-keyword-per-
+  request: 17/17 clear. Cache probe passed; three-pull CV 1.17% against a 15%
+  bound. $0.0675 spent, balance $0.9190.
+- YouTube probe, two runs, 7 channels, 160 videos. Paid-promotion filter
+  accepted and functional for API-key requests. 843 of 10,000 units, 8 of 100
+  search calls.
+- **Version control established.** `git init`, anchor-eligible history begun.
+  Credentials verified absent from every staged blob before the first commit;
+  `.env` and `env-template.txt` are gitignored and keep their real values on
+  disk. `env-example.txt` is the tracked placeholder and `setup.sh` now points
+  at it, so a fresh clone no longer fails without explanation.
+- **Section 10 split implemented.** 60 Trends responses committed, including
+  every repeated pull rather than the pointwise mean. 51 YouTube responses
+  untracked and digested into `data/response_manifest.json` by `src/manifest.py`.
+  **Those 51 files now exist only on this machine until the OSF attachment is
+  made. Do not prune `data/raw/youtube/`.**
+- `src/snapshot.py`: schema, assignment-rule recomputation, capture-date and
+  channel_id checks, the 3.1 shortfall bands, SHA-256 freeze and verification.
+- `src/events.py`: candidate construction per 3.2 and the pre-outcome
+  exclusions 3.3.1, 3.3.2, 3.3.2a, 3.3.3, 3.3.4, with the published exclusion
+  log and the 3.4 concentration summary.
+- **61 tests passing**: 22 sponsorship, 15 snapshot, 15 events, 9 retrieval.
+
+## Finding: multi-sponsor videos are not visible in the exclusion log
+
+Since S3 requires attribution, a video naming two roster sponsors fails S3.
+With only a disclosure token it carries one signal, so it never becomes a
+candidate under 3.2 and never reaches 3.3. Exclusion 3.3.1 can therefore only
+fire where the paid flag and a token together supply two signals without S3.
+
+Both behaviours are correct as specified — 3.2 is candidacy, 3.3 is exclusion,
+and a non-candidate is not an excluded event. The consequence is one of
+observability rather than correctness: the exclusion log is a published
+artifact, and a reader cannot see from it how many videos named more than one
+sponsor, because most were filtered a stage earlier and silently.
+
+Sections 3.2 and 3.3 are founder-owned, so nothing has been changed. If it is
+worth closing, the cheap fix is to log 3.2 non-candidates that carried any
+signal at all, alongside the exclusion log rather than inside it.
+
+## Blocked on the word list
+
+`src/events.py` implements the 3.3.3 screen but refuses to run without the
+frozen top-5,000 English words list the plan says is published with it. That
+file does not exist yet, and choosing its source sets an exclusion, which is
+sample definition and therefore the founder's. `load_word_list` raises rather
+than improvising, since running the screen against whichever list came to hand
+would let the exclusion depend on that choice.
 
 ## Open, agent-owned, not blocked
 

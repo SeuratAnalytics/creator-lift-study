@@ -1,7 +1,11 @@
 # Proposed amendments
 
-Per GOVERNANCE §2. The agent appends; the founder rules and makes the edit.
-Nothing else edits `pre-analysis-plan-v1.md` or `donor-term-mapping-v1.md`.
+Per GOVERNANCE §2, as loosened on 27 August. The agent may now amend both
+documents directly, **except** anything touching the sample definition
+(sections 3.1 through 3.4: the universe, the exclusions, the floors) and
+registration, which remain the founder's. Direct edits are logged here as
+`APPLIED` with the same fields, so the reasoning survives even though no one
+ruled on it.
 
 Format:
 
@@ -10,7 +14,12 @@ Format:
     Problem:        <what is wrong, with evidence>
     Proposed text:  <the replacement>
     Effect:         <what this does to the sample, quantified where possible>
-    Status:         PROPOSED
+    Status:         ACCEPTED, applied by founder in plan v1.7. The ruling added
+                the five-pull requirement: all repeated pulls of each series are
+                committed, not only the pointwise mean, because the cross-pull CV
+                driving 3.3.5 cannot be recomputed from an averaged series.
+                Implemented: data/raw/youtube/ untracked, digests recorded in
+                data/response_manifest.json by src/manifest.py.
 
 ---
 
@@ -59,7 +68,12 @@ Effect:         No change to the sample, the specification, or any estimate.
                 omits the raw evidence or carries roughly half a gigabyte of
                 YouTube metadata that no analysis step reads.
 
-Status:         PROPOSED
+Status:         ACCEPTED, applied by founder in plan v1.7. The ruling added
+                the five-pull requirement: all repeated pulls of each series are
+                committed, not only the pointwise mean, because the cross-pull CV
+                driving 3.3.5 cannot be recomputed from an averaged series.
+                Implemented: data/raw/youtube/ untracked, digests recorded in
+                data/response_manifest.json by src/manifest.py.
 
 ---
 

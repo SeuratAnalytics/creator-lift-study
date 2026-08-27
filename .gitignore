@@ -14,6 +14,13 @@ __pycache__/
 *.pyc
 .venv/
 
+# Raw YouTube responses are published as an attachment to the registration
+# rather than committed (plan section 10): frame provenance, several hundred
+# megabytes at full scale, read by no model. Their digests ARE committed, in
+# data/response_manifest.json. Until the attachment is made these files exist
+# only on this machine; do not prune data/raw/youtube/.
+data/raw/youtube/
+
 # Scratch state, not evidence.
 data/smoke_state*.json
 data/yt_probe_state.json
