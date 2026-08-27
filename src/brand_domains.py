@@ -140,6 +140,22 @@ BRAND_DOMAINS: dict[str, list[str]] = {
     "Empower Personal Dashboard": ["empower.com", "personalcapital.com"],
     "Copilot Money": ["copilot.money"],
     "Monarch Money": ["monarchmoney.com"],
+
+    # --- Added from reconnaissance, mapping section 9c ---
+    # Each observed on six or more distinct channels across 857 channels
+    # and 59,034 videos. Canonical names extracted from the corpus
+    # disclosure text with URLs stripped, not supplied: see
+    # data/roster_names.json for occurrence counts and alternative
+    # renderings. Casing is cosmetic, Trends matching is case-insensitive.
+    "Epidemic Sound": ["epidemicsound.com"],
+    "skool": ["skool.com"],
+    "BetterHelp": ["betterhelp.com"],
+    "Webull": ["webull.com"],
+    "Whatnot": ["whatnot.com"],
+    "Zocdoc": ["zocdoc.com"],
+    "Saily": ["saily.com"],
+    "CapCut": ["capcut.com"],
+    "accio": ["accio.com"],
 }
 
 

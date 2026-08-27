@@ -1,0 +1,74 @@
+{
+  "accio.com": {
+    "alternatives": [
+      "Accio",
+      "ACCIO"
+    ],
+    "name": "accio",
+    "occurrences": 83,
+    "variant": "accio"
+  },
+  "betterhelp.com": {
+    "alternatives": [],
+    "name": "BetterHelp",
+    "occurrences": 253,
+    "variant": "betterhelp"
+  },
+  "capcut.com": {
+    "alternatives": [
+      "Capcut",
+      "capcut"
+    ],
+    "name": "CapCut",
+    "occurrences": 150,
+    "variant": "capcut"
+  },
+  "epidemicsound.com": {
+    "alternatives": [
+      "EPIDEMIC SOUND"
+    ],
+    "name": "Epidemic Sound",
+    "occurrences": 822,
+    "variant": "epidemic sound"
+  },
+  "saily.com": {
+    "alternatives": [],
+    "name": "Saily",
+    "occurrences": 38,
+    "variant": "saily"
+  },
+  "skool.com": {
+    "alternatives": [
+      "Skool"
+    ],
+    "name": "skool",
+    "occurrences": 62,
+    "variant": "skool"
+  },
+  "webull.com": {
+    "alternatives": [
+      "WeBull",
+      "webull"
+    ],
+    "name": "Webull",
+    "occurrences": 297,
+    "variant": "webull"
+  },
+  "whatnot.com": {
+    "alternatives": [
+      "whatnot",
+      "WhatNot"
+    ],
+    "name": "Whatnot",
+    "occurrences": 82,
+    "variant": "whatnot"
+  },
+  "zocdoc.com": {
+    "alternatives": [
+      "ZocDoc"
+    ],
+    "name": "Zocdoc",
+    "occurrences": 22,
+    "variant": "zocdoc"
+  }
+}

@@ -2,7 +2,7 @@
 
 **Companion to:** Pre-Analysis Plan v1.0, section 5.2
 **Status:** DRAFT. Must be frozen and published before any outcome data is retrieved.
-**Version:** 1.4
+**Version:** 1.5
 
 ---
 
@@ -215,6 +215,49 @@ claimed by two brands, or attribution is ambiguous. And no domain in the map
 may also appear in the sponsor-link blocklist: `cash.app` sat in both, which
 made Cash App unreachable as either a treated brand or a donor while remaining
 in the Finance tier A pool.
+
+## 9c. Roster construction rule (added v1.5)
+
+Reconnaissance surfaces far more sponsor domains than the roster was seeded
+with, and admitting them one batch at a time by judgment would make the
+sample depend on who reviewed which list. The procedure below is mechanical
+and is applied without further approval.
+
+**Why an entry matters.** Adding a domain to the roster moves it from tier-2
+label attribution to tier-1 brand attribution, and the difference is the term
+sent to Trends. A derived label such as `epidemicsound` is not a string anyone
+searches, so it fails the volume and missingness floors in plan section 3.3.5
+and the event is excluded as too small to measure. The brand's actual name is
+the query people type. The roster entry is therefore the difference between a
+real campaign entering the sample and being discarded for a reason that is an
+artifact of how its domain is spelled.
+
+**The cross-channel threshold.** A domain observed on **six or more distinct
+channels** in the reconnaissance corpus is a sponsor candidate. The
+discriminator works because creator-owned property is single-channel by
+construction: at 857 channels, 83% of observed domains appeared on exactly one
+channel and only 27 crossed six. The threshold is fixed here rather than tuned
+per batch. Domains below it remain tier-2 and are attributed by label.
+
+**The canonical name is taken from the corpus, not supplied.** For each
+candidate, the brand name is extracted from the disclosure text adjacent to
+the link in the video descriptions where it appears, which is where creators
+render the name as the advertiser presents it. Where the corpus yields more
+than one rendering, the most frequent is used and the alternatives are
+recorded. A name that cannot be sourced from the corpus is not invented: the
+domain stays tier-2 and the failure is logged.
+
+**Order.** Blocklist membership is decided before roster candidacy. A domain
+that is social, affiliate, shortener, streaming infrastructure or
+channel-owned is never a sponsor candidate however many channels carry it.
+The reconnaissance corpus made this concrete: `yt.link` appeared on 40
+channels, more than any genuine sponsor, and would otherwise have entered the
+sample as the brand `yt`.
+
+**Publication.** The roster, the reconnaissance domain ranking that produced
+it, and the name-extraction evidence for every entry are published together,
+so a reader can see which domains cleared the threshold and how each name was
+derived.
 
 ## 9b. Affiliate and shortener exclusions (added v1.3)
 
