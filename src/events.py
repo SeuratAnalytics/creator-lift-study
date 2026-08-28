@@ -34,7 +34,25 @@ from datetime import date, datetime, timedelta
 from pathlib import Path
 
 from . import sponsorship
-from .sponsorship import SignalEvidence
+from .sponsorship import SignalEvidence, normalise_identity
+
+
+def snapshot_identity_set(snapshot) -> set[str]:
+    """Normalised handles and names for EVERY channel in the snapshot.
+
+    Passed into detection so a creator cross-promoting their own property from
+    a different channel is caught: grahamstephan.com arriving via
+    @thegrahamstephanshow is the general case. Built here rather than left to
+    each caller, because a caller that forgets it gets a silently weaker screen
+    that still looks like it is working -- which is exactly what happened
+    between implementing this and wiring it in.
+    """
+    ids = set()
+    for c in snapshot.channels:
+        ids.add(normalise_identity(c.channel_handle))
+        ids.add(normalise_identity(c.channel_name))
+    ids.discard("")
+    return ids
 
 # Plan 5.1 windows, restated here because the overlap rule in 3.3.2 is defined
 # over them and must not drift from the estimation stage.

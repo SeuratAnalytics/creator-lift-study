@@ -2,7 +2,7 @@
 
 ## Incremental branded-search demand from YouTube creator advertising: a multi-campaign study
 
-**Authors:** Matt Pereira, Laura Simon (Seurat Analytics) **Version:** 1.18, draft for registration **Registry:** Open Science Framework (osf.io), public, time-locked **Status:** NOT YET REGISTERED. No outcome data has been retrieved.
+**Authors:** Matt Pereira, Laura Simon (Seurat Analytics) **Version:** 1.19, draft for registration **Registry:** Open Science Framework (osf.io), public, time-locked **Status:** NOT YET REGISTERED. No outcome data has been retrieved.
 
 ---
 
@@ -97,7 +97,9 @@ The universe is defined mechanically and without reference to any outcome.
     
   **Neither signal excludes anything.** They are published beside the assignment so a reader can see which assignments are corroborated and which rest on the vendor alone. Where a category's assignments are systematically uncorroborated, that is reported as a limitation of that category rather than resolved by a rule invented after the fact. Finance is the category most exposed to this and is also the category drawing donors from itself alone under donor mapping section 5.2.  
     
-- **If a category cannot supply 150\.** Social Blade may not publish 150 ranked US channels in every one of the six categories; Finance and Fitness are the likely shortfalls. Where a category supplies fewer than 150, **all available ranked channels in that category are taken**, and the actual count is recorded in the snapshot and published. Where a category supplies fewer than **50**, the category is **excluded from the study entirely** and its exclusion is reported alongside the results.  
+- **If a category cannot supply the target depth.** Where a category supplies fewer than 300 ranked US channels, **all available ranked channels in that category are taken**, and the actual count is recorded in the snapshot and published. Where a category supplies fewer than **50**, the category is **excluded from the study entirely** and its exclusion is reported alongside the results.  
+    
+  The 50-channel floor is absolute and does not scale with the target depth: it exists because a category represented by a handful of channels contributes too few brands to support its term in section 6 while still appearing in the results as though it had been measured. A category short of the target but well above the floor is simply taken in full, and the shortfall is a published fact about the frame rather than a defect.  
     
   Both thresholds are fixed here rather than decided at capture, because a shortfall discovered during capture would otherwise be resolved by whoever was running the capture. The 50-channel floor exists because a category represented by a handful of channels contributes too few brands to support the category term in section 6 while still appearing in the results as though it had been measured.  
     

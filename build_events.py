@@ -20,6 +20,7 @@ from src.events import (build_candidates, apply_exclusions, summarise,
                         load_word_list, write_exclusion_log,
                         write_non_candidate_log, summarise_non_candidates)
 from src.snapshot import load_snapshot
+from src.events import snapshot_identity_set
 
 WORDS = load_word_list(Path("data/frozen/common_words_5000.txt"))
 
@@ -45,7 +46,8 @@ def run(label, after, before):
     for v in vids:
         v["channel_handle"] = handle.get(v["channel_id"], "")
         v["channel_name"] = name.get(v["channel_id"], "")
-    cands, non = build_candidates(vids, cat)
+    ids = snapshot_identity_set(snap)
+    cands, non = build_candidates(vids, cat, snapshot_identities=ids)
     events = apply_exclusions(cands, WORDS)
     s = summarise(events)
     ns = summarise_non_candidates(non)

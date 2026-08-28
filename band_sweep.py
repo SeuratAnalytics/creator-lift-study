@@ -6,6 +6,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from build_events import load_videos, WORDS
 from src.events import build_candidates, apply_exclusions, summarise
 from src.snapshot import load_snapshot
+from src.events import snapshot_identity_set
 
 snap = load_snapshot()
 cat = {c.channel_id: c.category for c in snap.channels}
@@ -17,7 +18,7 @@ def score(a, b):
     for x in v:
         x["channel_handle"] = handle.get(x["channel_id"], "")
         x["channel_name"] = name.get(x["channel_id"], "")
-    ev = apply_exclusions(build_candidates(v, cat)[0], WORDS)
+    ev = apply_exclusions(build_candidates(v, cat, snapshot_identities=snapshot_identity_set(snap))[0], WORDS)
     return summarise(ev), len(v)
 
 print("=== 30-day bands across the recon window ===")
