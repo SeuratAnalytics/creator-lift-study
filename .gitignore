@@ -6,6 +6,7 @@
 # public and live rather than merely on disk.
 .env
 env-template.txt
+.gh_token_tmp
 
 .DS_Store
 *.log
