@@ -211,8 +211,10 @@ against synthetic series long before any outcome exists. Being blocked on
    units, and the full-sample distributions both produce. Include the
    interpretation rule that halts the study if placebos are not centered near
    zero.
-4. **Detection floor**, plan 5.5. Computed before each read, published beside
-   the estimate.
+4. **Detection floor**, plan 5.5. Computed before each read from the fitted
+   pre-period model and the forecast counterfactual, by injecting synthetic
+   effects and finding the smallest recovered with 80% probability. Published
+   beside every estimate, null or not.
 5. **Pooling**, plan 6.1 and 6.2. `brms` multilevel meta-regression with
    crossed brand and creator effects; `metafor::rma.mv` with REML and
    cluster-robust errors as the confirmatory model. Validate on simulated
