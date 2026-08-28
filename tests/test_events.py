@@ -85,11 +85,42 @@ def test_hidden_view_count_excluded_by_3_3_4():
     assert e[0].excluded_by == "3.3.4 insufficient reach data"
 
 
-def test_overlapping_events_both_excluded():
-    """Plan 3.3.2: choosing between them would be an analyst decision."""
+def test_chain_keeps_the_earliest_and_drops_the_contaminated():
+    """Plan 3.3.2 v1.13: the earliest has a clean pre-period and survives.
+    Excluding both biased the sample toward brands running exactly one
+    campaign, which selects against heavy creator advertisers."""
+    e = _run([_v("x", "#ad https://nordvpn.com/a", pub="2026-04-10T00:00:00Z"),
+              _v("y", "#ad https://nordvpn.com/b", pub="2026-05-20T00:00:00Z")])
+    by = {c.video_id: c for c in e}
+    assert by["x"].included, by["x"].exclusion_detail
+    assert by["y"].excluded_by == "3.3.2 contaminated pre-period"
+
+
+def test_pair_inside_one_outcome_window_loses_both():
+    """Edge in the 3.3.2 text: the clause is "pre-period OR outcome window",
+    so a second campaign landing within 14 days excludes the earlier event too
+    -- its outcome window contains the later event. "The earliest survives"
+    holds for chains spaced beyond the outcome window, not within it. Logged
+    PROVISIONAL; a second campaign during measurement does invalidate the
+    estimate, so excluding both is the conservative reading."""
     e = _run([_v("x", "#ad https://nordvpn.com/a", pub="2026-04-10T00:00:00Z"),
               _v("y", "#ad https://nordvpn.com/b", pub="2026-04-20T00:00:00Z")])
-    assert all(c.excluded_by == "3.3.2 overlapping events" for c in e)
+    assert all(c.excluded_by == "3.3.2 contaminated pre-period" for c in e)
+
+
+def test_later_event_survives_once_the_span_clears():
+    e = _run([_v("x", "#ad https://nordvpn.com/a", pub="2026-01-01T00:00:00Z"),
+              _v("y", "#ad https://nordvpn.com/b", pub="2026-06-01T00:00:00Z")])
+    assert all(c.included for c in e), [c.exclusion_detail for c in e]
+
+
+def test_pre_period_predating_the_walk_is_excluded():
+    """Verifiable rather than assumed: an unwalked pre-period cannot be
+    checked for an earlier campaign."""
+    from src.events import apply_exclusions as ax
+    v = _v("x", "#ad https://nordvpn.com/a", pub="2026-04-10T00:00:00Z")
+    ev = ax(build_candidates([v], CATS)[0], WORDS, walk_start="2026-03-01")
+    assert ev[0].excluded_by == "3.3.2 pre-period predates the walk"
 
 
 def test_same_brand_far_apart_both_survive():

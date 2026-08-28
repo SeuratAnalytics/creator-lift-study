@@ -187,8 +187,8 @@ def build_candidates(videos, channel_category, domain_index=None,
 
 # ---------- exclusions ----------
 
-def apply_exclusions(events: list[CandidateEvent], word_list: set[str]
-                     ) -> list[CandidateEvent]:
+def apply_exclusions(events: list[CandidateEvent], word_list: set[str],
+                     walk_start: str | None = None) -> list[CandidateEvent]:
     """Apply 3.3.1, 3.3.2a, 3.3.3, 3.3.4 and 3.3.2, in the plan's order."""
     for e in events:
         ev = e.evidence
@@ -216,25 +216,50 @@ def apply_exclusions(events: list[CandidateEvent], word_list: set[str]
                       "viewCount hidden or video unavailable at measurement time")
             continue
 
-    # 3.3.2 overlapping events. Defined over events that survived attribution,
-    # since two videos cannot be found to share a brand before each has one.
-    # BOTH events are excluded: choosing between them would be an analyst
-    # decision, which is the thing this plan exists to remove.
+    # 3.3.2 contaminated pre-period (plan v1.13). An event is excluded where
+    # its OWN pre-period or outcome window contains another qualifying event
+    # for the same brand.
+    #
+    # The earlier rule excluded both events of an overlapping pair. That cost
+    # half the sample, and worse, it biased it: a brand running two or more
+    # campaigns in the band contributed nothing, so the survivors were exactly
+    # the brands that ran precisely one creator campaign. That selects against
+    # heavy creator advertisers, who are the advertisers the question is about.
+    #
+    # This rule is still not a choice. In a chain the earliest event has a
+    # clean pre-period and survives; ordering is by upload date, which uses no
+    # outcome data.
     by_brand: dict[str, list[CandidateEvent]] = {}
     for e in events:
         if e.included and e.brand:
             by_brand.setdefault(e.brand, []).append(e)
 
     for brand, group in by_brand.items():
-        for i, a in enumerate(group):
-            for b in group[i + 1:]:
-                a_lo, a_hi = a.span()
-                b_lo, b_hi = b.span()
-                if a_lo <= b_hi and b_lo <= a_hi:
-                    detail = (f"{brand}: {a.video_id} and {b.video_id} have "
-                              f"overlapping windows; both excluded")
-                    a.exclude("3.3.2 overlapping events", detail)
-                    b.exclude("3.3.2 overlapping events", detail)
+        group.sort(key=lambda e: e.upload_date())
+        for e in group:
+            lo, hi = e.span()
+            others = [o for o in group
+                      if o is not e and lo <= o.upload_date() <= hi]
+            if others:
+                e.exclude(
+                    "3.3.2 contaminated pre-period",
+                    f"{brand}: {', '.join(o.video_id for o in others[:3])} "
+                    f"fall within this event's pre-period or outcome window",
+                )
+
+    # 3.3.2 second clause: a pre-period reaching back before the start of the
+    # reconnaissance walk cannot be checked for an earlier campaign, so the
+    # clean pre-period would be assumed rather than verified.
+    if walk_start:
+        ws = date.fromisoformat(walk_start)
+        for e in events:
+            if e.included and e.pre_period()[0] < ws:
+                e.exclude(
+                    "3.3.2 pre-period predates the walk",
+                    f"pre-period opens {e.pre_period()[0]}, before the "
+                    f"reconnaissance walk began {ws}; contamination by an "
+                    "earlier campaign for this brand cannot be checked",
+                )
     return events
 
 

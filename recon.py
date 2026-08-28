@@ -27,12 +27,17 @@ from src.brand_domains import unmapped_domain_report
 
 # Recon may run over a wider frame than the universe (plan 3.1): the roster is
 # a lookup table, not a sample, so more videos means better attribution.
+# Extended back to 2026-02-01 for plan 3.3.2 v1.13: an event whose pre-period
+# reaches before the walk cannot be checked for an earlier campaign, and is
+# excluded. With the walk starting 2026-05-27 only uploads from 2026-08-25
+# survived that clause -- five events at any band width. Ninety days of walk
+# must precede the band's start.
 # Ends at capture date rather than a month back: the walk pages newest-first,
 # so a band closing in the past spends units paging over videos it then
 # discards. Three months ending now costs roughly half what three months
 # ending in August did, for the same number of in-band videos.
-BAND_AFTER = "2026-05-27T00:00:00Z"
-BAND_BEFORE = "2026-08-27T23:59:59Z"
+BAND_AFTER = "2026-02-01T00:00:00Z"
+BAND_BEFORE = "2026-08-28T23:59:59Z"
 STATE = Path("data/recon_state.json")
 
 
