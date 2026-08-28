@@ -68,7 +68,7 @@ def run(label, after, before):
 
 if __name__ == "__main__":
     wide = run("WIDE recon window", "2026-05-27", "2026-08-27")
-    band = run("30-DAY BAND", "2026-06-15", "2026-07-14")
+    band = run("60-DAY BAND (plan 3.1 v1.14)", "2026-06-30", "2026-08-28")
 
     events, non, s = band
     Path("data").mkdir(exist_ok=True)
