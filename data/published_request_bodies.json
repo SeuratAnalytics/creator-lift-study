@@ -1,0 +1,158 @@
+{
+  "auth": "Bearer token, not published",
+  "captured_at": "2026-08-27",
+  "endpoint": "https://api.channelcrawler.com/v1/channels/search",
+  "note": "Published verbatim per plan 3.1 so the frame is reissuable as run. Requests paginate at 100 via page.next_cursor. Billing follows channels RETURNED at 0.1 credits each; search:preview quotes the whole matching set and is free. Email enrichment never requested.",
+  "requests": {
+    "Fashion": {
+      "tier_1_ranks_1_to_150": {
+        "ai_category": [
+          "Fashion"
+        ],
+        "country": [
+          "US"
+        ],
+        "limit": 100,
+        "sort": "subscribers_desc",
+        "total_subscribers_min": 1099620
+      },
+      "tier_2_ranks_151_to_300": {
+        "ai_category": [
+          "Fashion"
+        ],
+        "country": [
+          "US"
+        ],
+        "limit": 100,
+        "sort": "subscribers_desc",
+        "total_subscribers_max": 1099619,
+        "total_subscribers_min": 611343
+      }
+    },
+    "Finance": {
+      "tier_1_ranks_1_to_150": {
+        "ai_category": [
+          "Finance & Cryptocurrency"
+        ],
+        "country": [
+          "US"
+        ],
+        "limit": 100,
+        "sort": "subscribers_desc",
+        "total_subscribers_min": 928723
+      },
+      "tier_2_ranks_151_to_300": {
+        "ai_category": [
+          "Finance & Cryptocurrency"
+        ],
+        "country": [
+          "US"
+        ],
+        "limit": 100,
+        "sort": "subscribers_desc",
+        "total_subscribers_max": 928722,
+        "total_subscribers_min": 513688
+      }
+    },
+    "Fitness": {
+      "tier_1_ranks_1_to_150": {
+        "ai_category": [
+          "Fitness"
+        ],
+        "country": [
+          "US"
+        ],
+        "limit": 100,
+        "sort": "subscribers_desc",
+        "total_subscribers_min": 1221689
+      },
+      "tier_2_ranks_151_to_300": {
+        "ai_category": [
+          "Fitness"
+        ],
+        "country": [
+          "US"
+        ],
+        "limit": 100,
+        "sort": "subscribers_desc",
+        "total_subscribers_max": 1221688,
+        "total_subscribers_min": 660171
+      }
+    },
+    "Food": {
+      "tier_1_ranks_1_to_150": {
+        "ai_category": [
+          "Food, Drink & Cooking"
+        ],
+        "country": [
+          "US"
+        ],
+        "limit": 100,
+        "sort": "subscribers_desc",
+        "total_subscribers_min": 3321277
+      },
+      "tier_2_ranks_151_to_300": {
+        "ai_category": [
+          "Food, Drink & Cooking"
+        ],
+        "country": [
+          "US"
+        ],
+        "limit": 100,
+        "sort": "subscribers_desc",
+        "total_subscribers_max": 3321276,
+        "total_subscribers_min": 1905276
+      }
+    },
+    "Gaming": {
+      "tier_1_ranks_1_to_150": {
+        "ai_category": [
+          "Gaming"
+        ],
+        "country": [
+          "US"
+        ],
+        "limit": 100,
+        "sort": "subscribers_desc",
+        "total_subscribers_min": 6250936
+      },
+      "tier_2_ranks_151_to_300": {
+        "ai_category": [
+          "Gaming"
+        ],
+        "country": [
+          "US"
+        ],
+        "limit": 100,
+        "sort": "subscribers_desc",
+        "total_subscribers_max": 6250935,
+        "total_subscribers_min": 4297830
+      }
+    },
+    "Technology": {
+      "tier_1_ranks_1_to_150": {
+        "ai_category": [
+          "Tech, AI & Software"
+        ],
+        "country": [
+          "US"
+        ],
+        "limit": 100,
+        "sort": "subscribers_desc",
+        "total_subscribers_min": 1661138
+      },
+      "tier_2_ranks_151_to_300": {
+        "ai_category": [
+          "Tech, AI & Software"
+        ],
+        "country": [
+          "US"
+        ],
+        "limit": 100,
+        "sort": "subscribers_desc",
+        "total_subscribers_max": 1661137,
+        "total_subscribers_min": 1026378
+      }
+    }
+  }
+}
