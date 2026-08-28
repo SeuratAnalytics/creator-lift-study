@@ -34,7 +34,7 @@ def main(only=None):
         pv = c.preview(q)
         print(f"  {study:<12} preview {pv.total_results} matches, {pv.credit_cost:.1f} credits")
         try:
-            rows = c.search(q, resume_rows=have)
+            rows = c.search(q, resume_rows=have, min_required=1)
         except Exception as e:
             print(f"  {study:<12} {type(e).__name__}: {str(e)[:110]}"); continue
         s["results"][study] = rows

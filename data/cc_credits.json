@@ -9,9 +9,69 @@
       "cost": 10.0,
       "label": "300/category extension, Fashion page 1: 100 channels returned and billed; page 2 refused with 402 PAYMENT_REQUIRED",
       "remaining_after": 0.0
+    },
+    {
+      "cost": 0.0,
+      "label": "100 credits added for the 300/category extension (plan 3.1 v1.18)",
+      "remaining_after": 100.0
+    },
+    {
+      "cost": 5.0,
+      "label": "Fashion page",
+      "remaining_after": 95.0
+    },
+    {
+      "cost": 10.0,
+      "label": "Technology page",
+      "remaining_after": 85.0
+    },
+    {
+      "cost": 5.0,
+      "label": "Technology page",
+      "remaining_after": 80.0
+    },
+    {
+      "cost": 10.0,
+      "label": "Food page",
+      "remaining_after": 70.0
+    },
+    {
+      "cost": 4.9,
+      "label": "Food page",
+      "remaining_after": 65.1
+    },
+    {
+      "cost": 10.0,
+      "label": "Fitness page",
+      "remaining_after": 55.099999999999994
+    },
+    {
+      "cost": 5.0,
+      "label": "Fitness page",
+      "remaining_after": 50.099999999999994
+    },
+    {
+      "cost": 10.0,
+      "label": "Gaming page",
+      "remaining_after": 40.099999999999994
+    },
+    {
+      "cost": 4.8,
+      "label": "Gaming page",
+      "remaining_after": 35.29999999999998
+    },
+    {
+      "cost": 10.0,
+      "label": "Finance page",
+      "remaining_after": 25.299999999999983
+    },
+    {
+      "cost": 5.0,
+      "label": "Finance page",
+      "remaining_after": 20.299999999999983
     }
   ],
-  "initial": 100.0,
-  "remaining": 0.0,
-  "spent": 100.0
+  "initial": 200.0,
+  "remaining": 20.299999999999983,
+  "spent": 179.70000000000002
 }

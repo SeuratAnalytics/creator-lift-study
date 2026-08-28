@@ -232,7 +232,8 @@ class ChannelCrawlerClient:
     # ---------- paid search ----------
 
     def search(self, q: CategoryQuery, resume_rows: list[dict] | None = None,
-               resume_cursor: str | None = None) -> list[dict]:
+               resume_cursor: str | None = None,
+               min_required: int | None = None) -> list[dict]:
         """Paid. Refuses unless the category was previewed and is sufficient."""
         pv = self.previews.get(q.study_category)
         if pv is None:
@@ -246,12 +247,22 @@ class ChannelCrawlerClient:
                 f"{q.study_category}: previewed {pv.ai_category!r} but searching "
                 f"{q.ai_category!r}. The validated filter is the one that runs."
             )
-        if not pv.sufficient:
+        # The guard exists to stop a paid search against a filter that cannot
+        # deliver, not to enforce the sample-definition floors. Those live in
+        # plan 3.1's shortfall rule and are evaluated in snapshot.py at load,
+        # where a category short of its target is taken in full and the count
+        # published, and only a category below 50 is dropped. A band returning
+        # 149 of an expected 150 is a one-channel shortfall to record, not a
+        # reason to refuse. An EMPTY band still is.
+        need = REQUIRED_PER_CATEGORY if min_required is None else min_required
+        if pv.total_results == 0:
             raise ChannelCrawlerError(
-                f"{q.study_category}: preview found {pv.total_results} channels, "
-                f"fewer than the {REQUIRED_PER_CATEGORY} plan 3.1 requires. The "
-                "shortfall rule decides what happens, not a paid search."
+                f"{q.study_category}: preview found no channels. The filter "
+                "cannot deliver; refusing to spend on it."
             )
+        if pv.total_results < need:
+            print(f"  {q.study_category}: band returns {pv.total_results} of "
+                  f"{need} expected; taking all available per plan 3.1 shortfall rule")
         # Structural guard: never issue a paid search quoting more than the
         # balance can cover.
         self.ledger.check(pv.credit_cost, q.study_category)

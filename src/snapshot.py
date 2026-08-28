@@ -42,7 +42,7 @@ from . import config
 # Lifestyle is majority apparel, so Fashion is the category that pool serves.
 # Home & DIY is the pre-committed alternate if Fashion cannot supply 150.
 CATEGORIES = ("Technology", "Fashion", "Food", "Fitness", "Gaming", "Finance")
-PER_CATEGORY = 150
+PER_CATEGORY = 300   # plan 3.1 v1.18: extended from 150
 EXPECTED_TOTAL = PER_CATEGORY * len(CATEGORIES)
 
 # Plan 3.1 shortfall rule. Social Blade may not publish 150 ranked US channels

@@ -8,7 +8,12 @@ CAPTURED = "2026-08-27"
 SRC = "https://api.channelcrawler.com/v1/channels/search"
 
 s = json.load(open("data/frame_state.json"))
-tune = json.load(open("data/frame_tuning.json"))
+s300 = json.load(open("data/frame_state_300.json"))
+# merge the 151-300 band into each category; the sets nest, so this is a
+# concatenation rather than a union needing dedupe
+for cat, rows in s300["results"].items():
+    s["results"][cat] = s["results"].get(cat, []) + rows
+tune = json.load(open("data/frame_tuning_300.json"))
 
 # one membership row per (channel, category), ranked within category by
 # subscribers descending, which is the order the source returned them in

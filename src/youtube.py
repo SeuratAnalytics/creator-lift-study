@@ -27,6 +27,7 @@ from __future__ import annotations
 import json
 import threading
 from datetime import datetime, timezone
+from zoneinfo import ZoneInfo
 from pathlib import Path
 from typing import Any, Iterator
 
@@ -69,7 +70,13 @@ class QuotaLedger:
             d = json.loads(path.read_text())
         else:
             d = {}
-        today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+        # YouTube's daily quota resets at midnight US PACIFIC, not UTC.
+        # Keying the ledger on the UTC date let two calendar-UTC days share one
+        # Pacific quota day: 4,661 units on 2026-08-27 UTC and 6,236 on
+        # 2026-08-28 UTC were both 2026-08-27 Pacific, totalling 10,897 against
+        # a 10,000 allowance. The ledger reported headroom and Google returned
+        # 403 quotaExceeded. The ledger must reset when the quota does.
+        today = datetime.now(ZoneInfo("America/Los_Angeles")).strftime("%Y-%m-%d")
         if d.get("date") != today:
             d = {"date": today, "units": 0, "search_calls": 0}
         self.date = d["date"]
@@ -103,6 +110,17 @@ class QuotaLedger:
         if endpoint == "search":
             self.search_calls += 1
         self._save()
+
+    @property
+    def resets_at_utc(self) -> str:
+        """When the current quota day ends, in UTC, for anyone reading logs."""
+        pac = ZoneInfo("America/Los_Angeles")
+        now = datetime.now(pac)
+        nxt = now.replace(hour=0, minute=0, second=0, microsecond=0)
+        nxt = nxt.replace(day=now.day) 
+        from datetime import timedelta
+        nxt = (now + timedelta(days=1)).replace(hour=0, minute=0, second=0, microsecond=0)
+        return nxt.astimezone(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
 
     def remaining(self) -> dict[str, int]:
         return {
