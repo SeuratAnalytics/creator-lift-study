@@ -1,11 +1,17 @@
 {
-  "initial": 100.0,
-  "spent": 90.0,
   "history": [
     {
-      "label": "frame capture, 900 channels at 0.1",
       "cost": 90.0,
+      "label": "frame capture, 900 channels at 0.1",
       "remaining_after": 10.0
+    },
+    {
+      "cost": 10.0,
+      "label": "300/category extension, Fashion page 1: 100 channels returned and billed; page 2 refused with 402 PAYMENT_REQUIRED",
+      "remaining_after": 0.0
     }
-  ]
+  ],
+  "initial": 100.0,
+  "remaining": 0.0,
+  "spent": 100.0
 }

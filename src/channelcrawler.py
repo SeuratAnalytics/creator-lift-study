@@ -119,6 +119,7 @@ class CategoryQuery:
     limit: int = REQUIRED_PER_CATEGORY
 
     subscribers_min: int | None = None
+    subscribers_max: int | None = None
 
     def body(self, limit: int | None = None) -> dict[str, Any]:
         """Key order fixed so the serialisation is stable and hashable.
@@ -139,6 +140,12 @@ class CategoryQuery:
         }
         if self.subscribers_min is not None:
             b["total_subscribers_min"] = self.subscribers_min
+        if self.subscribers_max is not None:
+            # Bands the request to a rank range. The 300-tier floor sits below
+            # the 150-tier floor, so capping at the latter returns exactly the
+            # channels ranked 151-300 and the already-captured top 150 are not
+            # bought a second time.
+            b["total_subscribers_max"] = self.subscribers_max
         if limit is not None:
             b["limit"] = limit
         return b

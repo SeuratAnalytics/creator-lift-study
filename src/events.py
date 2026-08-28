@@ -130,7 +130,8 @@ def load_word_list(path: Path) -> set[str]:
 # ---------- construction ----------
 
 def build_candidates(videos, channel_category, domain_index=None,
-                     blocklist=None) -> tuple[list[CandidateEvent], list[dict]]:
+                     blocklist=None, snapshot_identities=None
+                     ) -> tuple[list[CandidateEvent], list[dict]]:
     """Apply plan 3.2 and return (candidates, non_candidate_log).
 
     `videos` is an iterable of dicts with id, channel_id, published_at, title,
@@ -154,6 +155,7 @@ def build_candidates(videos, channel_category, domain_index=None,
             domain_index=domain_index,
             channel_handle=v.get("channel_handle", v["channel_id"]),
             channel_name=v.get("channel_name", ""),
+            snapshot_identities=snapshot_identities,
         )
         if not ev.qualifies:
             if ev.count >= 1:

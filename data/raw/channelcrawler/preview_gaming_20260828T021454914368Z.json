@@ -1,0 +1,14 @@
+{
+  "json": {
+    "estimated_cost": {
+      "total": 46.2,
+      "with_email": 0,
+      "without_email": 46.2
+    },
+    "totals": {
+      "channels": 462,
+      "with_email": 0,
+      "without_email": 462
+    }
+  }
+}

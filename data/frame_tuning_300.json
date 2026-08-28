@@ -1,0 +1,38 @@
+{
+  "Fashion": {
+    "ai_category": "Fashion",
+    "credit_cost": 30.6,
+    "matches": 306,
+    "subscribers_min": 611343
+  },
+  "Finance": {
+    "ai_category": "Finance & Cryptocurrency",
+    "credit_cost": 30.9,
+    "matches": 309,
+    "subscribers_min": 513688
+  },
+  "Fitness": {
+    "ai_category": "Fitness",
+    "credit_cost": 30.0,
+    "matches": 300,
+    "subscribers_min": 660171
+  },
+  "Food": {
+    "ai_category": "Food, Drink & Cooking",
+    "credit_cost": 30.4,
+    "matches": 304,
+    "subscribers_min": 1905276
+  },
+  "Gaming": {
+    "ai_category": "Gaming",
+    "credit_cost": 30.1,
+    "matches": 301,
+    "subscribers_min": 4297830
+  },
+  "Technology": {
+    "ai_category": "Tech, AI & Software",
+    "credit_cost": 30.5,
+    "matches": 305,
+    "subscribers_min": 1026378
+  }
+}

@@ -161,7 +161,12 @@ def registrable_domain(url: str) -> str | None:
     return ".".join(parts[-2:]) if len(parts) >= 2 else host
 
 
-def is_creator_owned(domain: str, channel_handle: str, channel_name: str = "") -> bool:
+def normalise_identity(s: str) -> str:
+    return "".join(c for c in (s or "").lower() if c.isalnum())
+
+
+def is_creator_owned(domain: str, channel_handle: str, channel_name: str = "",
+                     snapshot_identities: set[str] | None = None) -> bool:
     """Is this domain the channel's own property rather than a sponsor?
 
     PROVISIONAL, see PROPOSED-AMENDMENTS.md. Tier-2 attribution resolves a
@@ -178,12 +183,24 @@ def is_creator_owned(domain: str, channel_handle: str, channel_name: str = "") -
     those.
     """
     label = domain.split(".")[0].lower()
-    norm = lambda s: "".join(c for c in s.lower() if c.isalnum())
+    norm = normalise_identity
     ids = {norm(channel_handle), norm(channel_name)} - {""}
-    if not label or not ids:
+    if not label:
         return False
     if label in ids:
         return True
+
+    # Match against EVERY channel in the snapshot, not only the uploader.
+    # grahamstephan.com arriving via @thegrahamstephanshow is the general case
+    # of a creator cross-promoting their own properties, and the snapshot
+    # already holds every handle and name. Exact match only here: containment
+    # against 1,800 channel identities would start removing real sponsors whose
+    # names merely resemble somebody's channel.
+    if snapshot_identities and label in snapshot_identities:
+        return True
+
+    if not ids:
+        return False
     # Containment, added after the pre-freeze check found grahamstephan.com
     # entering the sample as a sponsor via @thegrahamstephanshow -- a creator's
     # second channel promoting his own site. Exact matching caught
@@ -204,6 +221,7 @@ def detect(
     domain_index: dict[str, str] | None = None,
     channel_handle: str = "",
     channel_name: str = "",
+    snapshot_identities: set[str] | None = None,
 ) -> SignalEvidence:
     """Apply the three signals to one video's public metadata."""
     ev = SignalEvidence(s1_paid_flag=bool(paid_flag))
@@ -258,7 +276,8 @@ def detect(
     else:
         unmapped = [d for d in ev.s3_domains]
         if len(unmapped) == 1:
-            if is_creator_owned(unmapped[0], channel_handle, channel_name):
+            if is_creator_owned(unmapped[0], channel_handle, channel_name,
+                                snapshot_identities):
                 ev.s3_reason = (
                     f"sole domain {unmapped[0]} is the channel's own property, "
                     "not a sponsor"

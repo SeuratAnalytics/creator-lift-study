@@ -2,7 +2,7 @@
 
 ## Incremental branded-search demand from YouTube creator advertising: a multi-campaign study
 
-**Authors:** Matt Pereira, Laura Simon (Seurat Analytics) **Version:** 1.17, draft for registration **Registry:** Open Science Framework (osf.io), public, time-locked **Status:** NOT YET REGISTERED. No outcome data has been retrieved.
+**Authors:** Matt Pereira, Laura Simon (Seurat Analytics) **Version:** 1.18, draft for registration **Registry:** Open Science Framework (osf.io), public, time-locked **Status:** NOT YET REGISTERED. No outcome data has been retrieved.
 
 ---
 
@@ -48,7 +48,9 @@ We pre-commit to the following benchmark: the published short-run advertising el
 
 The universe is defined mechanically and without reference to any outcome.
 
-- **Channel set.** The top **150 US-based channels by subscriber count in each of** six categories, captured on a single fixed date and archived as a static file alongside this plan. **Nine hundred channels.**  
+- **Channel set.** The top **300 US-based channels by subscriber count in each of** six categories, captured on a single fixed date and archived as a static file alongside this plan. **Eighteen hundred channels.**  
+    
+  The depth was raised from 150 after the first event build returned fewer surviving events than the section 3.4 floors can absorb once post-retrieval exclusions are applied. Two levers were available and they are not equivalent. Widening the upload band buys events at the cost of the video-age spread on which the dose argument in section 4.3 rests, and the dose is the regressor for hypotheses H2 and H3. Extending the frame buys events by going deeper into the subscriber ranking, which adds **smaller channels and therefore lower-reach campaigns**. That is where a threshold hypothesis is otherwise starved, since it needs observations below the breakpoint as much as above it. The first lever degrades the regressor; the second improves its coverage. The band stays at 60 days.  
     
   The categories are named in the source's own taxonomy and are used verbatim as `ai_category` filter values, so that the query is reissuable exactly as run:
 
@@ -474,7 +476,8 @@ Analyses not specified here may still appear, labeled exploratory, reported afte
 
 ## 13\. Sign-off checklist before registration
 
-- [ ] First outcome pull date fixed, which fixes the 30-day upload band (3.1)  
+- [ ] First outcome pull date fixed, which fixes the 60-day upload band (3.1)  
+- [ ] Frame extended to 300 per category and the extended snapshot re-hashed (3.1)  
 - [ ] Channel-set snapshot captured and archived as a static file (3.1)  
 - [ ] Category-to-donor-term mapping written and frozen (5.2)  
 - [ ] Trends access route decided, since it caps achievable sample size and therefore whether 3.4 thresholds are reachable  

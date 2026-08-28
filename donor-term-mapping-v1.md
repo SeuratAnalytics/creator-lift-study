@@ -1,12 +1,10 @@
 # Donor Term Mapping
 
-**Companion to:** Pre-Analysis Plan v1.0, section 5.2
-**Status:** DRAFT. Must be frozen and published before any outcome data is retrieved.
-**Version:** 1.5
+**Companion to:** Pre-Analysis Plan v1.0, section 5.2 **Status:** DRAFT. Must be frozen and published before any outcome data is retrieved. **Version:** 1.6
 
 ---
 
-## 1. What this document is
+## 1\. What this document is
 
 Section 5.2 of the pre-analysis plan requires that the candidate donor pool for every event come from a mapping written and frozen before any data pull. This is that mapping.
 
@@ -16,7 +14,7 @@ At runtime the pipeline does not choose donors. It draws candidates from this fi
 
 ---
 
-## 2. The design tension
+## 2\. The design tension
 
 Donors have to satisfy two requirements that pull against each other.
 
@@ -30,7 +28,7 @@ This mapping resolves the tension by tiering candidates by contamination risk an
 
 ---
 
-## 3. Donor tiers
+## 3\. Donor tiers
 
 **Tier A. Competitor brand terms. Primary donor class.**
 
@@ -52,22 +50,22 @@ Five fixed high-volume utility searches, included in every event's candidate set
 
 ---
 
-## 4. Selection rule (restated from plan section 5.2)
+## 4\. Selection rule (restated from plan section 5.2)
 
 For each event:
 
-1. Assemble candidates: the tier A pools for the brand's own category **and all categories adjacent to it per section 5.2**, minus the brand itself, minus any competitor with an overlapping candidate event; plus the tier B terms for the brand's own category only; plus all five tier C series.
-2. Compute correlation with the brand series **on pre-period data only**.
-3. Retain all candidates with correlation above 0.3.
-4. Cap tier B at three.
-5. Take the ten highest-correlated remaining candidates.
+1. Assemble candidates: the tier A pools for the brand's own category **and all categories adjacent to it per section 5.2**, minus the brand itself, minus any competitor with an overlapping candidate event; plus the tier B terms for the brand's own category only; plus all five tier C series.  
+2. Compute correlation with the brand series **on pre-period data only**.  
+3. Retain all candidates with correlation above 0.3.  
+4. Cap tier B at three.  
+5. Take the ten highest-correlated remaining candidates.  
 6. If fewer than three donors qualify, exclude the event and record the exclusion.
 
 No donor is selected, dropped, or substituted by inspection at any point.
 
 ---
 
-## 5. Category assignment and adjacency
+## 5\. Category assignment and adjacency
 
 Two different things are being decided here and they were conflated in v1.0. They are now separate.
 
@@ -88,7 +86,7 @@ Each category therefore declares its adjacent categories, and an event's tier A 
 **Adjacency graph:**
 
 | Category | Draws tier A candidates from |
-|---|---|
+| :---- | :---- |
 | Technology | Technology, Gaming |
 | Gaming | Gaming, Technology |
 | Food | Food, Fitness, Fashion |
@@ -114,7 +112,7 @@ Widening also directly mitigates the tier A pool-collapse risk described in sect
 
 ---
 
-## 6. The mapping
+## 6\. The mapping
 
 ### 6.1 Technology
 
@@ -156,19 +154,19 @@ Widening also directly mitigates the tier A pool-collapse risk described in sect
 
 ---
 
-## 7. Tier C general control series (fixed, all events)
+## 7\. Tier C general control series (fixed, all events)
 
-1. weather forecast
-2. sudoku
-3. crossword puzzle
-4. dmv hours
+1. weather forecast  
+2. sudoku  
+3. crossword puzzle  
+4. dmv hours  
 5. post office near me
 
 High volume, real seasonal and weekday structure, no plausible exposure to creator advertising in any category.
 
 ---
 
-## 8. Considered and rejected
+## 8\. Considered and rejected
 
 **Same brand, non-US geography.** A standard synthetic-control move is to use the treated unit in an unexposed region as its own control. Rejected because YouTube creator audiences are distributed by interest rather than geography, so a US-targeted sponsorship still reaches viewers abroad. Exposure is not cleanly separable by region, which is the same reason geo-holdouts do not work in this channel.
 
@@ -180,7 +178,7 @@ High volume, real seasonal and weekday structure, no plausible exposure to creat
 
 ---
 
-## 9. Known weaknesses
+## 9\. Known weaknesses
 
 **The confounder donors cannot fix.** If the advertiser was simultaneously running television, podcast, or paid social campaigns, the brand's search series carries those effects too, and no donor drawn from other brands will absorb them. This is unobserved confounding at the event level. The defenses are indirect: the placebo-in-time test will reveal whether the brand's series routinely jumps for reasons unrelated to creator uploads, and pooling across many brands means a confounder would have to be correlated with creator upload timing across the whole sample to survive. Neither defense is complete and the published study should say so.
 
@@ -192,102 +190,46 @@ High volume, real seasonal and weekday structure, no plausible exposure to creat
 
 ## 9a. Brand-to-domain map (added v1.2)
 
-Signal 3 of plan section 3.2 requires a link attributable to a single
-identifiable brand. Attribution was originally performed by comparing a
-domain's first label against the brand name with spaces removed. Roughly half
-the tier A entries in this mapping are multi-word, and domains rarely spell
-brands that way, so the miss rate was structural.
+Signal 3 of plan section 3.2 requires a link attributable to a single identifiable brand. Attribution was originally performed by comparing a domain's first label against the brand name with spaces removed. Roughly half the tier A entries in this mapping are multi-word, and domains rarely spell brands that way, so the miss rate was structural.
 
-The consequence is a biased sample rather than a small one. A brand whose
-domain equals its name is retained; a brand marketing under a different domain
-is dropped. That distinction correlates with brand type, single-word direct-to-
-consumer names surviving where multi-word and rebranded companies do not, and
-it is a property of the matcher rather than of the campaigns being measured.
+The consequence is a biased sample rather than a small one. A brand whose domain equals its name is retained; a brand marketing under a different domain is dropped. That distinction correlates with brand type, single-word direct-to- consumer names surviving where multi-word and rebranded companies do not, and it is a property of the matcher rather than of the campaigns being measured.
 
-`src/brand_domains.py` therefore holds an explicit brand-to-domain map, frozen
-with this document and published alongside it. It covers 100 brands and 124
-domains, including alternates where a brand routes sponsor links through a
-campaign domain. Adding an entry once the outcome window is open is an
-amendment under section 10.
+`src/brand_domains.py` therefore holds an explicit brand-to-domain map, frozen with this document and published alongside it. It covers 100 brands and 124 domains, including alternates where a brand routes sponsor links through a campaign domain. Adding an entry once the outcome window is open is an amendment under section 10\.
 
-Two integrity conditions are enforced in code and tested. No domain may be
-claimed by two brands, or attribution is ambiguous. And no domain in the map
-may also appear in the sponsor-link blocklist: `cash.app` sat in both, which
-made Cash App unreachable as either a treated brand or a donor while remaining
-in the Finance tier A pool.
+Two integrity conditions are enforced in code and tested. No domain may be claimed by two brands, or attribution is ambiguous. And no domain in the map may also appear in the sponsor-link blocklist: `cash.app` sat in both, which made Cash App unreachable as either a treated brand or a donor while remaining in the Finance tier A pool.
 
 ## 9c. Roster construction rule (added v1.5)
 
-Reconnaissance surfaces far more sponsor domains than the roster was seeded
-with, and admitting them one batch at a time by judgment would make the
-sample depend on who reviewed which list. The procedure below is mechanical
-and is applied without further approval.
+Reconnaissance surfaces far more sponsor domains than the roster was seeded with, and admitting them one batch at a time by judgment would make the sample depend on who reviewed which list. The procedure below is mechanical and is applied without further approval.
 
-**Why an entry matters.** Adding a domain to the roster moves it from tier-2
-label attribution to tier-1 brand attribution, and the difference is the term
-sent to Trends. A derived label such as `epidemicsound` is not a string anyone
-searches, so it fails the volume and missingness floors in plan section 3.3.5
-and the event is excluded as too small to measure. The brand's actual name is
-the query people type. The roster entry is therefore the difference between a
-real campaign entering the sample and being discarded for a reason that is an
-artifact of how its domain is spelled.
+**Why an entry matters.** Adding a domain to the roster moves it from tier-2 label attribution to tier-1 brand attribution, and the difference is the term sent to Trends. A derived label such as `epidemicsound` is not a string anyone searches, so it fails the volume and missingness floors in plan section 3.3.5 and the event is excluded as too small to measure. The brand's actual name is the query people type. The roster entry is therefore the difference between a real campaign entering the sample and being discarded for a reason that is an artifact of how its domain is spelled.
 
-**The cross-channel threshold.** A domain observed on **six or more distinct
-channels** in the reconnaissance corpus is a sponsor candidate. The
-discriminator works because creator-owned property is single-channel by
-construction: at 857 channels, 83% of observed domains appeared on exactly one
-channel and only 27 crossed six. The threshold is fixed here rather than tuned
-per batch. Domains below it remain tier-2 and are attributed by label.
+**The cross-channel threshold.** A domain observed on **six or more distinct channels** in the reconnaissance corpus is a sponsor candidate. The discriminator works because creator-owned property is single-channel by construction: at 857 channels, 83% of observed domains appeared on exactly one channel and only 27 crossed six. The threshold is fixed here rather than tuned per batch. Domains below it remain tier-2 and are attributed by label.
 
-**The canonical name is taken from the corpus, not supplied.** For each
-candidate, the brand name is extracted from the disclosure text adjacent to
-the link in the video descriptions where it appears, which is where creators
-render the name as the advertiser presents it. Where the corpus yields more
-than one rendering, the most frequent is used and the alternatives are
-recorded. A name that cannot be sourced from the corpus is not invented: the
-domain stays tier-2 and the failure is logged.
+**The canonical name is taken from the corpus, not supplied.** For each candidate, the brand name is extracted from the disclosure text adjacent to the link in the video descriptions where it appears, which is where creators render the name as the advertiser presents it. Where the corpus yields more than one rendering, the most frequent is used and the alternatives are recorded. A name that cannot be sourced from the corpus is not invented: the domain stays tier-2 and the failure is logged.
 
-**Order.** Blocklist membership is decided before roster candidacy. A domain
-that is social, affiliate, shortener, streaming infrastructure or
-channel-owned is never a sponsor candidate however many channels carry it.
-The reconnaissance corpus made this concrete: `yt.link` appeared on 40
-channels, more than any genuine sponsor, and would otherwise have entered the
-sample as the brand `yt`.
+**Order.** Blocklist membership is decided before roster candidacy. A domain that is social, affiliate, shortener, streaming infrastructure or channel-owned is never a sponsor candidate however many channels carry it. The reconnaissance corpus made this concrete: `yt.link` appeared on 40 channels, more than any genuine sponsor, and would otherwise have entered the sample as the brand `yt`.
 
-**Publication.** The roster, the reconnaissance domain ranking that produced
-it, and the name-extraction evidence for every entry are published together,
-so a reader can see which domains cleared the threshold and how each name was
-derived.
+**Publication.** The roster, the reconnaissance domain ranking that produced it, and the name-extraction evidence for every entry are published together, so a reader can see which domains cleared the threshold and how each name was derived.
 
 ## 9b. Affiliate and shortener exclusions (added v1.3)
 
-A second frozen list sits alongside the sponsor roster, held separately from
-the social blocklist because its entries fail for a different reason. A social
-link is not a sponsor; a link shortener conceals one. `geni.us` resolves to a
-real advertiser only by following the redirect, which metadata alone cannot do,
-so under tier-2 attribution it would be written into the sample as the brand
-"geni" and then measured as one.
+A second frozen list sits alongside the sponsor roster, held separately from the social blocklist because its entries fail for a different reason. A social link is not a sponsor; a link shortener conceals one. `geni.us` resolves to a real advertiser only by following the redirect, which metadata alone cannot do, so under tier-2 attribution it would be written into the sample as the brand "geni" and then measured as one.
 
-Reconnaissance also found that affiliate and streaming infrastructure dominates
-the cross-channel frequency ranking, which is otherwise the only mechanical
-discriminator between a genuine sponsor and creator-owned merch. Excluding
-these is what allows that signal to function at scale.
+Reconnaissance also found that affiliate and streaming infrastructure dominates the cross-channel frequency ranking, which is otherwise the only mechanical discriminator between a genuine sponsor and creator-owned merch. Excluding these is what allows that signal to function at scale.
 
-The list lives in `src/sponsorship.py` as `AFFILIATE_AND_SHORTENER_DOMAINS`,
-is frozen with this document, and is tested to be disjoint from both the social
-blocklist and the sponsor roster. A video whose only outbound link is a
-shortener is recorded as non-attributable with the reason stated, not dropped
-silently.
+The list lives in `src/sponsorship.py` as `AFFILIATE_AND_SHORTENER_DOMAINS`, is frozen with this document, and is tested to be disjoint from both the social blocklist and the sponsor roster. A video whose only outbound link is a shortener is recorded as non-attributable with the reason stated, not dropped silently.
 
-## 10. Freeze
+## 10\. Freeze
 
 Once registered alongside the pre-analysis plan, this file does not change for the duration of the study. Any change is a plan amendment under section 12 of the pre-analysis plan and must be documented in the published deviations section.
 
 **Pre-freeze checklist:**
 
-- [ ] Smoke test run against trial credit, confirming tier A pool viability per section 9
-- [ ] Trends topic entities resolved for every pool entry, ambiguous entries dropped
-- [ ] Both founders reviewed the tier B cap of three and the adjacency graph in section 5.2
-- [ ] Finance tier A pool viability confirmed specifically, per section 9
-- [ ] Brand-to-domain map reviewed for coverage and correctness (section 9a)
+- [ ] Smoke test run against trial credit, confirming tier A pool viability per section 9  
+- [x] Trends entity resolution: withdrawn in plan v1.2 as unimplementable through the retrieval route. The work it was meant to do is done by the frozen word list in 3.3.3 and the volume and missingness floors in 3.3.5.  
+- [ ] Both founders reviewed the tier B cap of three and the adjacency graph in section 5.2  
+- [ ] Finance tier A pool viability confirmed specifically, per section 9  
+- [ ] Brand-to-domain map reviewed for coverage and correctness (section 9a)  
 - [ ] File hashed and the hash recorded in the OSF registration
+
