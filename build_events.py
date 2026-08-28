@@ -22,6 +22,11 @@ from src.events import (build_candidates, apply_exclusions, summarise,
 from src.snapshot import load_snapshot
 from src.events import snapshot_identity_set
 
+# Plan 3.1 v1.22
+PULL_DATE = "2026-10-15"
+BAND_OPEN, BAND_CLOSE = "2026-05-19", "2026-07-17"   # 60 days inclusive
+WALK_START = "2026-02-01"   # 3.3.2 requires pre-periods to fall inside the walk
+
 WORDS = load_word_list(Path("data/frozen/common_words_5000.txt"))
 
 
@@ -69,8 +74,10 @@ def run(label, after, before):
 
 
 if __name__ == "__main__":
-    wide = run("WIDE recon window", "2026-05-27", "2026-08-27")
-    band = run("60-DAY BAND (plan 3.1 v1.14)", "2026-06-30", "2026-08-28")
+    # Registered band, plan 3.1 v1.22: the first outcome pull is 15 October
+    # 2026 and the band closes 90 days before it.
+    wide = run("WALKED WINDOW", "2026-02-01", "2026-08-28")
+    band = run("REGISTERED BAND 19 May - 17 Jul", BAND_OPEN, BAND_CLOSE)
 
     events, non, s = band
     Path("data").mkdir(exist_ok=True)

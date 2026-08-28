@@ -185,6 +185,43 @@ registration, by widening the frame or the band, not after.
 
 ---
 
+## 5a. Silent failures
+
+Three defects in this build each produced plausible output while doing the
+wrong thing, and none was visible from a passing run:
+
+- A step-1 threshold test returned a missing value, which the procedure read
+  as "no threshold". A false negative in the test section 7 exists to run.
+- A quota ledger keyed its day to the wrong timezone and reported thousands
+  of units of headroom that did not exist, so every plan built on it was
+  wrong before it started.
+- A screen accepted an argument that no caller passed. It appeared wired and
+  ran in a weaker form, and the event counts computed under it were reported
+  as though it were active.
+
+They share a shape: **the failure mode is a plausible result, not an error.**
+Nothing raises, nothing looks wrong, and the number is simply not measuring
+what it claims. Ordinary testing does not find these, because the code under
+test does exactly what it was written to do.
+
+Two practices follow, and they apply to anything that gates, filters,
+excludes, or meters:
+
+**Validate against a known answer.** Where the correct output can be
+constructed in advance, construct it. A test that a threshold procedure finds
+a breakpoint in data containing one and finds none in data without is worth
+more than any number of runs against real data, where no answer is available
+to check against.
+
+**Assert the mechanism fires, not merely that the code runs.** A screen needs
+a case that only it can catch. The channel-owned screen's snapshot-wide match
+was inert and undetected because the narrower uploader-scoped rule happened to
+catch the one case present. A test built on a case the narrow rule cannot
+catch would have failed immediately.
+
+Where a defect of this class is found, record it here rather than only in the
+commit, so the pattern accumulates where it will be read.
+
 ## 6. Work queue and reporting
 
 **Work the queue in order. Do not stop at the end of an item.** When one is
