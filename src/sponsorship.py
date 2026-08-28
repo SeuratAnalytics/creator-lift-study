@@ -69,6 +69,9 @@ NON_SPONSOR_DOMAINS = {
     "google.com", "roblox.com", "steampowered.com", "creativecommons.org",
     "curseforge.com", "epicgames.com", "playstation.com", "xbox.com",
     "nintendo.com", "twitter.com", "vm.tiktok.com",
+    # from the pre-freeze check: discord.com and discord.gg were blocked but
+    # the app domain was not, so Discord entered as the brand "discordapp"
+    "discordapp.com",
 }
 
 # The trigger phrase is matched case-insensitively; the code itself is matched
@@ -176,7 +179,22 @@ def is_creator_owned(domain: str, channel_handle: str, channel_name: str = "") -
     """
     label = domain.split(".")[0].lower()
     norm = lambda s: "".join(c for c in s.lower() if c.isalnum())
-    return bool(label) and label in {norm(channel_handle), norm(channel_name)} - {""}
+    ids = {norm(channel_handle), norm(channel_name)} - {""}
+    if not label or not ids:
+        return False
+    if label in ids:
+        return True
+    # Containment, added after the pre-freeze check found grahamstephan.com
+    # entering the sample as a sponsor via @thegrahamstephanshow -- a creator's
+    # second channel promoting his own site. Exact matching caught
+    # @grahamstephan and missed it.
+    #
+    # The label must be contained in the channel identity, not the reverse, and
+    # must be at least 8 characters: "tech" inside "techlinked" would exclude a
+    # real sponsor, whereas a label this long coinciding with a creator's name
+    # is almost always that creator's own property. Errs toward removing
+    # events, never toward admitting them.
+    return len(label) >= 8 and any(label in i for i in ids)
 
 
 def detect(

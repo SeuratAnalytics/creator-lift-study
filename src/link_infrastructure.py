@@ -43,6 +43,10 @@ SHORTENERS = {
     # as the brand "yt".
     "yt.link", "goo.gl", "apple.co", "a.co", "onelink.me", "magik.ly",
     "cnb.cx", "ter.li", "bit.do", "spoti.fi", "nbcnews.to",
+    # from the pre-freeze check: family variants of already-listed
+    # infrastructure. urlgeni.us is geni.us; shopltk.com is the LTK affiliate
+    # storefront alongside ltk.app.
+    "urlgeni.us", "shopltk.com",
 }
 
 # Affiliate networks and link-monetisation platforms. The destination is a
