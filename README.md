@@ -1,22 +1,18 @@
-# Frozen artifacts
+# Creator video study
 
-## common_words_5000.txt
+The public plan, sample, and code for stage 1 of Seurat Analytics' study of sponsored YouTube videos.
 
-Implements the ambiguous-brand-term screen in pre-analysis plan section 3.3.3.
+**Read the report:** [How Much Media Weight Does a Creator Video Need to Drive In-Market Response?](https://seuratanalytics.com/research/creator-video-media-weight), December 2026 ([PDF](report/creator-video-media-weight.pdf))
 
-- **Source:** https://raw.githubusercontent.com/first20hours/google-10000-english/master/google-10000-english.txt
-- **Derivation:** first 5,000 lines of that file, unmodified, in source order.
-- **Retrieved:** 2026-08-27
-- **Upstream SHA-256:** 9c965d384526facc59260e94f8ccff1582633fa385004abe1455ed457062acbc
-- **This file SHA-256:** 6d0652ca22d84a8b9a1c54f77b28edbb5ea6c330cfa46272e01d4ab4d6133b11
+**DOI:** [10.17605/OSF.IO/9HS2N](https://doi.org/10.17605/OSF.IO/9HS2N)
 
-The upstream digest is recorded so a reader can confirm the 5,000 entries were
-taken from the file this claims, rather than assembled some other way.
+- **Stage 1, Google searches,** is covered here. Seurat registered the plan with the Open Science Framework on August 28, 2026: [osf.io/zyq2p](https://osf.io/zyq2p).
+- **Stage 2, Amazon sales,** came later. It isn't part of the registration or this repository. The report covers both stages.
 
-The list is committed rather than fetched at runtime. A reader needs no
-external resource, and a later change upstream cannot silently alter which
-brands the study excluded.
-
-Reproduce:
-
-    curl -sL <source url> | head -5000 > common_words_5000.txt
+| File or folder | What it holds |
+|---|---|
+| `report` | The report as a PDF |
+| `pre-analysis-plan-v1.md` | The registered plan |
+| `channels.csv` | The YouTube channels Seurat scanned |
+| `src` and `R` | The code that collects the data and runs the analysis |
+| `data` | The sample and supporting files |
